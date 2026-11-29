@@ -1,0 +1,290 @@
+{
+ "edition_id": "2026-11-30",
+ "date_label": "30 November 2026",
+ "window": "Reviews published 23 - 29 November 2026",
+ "preheader": "18 books reviewed in the British papers this week, fiction and non-fiction, one line each.",
+ "books": [
+  {
+   "book": "Secrets",
+   "author": "Bob Woodward with Claire McMullen",
+   "subject": "Biography & memoir",
+   "line": "The Watergate reporter looks back on false starts, the art of cultivating sources and the stories that made his name.",
+   "lead": true,
+   "why": "The reporter who helped bring down Nixon on how secret sources are won and kept.",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "secrets-bob-woodward-with-claire-mcmullen"
+  },
+  {
+   "book": "Belonging",
+   "author": "Sonia Gandhi",
+   "subject": "Biography & memoir",
+   "line": "The Italian-born kingmaker of Indian politics tells a personal story of love, grief, family and power.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/fa36caaa-85d8-4fac-82d6-a33fba093b28",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "belonging-sonia-gandhi"
+  },
+  {
+   "book": "The Private Diary of Pope Francis",
+   "author": "Edited by Victor Manuel Fernández",
+   "subject": "Biography & memoir",
+   "line": "The late pope's journals, edited and sorted by theme, showing his piety and humility but little of what drove him.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/27/the-private-diary-of-pope-francis-review-a-glimpse-of-life-inside-the-vatican",
+     "verdict": "mixed"
+    }
+   ],
+   "book_id": "the-private-diary-of-pope-francis-edited-by-victor-manuel-fern-ndez"
+  },
+  {
+   "book": "Look at Me",
+   "author": "Dustin Hoffman",
+   "subject": "Biography & memoir",
+   "line": "The star of The Graduate and Rain Man looks back on his life and career, written with Ariel Levy.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Spectator",
+     "url": "https://spectator.com/article/we-were-all-students-of-human-behaviour-dustin-hoffman-and-the-theatre-of-life/"
+    }
+   ],
+   "book_id": "look-at-me-dustin-hoffman"
+  },
+  {
+   "book": "Killing the Pope: John Paul II and the Last Battle of the Cold War",
+   "author": "Serhii Plokhy",
+   "subject": "History",
+   "line": "Was the 1981 shooting of John Paul II a Soviet plot? A new history tries to pin down what really happened.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/ed7aa6db-3271-4726-ae33-f4606289e540"
+    }
+   ],
+   "book_id": "killing-the-pope-john-paul-ii-and-the-last-battle-of-the-cold-war-serhii-plokhy"
+  },
+  {
+   "book": "Kennedy's Only Hero: How JFK's Obsession with Winston Churchill Defined His Presidency",
+   "author": "Joel Nelson",
+   "subject": "History",
+   "line": "How Kennedy's lifelong admiration for Churchill shaped his presidency, including their 1958 meeting aboard Onassis's yacht.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Spectator",
+     "url": "https://spectator.com/article/did-jfks-obsession-with-churchill-really-alter-the-course-of-history/"
+    }
+   ],
+   "book_id": "kennedy-s-only-hero-how-jfk-s-obsession-with-winston-churchill-defined-his-presi"
+  },
+  {
+   "book": "From Sovereigns to Servants: How the War Against Ukraine Reshaped Russia's Elite",
+   "author": "Alexandra Prokopenko",
+   "subject": "Politics & world affairs",
+   "line": "How the war in Ukraine has turned Russia's elites into Putin's courtiers.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men"
+    }
+   ],
+   "book_id": "from-sovereigns-to-servants-how-the-war-against-ukraine-reshaped-russia-s-elite-"
+  },
+  {
+   "book": "Art Mania: Geoffrey Bardon and the Painting Men of Papunya",
+   "author": "Kitty Hauser",
+   "subject": "Arts & culture",
+   "line": "A life of Geoffrey Bardon, the man behind the Western Desert art movement, and the billion-dollar Aboriginal art market that grew around it.",
+   "lead": true,
+   "why": "One man at the birth of an art movement, a fortune made from it, and the question of who gets to tell the story.",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/27/art-mania-geoffrey-bardon-biography-kitty-hauser-review",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "art-mania-geoffrey-bardon-and-the-painting-men-of-papunya-kitty-hauser"
+  },
+  {
+   "book": "Bill Wyman's Rock & Roll Lists",
+   "author": "Bill Wyman",
+   "subject": "Arts & culture",
+   "line": "The rock critic ranks every song by seven acts, from the Beatles and Led Zeppelin to the Clash and Nirvana.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "bill-wyman-s-rock-roll-lists-bill-wyman"
+  },
+  {
+   "book": "The Metaphor Zoo: Why the English Language Loves Animals",
+   "author": "Jeremy Butterfield",
+   "subject": "Books & writing",
+   "line": "A lexicographer traces the origins of animal turns of phrase in English, from fat cats to fur babies.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "the-metaphor-zoo-why-the-english-language-loves-animals-jeremy-butterfield"
+  },
+  {
+   "book": "The Village in Britain",
+   "author": "Simon Jenkins",
+   "subject": "Nature & place",
+   "line": "What Britain's rural and urban villages, from church spires to cricket greens, say about community, identity and belonging.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/0c48a461-ca71-4ba2-b3c8-7b10cb607e46"
+    }
+   ],
+   "book_id": "the-village-in-britain-simon-jenkins"
+  },
+  {
+   "book": "The Sensualist",
+   "author": "Gary Shteyngart",
+   "subject": "Life & leisure",
+   "line": "The novelist's first non-fiction collection, a search for refined pleasure as a defence against life's horrors.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/3dd4a2f0-6035-47b1-9728-9b5161f3ebef",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "the-sensualist-gary-shteyngart"
+  },
+  {
+   "book": "Adder Stone",
+   "author": "Clare Clark",
+   "subject": "Historical fiction",
+   "line": "The real-life flooding of a Welsh village sets off a story of family, women's liberation and the push for Welsh independence.",
+   "lead": true,
+   "why": "A real village drowned under water becomes the flashpoint for a family drama and a nation's politics.",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/23/adder-stone-by-clare-clark-review-the-story-of-a-drowned-welsh-village",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "adder-stone-clare-clark"
+  },
+  {
+   "book": "The Song of Stork and Dromedary",
+   "author": "Anjet Daanje",
+   "subject": "Literary fiction",
+   "line": "A Brontë-inspired epic following the afterlife of a Yorkshire village girl turned gothic literary icon across three centuries.",
+   "lead": true,
+   "why": "A sweeping story across three centuries of the legend that grows around one Yorkshire writer.",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
+     "verdict": "rave"
+    }
+   ],
+   "book_id": "the-song-of-stork-and-dromedary-anjet-daanje"
+  },
+  {
+   "book": "Honey",
+   "author": "Elizabeth Jenkins",
+   "subject": "Literary fiction",
+   "line": "A rediscovered 1960s novel about Honey Harper, a beautiful and mercenary woman playing for sex, money and power.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "honey-elizabeth-jenkins"
+  },
+  {
+   "book": "Lords of Serendipity",
+   "author": "Randy Boyagoda",
+   "subject": "Literary fiction",
+   "line": "A global coming-of-age tale that sends up university life in the culture wars.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/093f53e4-2199-4dd3-9db0-79ea951bc628",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "lords-of-serendipity-randy-boyagoda"
+  },
+  {
+   "book": "On the Calculation of Volume V",
+   "author": "Solvej Balle",
+   "subject": "Literary fiction",
+   "line": "The fifth book of a septology about people living 18 November over and over asks whether falling out of time could be freedom.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/d6f12aca-6166-480f-8f5e-a586448a5d03"
+    }
+   ],
+   "book_id": "on-the-calculation-of-volume-v-solvej-balle"
+  },
+  {
+   "book": "Vaim Hotel",
+   "author": "Jon Fosse",
+   "subject": "Literary fiction",
+   "line": "The Nobel laureate's sequel to Vaim, in which a hotel guest is slowly stripped of everything that tells him who he is.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
+     "verdict": "mixed"
+    }
+   ],
+   "book_id": "vaim-hotel-jon-fosse"
+  }
+ ]
+}
