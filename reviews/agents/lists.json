@@ -1995,12 +1995,6 @@
     "note": "Listed under Rights available"
    },
    {
-    "book": "In the City of God",
-    "author": "Tony David",
-    "status": "available",
-    "note": "Listed under Rights available"
-   },
-   {
     "book": "In the Midday Sun",
     "author": "Guy Bellamy",
     "status": "available",
@@ -4269,12 +4263,6 @@
     "note": "Listed under Rights available"
    },
    {
-    "book": "The Spy and the Saboteur: The Untold Story of Victor Rothschild",
-    "author": "Roley Thomas",
-    "status": "available",
-    "note": "Listed under Rights available"
-   },
-   {
     "book": "The Spy War Against Hitler 1939-41: The International Effort to Watch the Third Reich",
     "author": "R T Howard",
     "status": "available",
@@ -4873,10 +4861,35 @@
     "author": "Anthony Everitt",
     "status": "available",
     "note": "Listed under Rights available"
+   },
+   {
+    "book": "A Cascade of Callousness: How Children Become Psychopaths",
+    "author": "John Marshall",
+    "status": "available",
+    "note": "Rights available (added on monthly re-read 2026-12-01)"
+   },
+   {
+    "book": "The Last Secret: Victor Rothschild and the Cambridge Spies",
+    "author": "Roley Thomas",
+    "status": "available",
+    "note": "Rights available (added on monthly re-read 2026-12-01)"
+   },
+   {
+    "book": "The Vatican’s Man in the SS: : The German Monk Who Tried to Kill Hitler and End the War—and Why FDR and Churchill Refused",
+    "author": "Tony David",
+    "status": "available",
+    "note": "Rights available (added on monthly re-read 2026-12-01)"
+   },
+   {
+    "book": "Their Wall: Tales from East Germany’s Cold War Borders",
+    "author": "Vivien Marsh",
+    "status": "available",
+    "note": "Rights available (added on monthly re-read 2026-12-01)"
    }
   ],
   "last_refresh_asked": "",
-  "note": "Loaded by the rights run 2026-11-05 from the public TV & Film page. status: available = listed under 'Rights available' with no producer; optioned = under 'Recent Options' or marked 'to <producer>'; option_lapsed = under 'Options that have lapsed' only (not stated available). No agency email recorded in agencies.json."
+  "note": "Loaded by the rights run 2026-11-05 from the public TV & Film page. status: available = listed under 'Rights available' with no producer; optioned = under 'Recent Options' or marked 'to <producer>'; option_lapsed = under 'Options that have lapsed' only (not stated available). No agency email recorded in agencies.json. Re-read 2026-12-01 (monthly): 4 titles added, 2 removed from the page (In the City of God, The Spy and the Saboteur; the same authors now list The Vatican’s Man in the SS and The Last Secret).",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "DHH Literary Agency",
@@ -5195,7 +5208,8 @@
    }
   ],
   "last_refresh_asked": "",
-  "note": "Frontlist pages loaded (each has a TV & FILM RIGHTS line; SOLD recorded as optioned). Backlist pages carry no screen-rights line and are not loaded. Mostly fiction; two non-fiction titles."
+  "note": "Frontlist pages loaded (each has a TV & FILM RIGHTS line; SOLD recorded as optioned). Backlist pages carry no screen-rights line and are not loaded. Mostly fiction; two non-fiction titles.",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Blake Friedmann",
@@ -5575,7 +5589,8 @@
    }
   ],
   "fetch_problems": "None; full 68-page PDF read via pdftotext. Includes Associate Agencies section (pp.60-67).",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Graham Maw Christie",
@@ -5768,7 +5783,8 @@
    }
   ],
   "last_refresh_asked": "",
-  "note": "Titles appear only on cover images; read from the rendered pages. Guide names enquiries@grahammawchristie.com for office enquiries and film/TV rights. The Positive Planner and Veganuary Cookbook show no author on the cover."
+  "note": "Titles appear only on cover images; read from the rendered pages. Guide names enquiries@grahammawchristie.com for office enquiries and film/TV rights. The Positive Planner and Veganuary Cookbook show no author on the cover.",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Penguin Random House UK",
@@ -6106,7 +6122,8 @@
    }
   ],
   "fetch_problems": "",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "HarperCollins UK",
@@ -6834,7 +6851,8 @@
    }
   ],
   "fetch_problems": "",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "BookEnds Literary Agency",
@@ -7358,7 +7376,8 @@
    }
   ],
   "fetch_problems": "No film/TV contact email printed; per-title 'Film Agent' co-agents named where given (in notes).",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Storm Literary Agency",
@@ -7828,7 +7847,8 @@
    }
   ],
   "fetch_problems": "",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "David Higham Associates",
@@ -8448,7 +8468,8 @@
    }
   ],
   "fetch_problems": "None; full 102-page PDF read via pdftotext. 'Recent and Upcoming Publications' and 'Prizes 2026' list pages (bare title/author lists, no rights info) not loaded as titles.",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Jenny Brown Associates",
@@ -8648,7 +8669,8 @@
    }
   ],
   "fetch_problems": "None; full 24-page PDF read via pdftotext.",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Rogers, Coleridge & White",
@@ -9046,7 +9068,8 @@
    }
   ],
   "fetch_problems": "None; full 61-page PDF read via pdftotext. Three non-Latin-script titles (Arabic x2, Japanese, Chinese) recorded by their printed English bracket titles.",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Aitken Alexander Associates",
@@ -9354,7 +9377,8 @@
    }
   ],
   "fetch_problems": "",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "The Gernert Company",
@@ -9644,7 +9668,8 @@
    }
   ],
   "fetch_problems": "No film/TV contact printed; guide lists only translation co-agents and Rebecca Gardner / Will Roberts for 'all other markets'.",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Bonnier Books UK",
@@ -10408,7 +10433,8 @@
    }
   ],
   "fetch_problems": "",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Dystel, Goderich & Bourret",
@@ -10578,7 +10604,8 @@
    }
   ],
   "fetch_problems": "Newsletter, not a rights guide; no film/TV contact printed. Loaded the 24 'Up And Coming For Submission' titles plus the 2 film options in 'Rights Round Up'; the remaining Rights Round Up translation/audio deals and Recent Sales (publisher deals) were not loaded as they are not offered rights.",
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Northbank Talent Management",
@@ -11364,7 +11391,8 @@
     "note": "In the catalogue (header: 'Select book publications with film/TV rights available') but no title-level rights line."
    }
   ],
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  },
  {
   "agency": "Comma Press",
@@ -11564,6 +11592,7 @@
     "note": "'All rights to the Lovejoy novels and his stand alone novels are available' (no separate film/TV line)"
    }
   ],
-  "last_refresh_asked": ""
+  "last_refresh_asked": "",
+  "last_reread": "2026-12-01"
  }
 ]
