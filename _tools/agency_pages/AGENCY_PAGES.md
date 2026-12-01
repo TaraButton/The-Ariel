@@ -80,6 +80,17 @@ and lost each title's history. Lucy Fawcett (Sheil Land) also asked not to have 
   brief matches a backlist title, we ask the agency first.
 - Save API: `catalogue: {add:[ids], remove:[ids]}` and `confirm_catalogue: true` on `agency_save`.
 
+## Lessons from the 1 Dec 2026 deploy
+- Never fetch a new `rights.js?v=<new version>` address until the page shell on theariel.tv shows that version.
+  Cloudflare caches the script for four hours under whatever address is asked for, so one early check stored the OLD
+  script under the NEW address. The Make Cloudflare proxy can read but cannot purge the cache; the cure is another
+  version bump (VER in build.py plus the six shells) and a push. To test before the shell changes, add a throwaway
+  query such as `&nocache=123`.
+- When an agency has sent its own available-titles list, that list is its rights catalogue: load it as the catalogue
+  (status available, confirmed, their own descriptions word for word, `source: agency-list:<date>`) and leave the
+  website titles on the backlist. Sheil Land, 1 Dec: 46 titles from Lucy Fawcett's "Books available for adaptation
+  2026"; only 12 of them were on the website list, 34 were added. Script: The Ariel HQ/Business Strategy/Agent_Outreach/Agency_Pages/sheil-land-source/.
+
 ## Admin ops
 `agency_seed {seed, replace}` · `agency_link {slug}` · `agency_list` (visibility, last save, last view) · `agency_curate {slug, dry}`.
 

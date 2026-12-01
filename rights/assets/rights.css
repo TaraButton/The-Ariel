@@ -267,3 +267,12 @@ dialog::backdrop{background:rgba(27,31,59,.55)}
 .story{font-size:14px;font-style:italic;color:var(--gold-deep);margin:4px 0 0}
 .card .story{font-size:13.5px}
 .entry .story{font-size:11px;margin:1.5mm 0 0}
+
+/* Keep brand colours when the guide is saved as a PDF: browsers drop backgrounds in print unless told otherwise (1 Dec 2026) */
+html,body,body *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* Guide pagination (1 Dec 2026): no blank page after the back cover; short sections run on together */
+.back{break-after:auto}
+.pg.flow.runon{break-after:auto}
+.pg.flow.cont{margin-top:12mm}
+.gh,.pg.flow>.gk{break-after:avoid}
+@media print{#app~*{display:none!important}}

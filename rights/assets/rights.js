@@ -892,8 +892,8 @@
     html += '<section class="pg" id="contents"><div class="gk">' + esc(gt) + (ag.season ? ' &middot; ' + esc(ag.season) : '') + '</div><h1 class="gh">' + esc(AU || name) + '</h1>' +
       (ag.intro ? '<p style="font-size:14px;max-width:150mm">' + esc(ag.intro) + '</p>' : '') +
       '<ul class="toc">' + (highlights.length ? '<li><a href="#s-highlights">Under option &amp; adapted</a><span>' + highlights.length + '</span></li>' : '') +
-      fo.map(function (s, i) { return '<li><a href="#s-' + i + '">' + esc(s) + '</a><span>' + fg[s].length + ' titles</span></li>'; }).join('') +
-      (back.length ? '<li><a href="#s-list">' + (front.length ? 'The full list' : 'All titles') + '</a><span>' + back.length + ' titles</span></li>' : '') +
+      fo.map(function (s, i) { return '<li><a href="#s-' + i + '">' + esc(s) + '</a><span>' + fg[s].length + (fg[s].length === 1 ? ' title' : ' titles') + '</span></li>'; }).join('') +
+      (back.length ? '<li><a href="#s-list">' + (front.length ? 'The full list' : 'All titles') + '</a><span>' + back.length + (back.length === 1 ? ' title' : ' titles') + '</span></li>' : '') +
       (AU ? '' : '<li><a href="#s-index">Index of authors</a><span></span></li>') + '<li><a href="#s-contact">Contact</a><span></span></li></ul>' +
       '<div class="howto"><div><h3>Interested in a title?</h3><p>Click <b>Enquire</b> next to it, or scan its QR code with your phone camera, and you’ll be introduced to ' + esc(ag.contact_name || name) + ' by email.</p>' +
       '<p style="margin:0">The live list, always up to date: <a href="' + esc(catUrl) + '">' + esc(catUrl.replace('https://', '')) + '</a></p></div>' +
@@ -905,8 +905,10 @@
         return '<div class="hl">' + coverHtml(t, '') + '<b>' + esc(t.title) + '</b>' + esc(t.author) + '<br><span style="color:var(--gold-deep)">' + esc(STATUS[eff(t)].long) + (lapseText(t) ? ' ' + esc(lapseText(t)) : '') + '</span>' + (t.story ? '<br>' + esc(t.story) : '') + (t.credentials ? '<br>' + esc(t.credentials) : '') + '</div>';
       }).join('') + '</div></section>';
     }
+    /* Short sections (one or two titles) share a page with the next short section instead of each taking a page. */
+    function isShort(k) { return k >= 0 && k < fo.length && fg[fo[k]].length <= 2; }
     fo.forEach(function (s, i) {
-      html += '<section class="pg flow" id="s-' + i + '"><div class="gk">' + esc(name) + '</div><h2 class="gh" style="font-size:46px;border-bottom:3px solid var(--gold);padding-bottom:4mm">' + esc(s) + '</h2>' +
+      html += '<section class="pg flow' + (isShort(i) && isShort(i + 1) ? ' runon' : '') + (isShort(i) && isShort(i - 1) ? ' cont' : '') + '" id="s-' + i + '"><div class="gk">' + esc(name) + '</div><h2 class="gh" style="font-size:46px;border-bottom:3px solid var(--gold);padding-bottom:4mm">' + esc(s) + '</h2>' +
         '<div class="slimgrid">' + fg[s].sort(sort).map(entry).join('') + '</div></section>';
     });
     if (back.length) {
