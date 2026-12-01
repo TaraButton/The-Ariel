@@ -15,7 +15,7 @@ import os, sys, html
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">')
-VER = '20261111a'
+VER = '20261126a'
 
 def shell(view, slug, name, title, desc, depth):
     up = '../' * depth
@@ -48,7 +48,7 @@ def build(slug, name):
     base = os.path.join(ROOT, 'rights', slug)
     pages = {
         'index.html': ('catalogue', f'{name} - Film & TV rights | The Ariel', f'Titles from {name} available for film and television adaptation.', 1),
-        'edit/index.html': ('edit', f'{name} - your rights list | The Ariel', 'Private page for the agency.', 2),
+        'edit/index.html': ('edit', f'{name} - your backlist and rights catalogue | The Ariel', 'Private page for the agency.', 2),
         'guide/index.html': ('guide', f'{name} - Film & TV Rights Guide', f'Rights guide from {name}.', 2),
     }
     for rel, (view, title, desc, depth) in pages.items():

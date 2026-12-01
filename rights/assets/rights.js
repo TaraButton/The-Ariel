@@ -2,7 +2,9 @@
  *   catalogue  /rights/<slug>/          (also the enquiry page when ?t=ID)
  *   edit       /rights/<slug>/edit/?k=  (the agency's private page)
  *   guide      /rights/<slug>/guide/    (print-ready rights guide; ?k= shows the draft before going public)
- * Data comes from the Review of Reviews Apps Script (Agencies.js). 10 Nov 2026. */
+ * Data comes from the Review of Reviews Apps Script (Agencies.js). 10 Nov 2026.
+ * 26 Nov 2026: every title on a page is the agency's private BACKLIST (inventory, no rights status shown);
+ * the RIGHTS CATALOGUE is the selection they curate from it (in_guide === true). Producers only see the catalogue. */
 (function () {
   'use strict';
   var ENDPOINT = 'https://script.google.com/macros/s/AKfycbz2LY8eW--gMExOT-SkEgxytey5bBdULHkRTsjokCtukJJqQViFYG4PmiUPZQx0ENCqAw/exec';
@@ -49,6 +51,8 @@
   /* Some agencies represent other agencies' lists (Catapult handles CMM's screen rights). */
   function viaOf(t, ag) { return t.via_agency || (ag && (ag.short || ag.name)) || ''; }
   function vias(titles, ag) { var o = []; titles.forEach(function (t) { var v = viaOf(t, ag); if (o.indexOf(v) < 0) o.push(v); }); return o.length > 1 ? o : []; }
+  function inCat(t) { return t.in_guide === true; }
+  function storyHtml(t, cls) { return t.story ? '<p class="' + (cls || 'story') + '">' + esc(t.story) + '</p>' : ''; }
   function seriesText(t) { return t.series ? t.series + (t.series_no ? ' #' + t.series_no : '') : ''; }
   function yearNum(t) { var m = /(\d{4})/.exec(t.pub_date || t.year || ''); return m ? +m[1] : 0; }
   function sorter(kind) {
@@ -160,7 +164,7 @@
           '<div><div class="kicker" style="color:var(--gold-light);font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase">' + esc(ag.name) + ' &middot; Screen rights enquiry</div>' +
           '<h1>' + esc(t.title) + '</h1><div style="color:#E9E5DD">' + esc(t.author) + (when(t) ? ' &middot; ' + esc(when(t)) : '') + '</div>' +
           '<div style="margin-top:8px">' + chip(eff(t)) + (lapse ? ' <span style="font-size:13px;color:#E9E5DD">' + esc(lapse) + '</span>' : '') + '</div></div></div>' +
-          '<div class="dlg-b">' + (t.pitch ? '<p style="margin-top:0">' + esc(t.pitch) + '</p>' : '') + (t.credentials ? '<p style="color:var(--muted);font-style:italic">' + esc(t.credentials) + '</p>' : '') +
+          '<div class="dlg-b">' + storyHtml(t) + (t.pitch ? '<p style="margin-top:0">' + esc(t.pitch) + '</p>' : '') + (t.credentials ? '<p style="color:var(--muted);font-style:italic">' + esc(t.credentials) + '</p>' : '') +
           enquiryForm(t, ag, via) + '</div></article>' +
           (ag.visibility !== 'private' ? '<p style="text-align:center"><a href="./">See every title from ' + esc(ag.name) + '</a></p>' : '') + '</div>';
         wireEnquiry(app, t, ag, via);
@@ -247,7 +251,7 @@
         '<div>' + chip(eff(t)) + (t.genre ? ' <span class="count">' + esc(t.genre) + '</span>' : '') + '</div>' +
         '<h3>' + esc(t.title) + '</h3><div class="by">' + esc(t.author) + (when(t) ? ' &middot; ' + esc(when(t)) : '') + '</div>' +
         (seriesText(t) || t.aka || V.length ? '<div class="count">' + [seriesText(t), t.aka ? 'also published as ' + t.aka : '', V.length ? 'via ' + viaOf(t, ag) : ''].filter(Boolean).map(esc).join(' &middot; ') + '</div>' : '') +
-        (lapse ? '<div class="count">' + esc(lapse) + '</div>' : '') +
+        (lapse ? '<div class="count">' + esc(lapse) + '</div>' : '') + storyHtml(t) +
         (t.pitch ? '<p class="pitch">' + esc(t.pitch.length > 260 ? t.pitch.slice(0, 250) + '…' : t.pitch) + '</p>' : '') +
         (t.credentials ? '<p class="cred">' + esc(t.credentials) + '</p>' : '') +
         '<div class="act"><button class="btn small" type="button" data-enq="' + esc(t.id) + '">' + ICON.mail + 'Enquire</button></div></div></article>';
@@ -280,10 +284,13 @@
   }
 
   function Editor(ag, titles, enquiries) {
-    document.title = ag.name + ' - your rights list | The Ariel';
+    document.title = ag.name + ' - your backlist and rights catalogue | The Ariel';
     var byId = {}; titles.forEach(function (t) { byId[t.id] = t; });
-    var pending = {}, pendingAgency = null, timer = null;
-    var state = { q: '', sort: 'author', f: 'all', tab: 'titles' };
+    var pending = {}, pendingAgency = null, timer = null, catAdd = {}, catRemove = {};
+    var state = { tab: 'cat', cat: { q: '', sort: 'author', f: 'all' }, back: { q: '', sort: 'author', f: 'all' } };
+    var startedWith = titles.filter(inCat).length;
+    var recentFrom = new Date().getFullYear() - 2;
+    function isRecent(t) { return (t.stage && t.stage !== 'Published') || yearNum(t) >= recentFrom; }
     var guideUrl = '../guide/?k=' + encodeURIComponent(K);
     function authorDocUrl(a) { return guideUrl + '&author=' + encodeURIComponent(a); }
     var EV = vias(titles, ag);
@@ -292,37 +299,43 @@
     app.innerHTML =
       '<section class="hero ed-hero"><div class="wrap">' +
       '<div class="kicker">Private &middot; only you can see this page</div>' +
-      '<h1>' + esc(ag.name) + ': your film &amp; TV rights list</h1>' +
-      '<p>We’ve built this from your website so you don’t have to start from scratch. Titles are set to <b>available</b> unless your website told us otherwise. Change anything that isn’t right, add what’s missing, then confirm. ' +
-      'Your rights guide, with an Enquire link and QR code for every title, builds itself from this list.</p>' +
+      '<h1>' + esc(ag.name) + ': your backlist and rights catalogue</h1>' +
+      '<p>We’ve built your <b>backlist</b> from your website so you don’t have to start from scratch. It’s your working list, and only you see it. ' +
+      'Your <b>rights catalogue</b> is the selection you choose from it, and it’s the only part producers ever see. ' +
+      (startedWith ? 'We’ve started it with your most recent titles: add or take away any title in one click. ' : 'Add any title to it in one click. ') +
+      'Your rights guide, with an Enquire link and QR code for every title, builds itself from your catalogue.</p>' +
       '<div class="stats" id="stats"></div>' +
       '<div class="ed-actions">' +
-      '<button class="btn primary" type="button" id="confirm-all">' + ICON.check + '<span>Everything else is correct: confirm all</span></button>' +
+      '<button class="btn primary" type="button" id="confirm-all">' + ICON.check + '<span>My catalogue is correct: confirm it</span></button>' +
       '<a class="btn" href="' + esc(guideUrl) + '" target="_blank" rel="noopener">' + ICON.doc + 'Rights guide (PDF)</a>' +
       '<button class="btn" type="button" data-goto="share">' + ICON.share + 'Share settings</button>' +
       '<button class="btn" type="button" id="export">' + ICON.doc + 'Download spreadsheet</button>' +
       '<span class="save-state" id="save" role="status" style="color:#E9E5DD"></span></div>' +
       '<p class="meta" style="margin-top:16px">Free for agencies. Your page is private unless you choose otherwise. Anything you add that isn’t public, like unpublished titles, option dates and notes, is never shared.</p></div></section>' +
       '<div class="wrap"><div class="tabs" role="tablist">' +
-      [['titles', 'Your titles'], ['add', 'Add titles'], ['guide', 'Guide & book fairs'], ['enq', 'Enquiries' + (enquiries.length ? ' (' + enquiries.length + ')' : '')], ['share', 'Sharing']].map(function (x) {
-        return '<button class="tab" role="tab" type="button" id="tab-' + x[0] + '" aria-controls="p-' + x[0] + '" aria-selected="' + (x[0] === 'titles') + '" data-tab="' + x[0] + '">' + x[1] + '</button>';
+      [['cat', 'Rights catalogue'], ['back', 'Backlist'], ['add', 'Add titles'], ['guide', 'Guide & book fairs'], ['enq', 'Enquiries' + (enquiries.length ? ' (' + enquiries.length + ')' : '')], ['share', 'Sharing']].map(function (x) {
+        return '<button class="tab" role="tab" type="button" id="tab-' + x[0] + '" aria-controls="p-' + x[0] + '" aria-selected="' + (x[0] === 'cat') + '" data-tab="' + x[0] + '">' + x[1] + '</button>';
       }).join('') + '</div>' +
-      '<div class="panel" role="tabpanel" id="p-titles" aria-labelledby="tab-titles"></div>' +
+      '<div class="panel" role="tabpanel" id="p-cat" aria-labelledby="tab-cat"></div>' +
+      '<div class="panel" role="tabpanel" id="p-back" aria-labelledby="tab-back" hidden></div>' +
       '<div class="panel" role="tabpanel" id="p-add" aria-labelledby="tab-add" hidden></div>' +
       '<div class="panel" role="tabpanel" id="p-guide" aria-labelledby="tab-guide" hidden></div>' +
       '<div class="panel" role="tabpanel" id="p-enq" aria-labelledby="tab-enq" hidden></div>' +
       '<div class="panel" role="tabpanel" id="p-share" aria-labelledby="tab-share" hidden></div></div>' +
       '<input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>' +
-      '<footer class="site" style="margin-top:40px">The Ariel matches the story topline to producers. When a producer is a match and rights are available, we introduce them to you by email. We never pass on manuscripts or take part in negotiations. &middot; <a href="mailto:tara@theariel.tv">tara@theariel.tv</a></footer>';
+      '<footer class="site" style="margin-top:40px">Only you see your backlist. Producers only ever see your rights catalogue. If a producer’s brief matches a title on your backlist, we ask you first. The Ariel matches the story topline to producers. When a producer is a match and rights are available, we introduce them to you by email. We never pass on manuscripts or take part in negotiations. &middot; <a href="mailto:tara@theariel.tv">tara@theariel.tv</a></footer>';
 
     function stats() {
-      var c = { all: titles.length, available: 0, optioned: 0, produced: 0, check: 0, unconf: 0 };
-      titles.forEach(function (t) { c[t.status] = (c[t.status] || 0) + 1; if (!t.confirmed) c.unconf++; });
-      $('#stats').innerHTML = [['all', 'Titles'], ['available', 'Available'], ['optioned', 'Under option'], ['produced', 'Adapted'], ['unconf', 'Still to confirm']].map(function (x) {
+      var c = { all: titles.length, cat: 0, unconf: 0 };
+      titles.forEach(function (t) { if (inCat(t)) { c.cat++; if (!t.confirmed) c.unconf++; } });
+      $('#stats').innerHTML = [['all', 'On your backlist'], ['cat', 'In your catalogue'], ['unconf', 'Catalogue titles to confirm']].map(function (x) {
         return '<div class="stat"><b>' + (c[x[0]] || 0) + '</b><span>' + x[1] + '</span></div>';
       }).join('');
       var b = $('#confirm-all');
-      if (!c.unconf) { b.disabled = true; b.querySelector('span').textContent = 'All confirmed'; }
+      b.disabled = !c.unconf;
+      b.querySelector('span').textContent = c.unconf ? 'My catalogue is correct: confirm ' + (c.unconf === 1 ? 'it' : 'all ' + c.unconf) : (c.cat ? 'Catalogue confirmed' : 'Nothing to confirm yet');
+      $('#tab-cat').textContent = 'Rights catalogue (' + c.cat + ')';
+      $('#tab-back').textContent = 'Backlist (' + c.all + ')';
     }
 
     /* saving */
@@ -334,7 +347,8 @@
       var list = Object.keys(pending).map(function (id) { var t = Object.assign({}, pending[id]); return t; });
       var payload = Object.assign({ action: 'agency_save', slug: SLUG, k: K, titles: list }, extra || {});
       if (pendingAgency) payload.agency = pendingAgency;
-      pending = {}; pendingAgency = null;
+      if (Object.keys(catAdd).length || Object.keys(catRemove).length) payload.catalogue = { add: Object.keys(catAdd), remove: Object.keys(catRemove) };
+      pending = {}; pendingAgency = null; catAdd = {}; catRemove = {};
       return post(payload).then(function (r) {
         if (!r.ok) { setSave(r.message || 'Not saved. Please try again.', 'err'); return r; }
         (r.added || []).forEach(function (a) {
@@ -345,71 +359,134 @@
         return r;
       }).catch(function () { setSave('Offline: changes not saved yet', 'err'); });
     }
-    window.addEventListener('beforeunload', function (e) { if (Object.keys(pending).length || pendingAgency) { flush(); e.preventDefault(); e.returnValue = ''; } });
+    window.addEventListener('beforeunload', function (e) { if (Object.keys(pending).length || pendingAgency || Object.keys(catAdd).length || Object.keys(catRemove).length) { flush(); e.preventDefault(); e.returnValue = ''; } });
+    /* Quick add / back to backlist. One click, nothing asked; a quick-added title stays "To confirm". */
+    function setCat(list, on) {
+      var n = 0;
+      list.forEach(function (t) {
+        if (inCat(t) === on) return;
+        t.in_guide = on; n++;
+        if (t._tmp) { pending[t.id] = Object.assign({}, t, { id: '' }); return; }
+        if (on) { catAdd[t.id] = 1; delete catRemove[t.id]; } else { catRemove[t.id] = 1; delete catAdd[t.id]; }
+      });
+      if (n) { schedule(); stats(); redraw(); }
+      return n;
+    }
+    function redraw() { if (state.tab === 'cat' || state.tab === 'back') rows(); }
 
     /* tabs */
     function showTab(name) {
       state.tab = name;
       $$('.tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === name); });
       $$('.panel').forEach(function (p) { p.hidden = p.id !== 'p-' + name; });
-      ({ titles: drawTitles, add: drawAdd, guide: drawGuide, enq: drawEnq, share: drawShare })[name]();
+      $$('.rowsbox').forEach(function (b) { b.innerHTML = ''; });
+      ({ cat: drawTitles, back: drawTitles, add: drawAdd, guide: drawGuide, enq: drawEnq, share: drawShare })[name]();
     }
     $$('.tab').forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.tab); }); });
     $$('[data-goto]').forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.goto); $('.tabs').scrollIntoView({ behavior: 'smooth' }); }); });
 
     $('#confirm-all').addEventListener('click', function () {
-      var n = titles.filter(function (t) { return !t.confirmed; }).length;
-      titles.forEach(function (t) { t.confirmed = true; });
+      var list = titles.filter(function (t) { return inCat(t) && !t.confirmed; }), n = list.length;
+      list.forEach(function (t) { t.confirmed = true; });
       setSave('Saving…');
-      flush({ confirm_all: true }).then(function (r) { if (r && r.ok) { toast(n + ' titles confirmed. Thank you!'); stats(); if (state.tab === 'titles') drawTitles(); } });
+      flush({ confirm_catalogue: true }).then(function (r) { if (r && r.ok) { toast(n + (n === 1 ? ' title' : ' titles') + ' confirmed. Thank you!'); stats(); redraw(); } });
     });
 
-    /* titles tab */
+    /* rights catalogue and backlist tabs (one renderer, two modes) */
     function drawTitles() {
-      var p = $('#p-titles');
+      var mode = state.tab, p = $('#p-' + mode), st = state[mode];
       if (!p.dataset.ready) {
         p.dataset.ready = '1';
-        p.innerHTML = '<div class="tools" style="margin:0 -16px;padding-inline:16px"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
-          '<input type="search" id="eq" placeholder="Search your titles" aria-label="Search your titles">' +
-          '<label class="sr" for="esort">Sort</label><select id="esort"><option value="author">Author A to Z</option><option value="date">Publication date, newest</option><option value="title">Title A to Z</option><option value="recent">Recently changed</option></select>' +
-          '<div class="chips" role="group" aria-label="Show">' + [['all', 'All'], ['unconf', 'To confirm'], ['available', 'Available'], ['optioned', 'Under option'], ['produced', 'Adapted'], ['check', 'To check'], ['not_available', 'Not available']].concat(EV.map(function (v) { return ['via:' + v, v]; })).map(function (x) {
+        var chips = mode === 'cat' ?
+          [['all', 'All'], ['unconf', 'To confirm'], ['available', 'Available'], ['optioned', 'Under option'], ['produced', 'Adapted'], ['check', 'To check'], ['not_available', 'Not available']] :
+          [['all', 'All'], ['out', 'Not in my catalogue'], ['in', 'In my catalogue'], ['recent', 'Last two years']];
+        p.innerHTML = '<p class="tab-intro">' + (mode === 'cat' ?
+            '<b>This is what producers see</b>, in your rights guide and, if you choose to share it, your online catalogue. Set each title’s rights and add a line of its story so far.' :
+            '<b>Only you see this.</b> It’s everything we found on your website, with no rights status attached. Add any title to your rights catalogue in one click.') + '</p>' +
+          '<div class="tools" style="margin:0 -16px;padding-inline:16px"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +
+          '<input type="search" class="eq" placeholder="' + (mode === 'cat' ? 'Search your catalogue' : 'Search your backlist: title or author') + '" aria-label="' + (mode === 'cat' ? 'Search your catalogue' : 'Search your backlist') + '">' +
+          '<label class="sr" for="esort-' + mode + '">Sort</label><select class="esort" id="esort-' + mode + '"><option value="author">Author A to Z</option><option value="date">Publication date, newest</option><option value="title">Title A to Z</option><option value="recent">Recently changed</option></select>' +
+          '<div class="chips" role="group" aria-label="Show">' + chips.concat(EV.map(function (v) { return ['via:' + v, v]; })).map(function (x) {
             return '<button type="button" class="fchip" data-f="' + esc(x[0]) + '" aria-pressed="' + (x[0] === 'all') + '">' + esc(x[1]) + '</button>';
-          }).join('') + '</div><span class="count" id="ecount" aria-live="polite"></span></div></div><div id="rows" style="margin-top:14px"></div>';
-        $('#eq').addEventListener('input', function (e) { state.q = e.target.value; rows(); });
-        $('#esort').addEventListener('change', function (e) { state.sort = e.target.value; rows(); });
-        $$('.fchip', p).forEach(function (b) { b.addEventListener('click', function () { state.f = b.dataset.f; $$('.fchip', p).forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); rows(); }); });
-        $('#rows').addEventListener('change', onRowChange);
-        $('#rows').addEventListener('input', onRowInput);
-        $('#rows').addEventListener('click', onRowClick);
+          }).join('') + '</div><span class="count ecount" aria-live="polite"></span></div>' +
+          (mode === 'back' ? '<div class="bulk"><button type="button" class="btn small dark" data-bulk="shown"></button><button type="button" class="btn small" data-bulk="recent"></button>' +
+            '<span class="count">Tip: search an author, then add everything shown.</span></div>' : '') + '</div>' +
+          '<div class="rowsbox" style="margin-top:14px"></div>';
+        $('.eq', p).addEventListener('input', function (e) { st.q = e.target.value; rows(); });
+        $('.esort', p).addEventListener('change', function (e) { st.sort = e.target.value; rows(); });
+        $$('.fchip', p).forEach(function (b) { b.addEventListener('click', function () { st.f = b.dataset.f; $$('.fchip', p).forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); rows(); }); });
+        var box = $('.rowsbox', p);
+        box.addEventListener('change', onRowChange);
+        box.addEventListener('input', onRowInput);
+        box.addEventListener('click', onRowClick);
+        $$('[data-bulk]', p).forEach(function (b) {
+          b.addEventListener('click', function () {
+            var list = (b.dataset.bulk === 'shown' ? listFor('back') : titles.filter(isRecent)).filter(function (t) { return !inCat(t); });
+            var n = setCat(list, true);
+            if (n) toast(n + (n === 1 ? ' title' : ' titles') + ' added to your rights catalogue');
+          });
+        });
       }
       rows();
     }
+    function listFor(mode) {
+      var st = state[mode], q = st.q.toLowerCase();
+      return titles.filter(function (t) {
+        if (mode === 'cat' && !inCat(t)) return false;
+        if (q && (t.title + ' ' + t.author + ' ' + (t.series || '')).toLowerCase().indexOf(q) < 0) return false;
+        if (st.f === 'all') return true;
+        if (st.f.indexOf('via:') === 0) return viaOf(t, ag) === st.f.slice(4);
+        if (st.f === 'unconf') return !t.confirmed;
+        if (st.f === 'in') return inCat(t);
+        if (st.f === 'out') return !inCat(t);
+        if (st.f === 'recent') return isRecent(t);
+        return t.status === st.f;
+      }).sort(sorter(st.sort));
+    }
     function rows() {
-      var q = state.q.toLowerCase();
-      var list = titles.filter(function (t) {
-        if (q && (t.title + ' ' + t.author).toLowerCase().indexOf(q) < 0) return false;
-        if (state.f === 'unconf') return !t.confirmed;
-        if (state.f.indexOf('via:') === 0) return viaOf(t, ag) === state.f.slice(4);
-        if (state.f !== 'all') return t.status === state.f;
-        return true;
-      }).sort(sorter(state.sort));
-      $('#ecount').textContent = list.length + ' of ' + titles.length;
+      var mode = state.tab, p = $('#p-' + mode), list = listFor(mode);
+      var total = mode === 'cat' ? titles.filter(inCat).length : titles.length;
+      $('.ecount', p).textContent = list.length + ' of ' + total;
+      if (mode === 'back') {
+        var shownOut = list.filter(function (t) { return !inCat(t); }).length, recentOut = titles.filter(function (t) { return isRecent(t) && !inCat(t); }).length;
+        var all = state.back.f === 'all' && !state.back.q;
+        var bs = $('[data-bulk=shown]', p), br = $('[data-bulk=recent]', p);
+        bs.textContent = shownOut ? (all ? 'Add all ' + shownOut + ' to my catalogue' : 'Add the ' + shownOut + ' shown to my catalogue') : (all ? 'Everything is in your catalogue' : 'All of these are in your catalogue');
+        bs.disabled = !shownOut;
+        br.textContent = recentOut ? 'Add the last two years (' + recentOut + ')' : 'Last two years: all added';
+        br.disabled = !recentOut;
+      }
       var shown = list.slice(0, 400);
-      $('#rows').innerHTML = shown.map(rowHtml).join('') + (list.length > 400 ? '<p class="count">Showing the first 400. Use search to find others.</p>' : '');
+      $('.rowsbox', p).innerHTML = (shown.length ? shown.map(rowHtml).join('') :
+        (mode === 'cat' && !total ? '<div class="box"><h2>Your catalogue is empty</h2><p class="lead">Choose the titles you want producers to see. One click each, or add them all.</p><button type="button" class="btn dark" data-act="goto-back">Choose from your backlist</button></div>' : '<p>No titles match.</p>')) +
+        (list.length > 400 ? '<p class="count">Showing the first 400. Use search to find others.</p>' : '');
     }
     function opt(v, cur, label) { return '<option value="' + esc(v) + '"' + (v === cur ? ' selected' : '') + '>' + esc(label || v || '-') + '</option>'; }
     function rowHtml(t) {
-      var id = esc(t.id);
+      var id = esc(t.id), cat = state.tab === 'cat';
       var sub = [t.author, when(t), t.form, seriesText(t), t.via_agency ? 'via ' + t.via_agency : ''].filter(Boolean).map(esc).join(' &middot; ');
-      return '<article class="trow' + (t.confirmed ? '' : ' unconf') + '" data-id="' + id + '">' +
+      var hiddenStatus = cat && (t.status === 'check' || t.status === 'not_available');
+      var head = '<article class="trow' + (cat && !t.confirmed ? ' unconf' : '') + (!cat && inCat(t) ? ' incat' : '') + '" data-id="' + id + '">' +
         '<div class="main"><button type="button" class="thumb' + (coverSrc(t) ? '' : ' ph') + '" data-act="cover" aria-label="Change cover for ' + esc(t.title) + '">' +
         (coverSrc(t) ? '<img class="thumb" src="' + esc(coverSrc(t)) + '" alt="" referrerpolicy="no-referrer">' : '<span class="t">Add cover</span>') + '</button>' +
         '<div><h3>' + esc(t.title) + '</h3><div class="sub">' + sub + '</div>' +
-        (t.credentials ? '<div class="sub" style="font-style:italic">' + esc(t.credentials) + '</div>' : '') +
-        (!t.confirmed ? '<div class="flag">Pre-filled by The Ariel from your website' + (t.cover_auto ? '; cover found automatically' : '') + (/^Blurb:/.test(t.agent_note || '') ? '; blurb is the publisher\u2019s description, word for word' : '') + '</div>' : '') + '</div>' +
+        (t.credentials ? '<div class="sub" style="font-style:italic">' + esc(t.credentials) + '</div>' : '');
+      if (!cat) {
+        return head + '</div><div class="ctl">' +
+          (inCat(t) ? '<span class="incat-l">' + ICON.check + 'In your catalogue</span><button class="btn small ghost" type="button" data-act="uncat" aria-label="Take ' + esc(t.title) + ' out of your catalogue">Take out</button>' :
+            '<button class="btn small dark" type="button" data-act="cat" aria-label="Add ' + esc(t.title) + ' to your rights catalogue">+ Quick add</button>') +
+          '<button class="btn small" type="button" data-act="more" aria-expanded="false">Details</button></div></div><div class="more"></div></article>';
+      }
+      return head +
+        (!t.confirmed ? '<div class="flag">Rights pre-filled by The Ariel from your website: please confirm' + (t.cover_auto ? '; cover found automatically' : '') + (/^Blurb:/.test(t.agent_note || '') ? '; blurb is the publisher’s description, word for word' : '') + '</div>' : '') +
+        (hiddenStatus ? '<div class="flag" style="color:var(--no)">Not shown to producers until its rights are set to available, under option or adapted</div>' : '') + '</div>' +
         '<div class="ctl"><label class="sr" for="st-' + id + '">Film/TV rights for ' + esc(t.title) + '</label>' +
         '<select class="status" id="st-' + id + '" data-k="status">' + ['available', 'optioned', 'produced', 'not_available', 'check'].map(function (s) { return opt(s, t.status, STATUS[s].long); }).join('') + '</select>' +
-        '<button class="btn small" type="button" data-act="more" aria-expanded="false">Details</button></div></div>' +
+        (!t.confirmed ? '<button class="btn small primary" type="button" data-act="confirm">' + ICON.check + 'Confirm</button>' : '') +
+        '<button class="btn small" type="button" data-act="more" aria-expanded="false">Details</button>' +
+        '<button class="btn small ghost" type="button" data-act="uncat" aria-label="Move ' + esc(t.title) + ' back to your backlist">Back to backlist</button></div></div>' +
+        '<div class="opt"><div class="field" style="flex:1 1 320px"><label for="sy-' + id + '">The story so far <span style="text-transform:none;font-weight:400">(optional, in your words; shown with the title)</span></label>' +
+        '<input id="sy-' + id + '" data-k="story" maxlength="400" value="' + esc(t.story || '') + '" placeholder="e.g. Adapted by the BBC in 1986; rights back with the estate since 2024"></div></div>' +
         (t.status === 'optioned' ? '<div class="opt"><div class="field"><label for="ol-' + id + '">Option lapses <span style="text-transform:none;font-weight:400">(recommended)</span></label><input type="date" id="ol-' + id + '" data-k="option_lapse" value="' + esc(t.option_lapse || '') + '"></div>' +
           '<div class="field"><label for="ot-' + id + '">Optioned to</label><input id="ot-' + id + '" data-k="optioned_to" value="' + esc(t.optioned_to || '') + '" placeholder="Production company (optional)"></div>' +
           '<label class="chk" style="margin-bottom:10px"><input type="checkbox" data-k="show_optioned_to"' + (t.show_optioned_to ? ' checked' : '') + '> Show who holds the option in my guide and catalogue</label></div>' : '') +
@@ -434,8 +511,8 @@
         '<div class="field"><label for="bi-' + id + '">About the author</label><textarea id="bi-' + id + '" data-k="bio">' + esc(t.bio || '') + '</textarea></div>' +
         '<div class="field"><label for="no-' + id + '">Private note (only you see this)</label><input id="no-' + id + '" data-k="agent_note" value="' + esc(t.agent_note || '') + '"></div>' +
         '<div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">' +
-        '<label class="chk"><input type="checkbox" data-k="in_guide"' + (t.in_guide !== false ? ' checked' : '') + '> Include in the guide and catalogue</label>' +
-        '<label class="chk"><input type="checkbox" data-k="highlight"' + (t.highlight ? ' checked' : '') + '> Feature at the front of the guide</label>' +
+        (state.tab === 'cat' ? '<label class="chk"><input type="checkbox" data-k="highlight"' + (t.highlight ? ' checked' : '') + '> Feature at the front of the guide</label>' :
+          (titles.filter(function (x) { return x.author === t.author && !inCat(x); }).length > 1 ? '<button type="button" class="btn small dark" data-act="cat-author">+ Add everything by ' + esc(t.author) + '</button>' : '')) +
         '<button type="button" class="btn small" data-act="cover">Change cover</button>' +
         (/^https/.test(t.cover || '') || /^img:/.test(t.cover || '') ? '<button type="button" class="btn small ghost" data-act="nocover">Remove cover</button>' : '') +
         '<a class="btn small ghost" href="' + esc(enquireUrl(t.id, 'web')) + '" target="_blank" rel="noopener">Preview enquiry page</a>' +
@@ -447,7 +524,7 @@
       if (k === 'praise_text') {
         t.praise = String(v).split('\n').map(function (l) { var m = /^(.*?)(?:\s+[-–]\s+([^-–]+))?$/.exec(l.trim()); return m && m[1] ? { quote: m[1].replace(/^["“']|["”']$/g, ''), by: m[2] || '' } : null; }).filter(Boolean);
       } else t[k] = v;
-      t.confirmed = true;
+      if (k === 'status' || k === 'option_lapse' || k === 'optioned_to') t.confirmed = true;
       queue(t);
     }
     function onRowChange(e) {
@@ -469,8 +546,16 @@
     var coverTarget = null;
     function onRowClick(e) {
       var b = e.target.closest('[data-act]'); if (!b) return;
+      if (b.dataset.act === 'goto-back') { showTab('back'); return; }
       var t = rowOf(b), row = b.closest('.trow');
-      if (b.dataset.act === 'more') {
+      if (b.dataset.act === 'cat') { setCat([t], true); toast('Added to your rights catalogue'); }
+      else if (b.dataset.act === 'uncat') { setCat([t], false); toast(state.tab === 'cat' ? 'Moved back to your backlist' : 'Taken out of your catalogue'); }
+      else if (b.dataset.act === 'cat-author') {
+        var n = setCat(titles.filter(function (x) { return x.author === t.author; }), true);
+        toast(n + (n === 1 ? ' title' : ' titles') + ' by ' + t.author + ' added to your rights catalogue');
+      }
+      else if (b.dataset.act === 'confirm') { t.confirmed = true; queue(t); stats(); row.outerHTML = rowHtml(t); }
+      else if (b.dataset.act === 'more') {
         var open = row.classList.toggle('open'); b.setAttribute('aria-expanded', open);
         if (open) { $('.more', row).innerHTML = moreHtml(t); var first = $('.more textarea', row); if (first) first.focus(); }
       } else if (b.dataset.act === 'cover') { coverTarget = t; $('#file').click(); }
@@ -478,6 +563,7 @@
       else if (b.dataset.act === 'delete') {
         if (!window.confirm('Remove “' + t.title + '” from your list?')) return;
         titles.splice(titles.indexOf(t), 1); delete byId[t.id];
+        delete catAdd[t.id]; delete catRemove[t.id];
         setSave('Saving…'); flush({ deletes: [t.id] }); row.remove(); stats();
       }
     }
@@ -533,7 +619,7 @@
       var p = $('#p-add');
       var todo = (ag.authors_to_add || []).filter(function (x) { return !x.done; });
       p.innerHTML =
-        '<div class="box"><h2>Add a title</h2><p class="lead">Include forthcoming books, titles on submission and proposals: producers often want to be first.</p>' +
+        '<div class="box"><h2>Add a title</h2><p class="lead">Include forthcoming books, titles on submission and proposals: producers often want to be first. Titles you add go straight into your rights catalogue.</p>' +
         '<form id="addf"><div class="grid2">' +
         '<div class="field"><label for="a-t">Title</label><input id="a-t" name="title" required></div>' +
         '<div class="field"><label for="a-a">Author</label><input id="a-a" name="author" required></div>' +
@@ -591,7 +677,7 @@
       var fairs = ag.fairs && ag.fairs.length ? ag.fairs : [{ fair: '', dates: '', where: '', who: '' }];
       var coverPrev = coverSrc({ cover: ag.cover_image || '' });
       p.innerHTML =
-        '<div class="box"><h2>Your rights guide</h2><p class="lead">Built from this list, always up to date. Every title gets an <b>Enquire</b> button and a QR code, so a producer reading it on screen or on paper can reach you in one step.</p>' +
+        '<div class="box"><h2>Your rights guide</h2><p class="lead">Built from your rights catalogue, always up to date. Every title gets an <b>Enquire</b> button and a QR code, so a producer reading it on screen or on paper can reach you in one step.</p>' +
         '<div class="grid2"><div class="field"><label for="g-t">Guide title</label><input id="g-t" data-a="guide_title" value="' + esc(ag.guide_title || 'Film & TV Rights Guide') + '"></div>' +
         '<div class="field"><label for="g-s">Season</label><input id="g-s" data-a="season" value="' + esc(ag.season || '') + '" placeholder="e.g. London Book Fair 2027"></div></div>' +
         '<div class="field"><label for="g-i">Welcome line (optional)</label><textarea id="g-i" data-a="intro" placeholder="A sentence about your list for producers">' + esc(ag.intro || '') + '</textarea></div>' +
@@ -610,7 +696,7 @@
         (function () {
           var au = {}; titles.forEach(function (t) { if (t.author) au[t.author] = (au[t.author] || 0) + 1; });
           var names = Object.keys(au).filter(function (a) { return au[a] > 1; }).sort(function (a, b) { return surname(a).localeCompare(surname(b)); });
-          return names.length ? '<div class="box"><h2>One author at a time</h2><p class="lead">A rights summary for one author: every title in series order, earlier titles, and where each one stands. Ready to send to a producer or an estate in one click.</p>' +
+          return names.length ? '<div class="box"><h2>One author at a time</h2><p class="lead">A rights summary for one author, built from your backlist: every title in series order, earlier titles, and where each one stands. It’s yours to send to a producer or an estate; nobody else can open it.</p>' +
             '<div style="columns:2 220px;font-size:14px;line-height:1.9">' + names.map(function (a) { return '<a href="' + esc(authorDocUrl(a)) + '" target="_blank" rel="noopener">' + esc(a) + '</a> <span class="count">' + au[a] + '</span>'; }).join('<br>') + '</div></div>' : '';
         })() +
         '<div class="box"><h2>Where to find you at the fairs</h2><p class="lead">Shown on your guide’s cover and your catalogue page.</p><div id="fairs">' +
@@ -649,10 +735,10 @@
     function drawShare() {
       var p = $('#p-share');
       var vis = ag.visibility || 'private';
-      p.innerHTML = '<div class="box"><h2>Who can see your list?</h2><p class="lead">Your rights guide PDF always works, whichever you choose: its Enquire links and QR codes open a page for that one title.</p>' +
-        [['private', 'Private', 'Only you. The Ariel uses it to match titles to producers’ briefs.'],
+      p.innerHTML = '<div class="box"><h2>Who can see your rights catalogue?</h2><p class="lead">Your backlist stays private whichever you choose. Your rights guide PDF always works: its Enquire links and QR codes open a page for that one title.</p>' +
+        [['private', 'Private', 'Only you. The Ariel matches your titles to producers’ briefs and introduces a producer to you when one fits.'],
          ['password', 'Password protected', 'Send the link and password to the producers and scouts you choose.'],
-         ['public', 'Public link', 'Anyone with the link can browse your catalogue: use it as your online rights list.']].map(function (x) {
+         ['public', 'Public link', 'Anyone with the link can browse your rights catalogue: use it as your online rights list.']].map(function (x) {
           return '<label class="radio"><input type="radio" name="vis" value="' + x[0] + '"' + (vis === x[0] ? ' checked' : '') + '><span><b>' + x[1] + '</b>' + x[2] + '</span></label>';
         }).join('') +
         '<div id="pwbox" class="field" style="margin-top:10px"' + (vis === 'password' ? '' : ' hidden') + '><label for="pw1">Password' + (ag.has_password ? ' (leave blank to keep the current one)' : '') + '</label>' +
@@ -697,13 +783,13 @@
       var cols = [['title', 'Title'], ['author', 'Author'], ['form', 'Form'], ['genre', 'Genre'], ['stage', 'Stage'], ['pub_date', 'Publication date'], ['year', 'Year'],
         ['status', 'Film/TV rights'], ['confirmed', 'Confirmed'], ['option_lapse', 'Option lapses'], ['optioned_to', 'Optioned to'], ['uk_pub', 'UK publisher'], ['us_pub', 'US publisher'],
         ['material', 'Material'], ['length', 'Length'], ['agent', 'Agent'], ['screen_agent', 'Film/TV agent'], ['rights_sold', 'Rights sold'], ['credentials', 'Awards and sales'],
-        ['pitch', 'Pitch / blurb'], ['bio', 'About the author'], ['agent_note', 'Private note'], ['in_guide', 'In guide'], ['highlight', 'Featured']];
+        ['story', 'The story so far'], ['pitch', 'Pitch / blurb'], ['bio', 'About the author'], ['agent_note', 'Private note'], ['in_guide', 'In rights catalogue'], ['highlight', 'Featured']];
       function cell(v) { v = v == null ? '' : typeof v === 'boolean' ? (v ? 'Yes' : 'No') : String(v); return '"' + v.replace(/"/g, '""') + '"'; }
       var rows = [cols.map(function (c) { return cell(c[1]); }).join(',')].concat(titles.slice().sort(sorter('author')).map(function (t) {
-        return cols.map(function (c) { return cell(c[0] === 'status' ? STATUS[t.status].long : c[0] === 'confirmed' ? t.confirmed !== false : t[c[0]]); }).join(',');
+        return cols.map(function (c) { return cell(c[0] === 'status' ? STATUS[t.status].long : c[0] === 'confirmed' ? t.confirmed !== false : c[0] === 'in_guide' ? inCat(t) : t[c[0]]); }).join(',');
       }));
       var blob = new Blob(['\ufeff' + rows.join('\r\n')], { type: 'text/csv;charset=utf-8' });
-      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = SLUG + '-rights-list.csv'; document.body.appendChild(a); a.click(); a.remove();
+      var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = SLUG + '-backlist.csv'; document.body.appendChild(a); a.click(); a.remove();
     });
     function setVis(v, pw) {
       $('#vis-msg').textContent = 'Saving…';
@@ -711,13 +797,13 @@
       post({ action: 'agency_save', slug: SLUG, k: K, agency: a, titles: [] }).then(function (r) {
         if (!r.ok) { $('#vis-msg').textContent = r.message || 'Not saved.'; return; }
         ag.visibility = v; if (pw) ag.has_password = true;
-        $('#vis-msg').textContent = v === 'private' ? 'Your list is private.' : v === 'public' ? 'Your catalogue is live at the link below.' : v === 'off' ? 'Switched off. Your catalogue, guide and enquiry links are closed.' : 'Password saved. Your catalogue needs it to open.';
+        $('#vis-msg').textContent = v === 'private' ? 'Your catalogue is private.' : v === 'public' ? 'Your catalogue is live at the link below.' : v === 'off' ? 'Switched off. Your catalogue, guide and enquiry links are closed.' : 'Password saved. Your catalogue needs it to open.';
         if (pw) $('#pw1').value = '';
       });
     }
 
     stats();
-    showTab('titles');
+    showTab(startedWith ? 'cat' : 'back');
   }
 
   /* ───────── print guide ───────── */
@@ -743,7 +829,7 @@
       }
       var AU = Q.get('author') || '';
       /* ?author= is a one-author rights summary: every title, series order, whatever its status. */
-      var titles = r.titles.filter(function (t) { return AU ? t.author === AU : t.in_guide !== false && ['available', 'optioned', 'produced'].indexOf(t.status) >= 0; });
+      var titles = r.titles.filter(function (t) { return AU ? t.author === AU : inCat(t) && ['available', 'optioned', 'produced'].indexOf(t.status) >= 0; });
       if (Q.get('via')) titles = titles.filter(function (t) { return viaOf(t, r.agency) === Q.get('via'); });
       if (AU && !titles.length) { app.innerHTML = '<div class="gate"><h1>' + esc(AU) + '</h1><p>No titles found for this author.</p></div>'; return; }
       return loadImages(SLUG, titles.concat([{ cover: r.agency.cover_image || '' }])).then(function () { renderGuide(r.agency, titles, r.titles, AU); });
@@ -816,7 +902,7 @@
       '<p class="draft">' + (upd ? 'Updated ' + esc(upd) + '. ' : '') + (unconfirmed ? '<b style="color:var(--no)">Draft:</b> titles marked “To confirm” have not yet been checked by ' + esc(name) + '.' : 'Rights information is supplied by ' + esc(name) + '.') + '</p></section>';
     if (highlights.length) {
       html += '<section class="pg flow" id="s-highlights"><div class="gk">Track record</div><h2 class="gh">Under option &amp; adapted</h2><div class="hl-grid">' + highlights.map(function (t) {
-        return '<div class="hl">' + coverHtml(t, '') + '<b>' + esc(t.title) + '</b>' + esc(t.author) + '<br><span style="color:var(--gold-deep)">' + esc(STATUS[eff(t)].long) + (lapseText(t) ? ' ' + esc(lapseText(t)) : '') + '</span>' + (t.credentials ? '<br>' + esc(t.credentials) : '') + '</div>';
+        return '<div class="hl">' + coverHtml(t, '') + '<b>' + esc(t.title) + '</b>' + esc(t.author) + '<br><span style="color:var(--gold-deep)">' + esc(STATUS[eff(t)].long) + (lapseText(t) ? ' ' + esc(lapseText(t)) : '') + '</span>' + (t.story ? '<br>' + esc(t.story) : '') + (t.credentials ? '<br>' + esc(t.credentials) : '') + '</div>';
       }).join('') + '</div></section>';
     }
     fo.forEach(function (s, i) {
@@ -829,7 +915,7 @@
         bo.map(function (s) {
           return '<h3 class="lh">' + esc(s) + '</h3><table class="ltab"><tbody>' + bg[s].sort(sort).map(function (t) {
             var l = lapseText(t);
-            return '<tr id="t-' + esc(t.id) + '"><td class="lt"><a href="' + esc(enquireUrl(t.id, 'pdf')) + '">' + esc(t.title) + '</a></td><td>' + esc(t.author) + '</td><td>' + esc(when(t)) + '</td><td>' + chip(eff(t)) + (l ? ' <span class="count">' + esc(l) + '</span>' : '') + '</td></tr>';
+            return '<tr id="t-' + esc(t.id) + '"><td class="lt"><a href="' + esc(enquireUrl(t.id, 'pdf')) + '">' + esc(t.title) + '</a></td><td>' + esc(t.author) + '</td><td>' + esc(when(t)) + '</td><td>' + chip(eff(t)) + (l ? ' <span class="count">' + esc(l) + '</span>' : '') + (t.story ? '<br><span class="count">' + esc(t.story) + '</span>' : '') + '</td></tr>';
           }).join('') + '</tbody></table>';
         }).join('') + '</section>';
     }
@@ -849,7 +935,7 @@
     html += '</div>';
 
     app.innerHTML = '<div class="guide-ui"><div class="wrap"><p><b>' + esc(name) + '</b> &middot; ' + titles.length + ' titles' + (unconfirmed ? ' &middot; <b style="color:#F5B8BF">draft: not yet confirmed</b>' : '') + '</p>' +
-      '<span><button class="btn primary small" type="button" id="dl">' + ICON.doc + 'Download PDF</button>' + (K ? ' <a class="btn small" href="../edit/?k=' + encodeURIComponent(K) + '">Back to your list</a>' : ' <a class="btn small" href="../">Catalogue</a>') + '</span></div>' +
+      '<span><button class="btn primary small" type="button" id="dl">' + ICON.doc + 'Download PDF</button>' + (K ? ' <a class="btn small" href="../edit/?k=' + encodeURIComponent(K) + '">Back to your page</a>' : ' <a class="btn small" href="../">Catalogue</a>') + '</span></div>' +
       '<div class="wrap no-print" style="padding-top:6px"><p style="font-size:13px;color:#CFCBD9">In the print window choose <b>Save as PDF</b>. Every Enquire button stays clickable in the saved file.</p></div></div>' + html;
     $('#dl').addEventListener('click', function () { window.print(); });
 
@@ -862,7 +948,7 @@
       var url = enquireUrl(t.id, 'pdf'), qurl = enquireUrl(t.id, 'qr');
       var slim = !t.pitch && !(t.praise || []).length && !t.bio;
       return '<article class="entry' + (slim ? ' slim' : '') + '" id="t-' + esc(t.id) + '"><div>' + coverHtml(t, 'cvr') + '</div><div>' +
-        '<div class="gk">' + esc(t.genre || t.form || '') + '</div><h3>' + esc(t.title) + '</h3><div class="au">' + esc(t.author) + '</div>' +
+        '<div class="gk">' + esc(t.genre || t.form || '') + '</div><h3>' + esc(t.title) + '</h3><div class="au">' + esc(t.author) + '</div>' + storyHtml(t) +
         (t.pitch ? '<p class="pitch">' + esc(t.pitch.length > 1100 ? t.pitch.slice(0, 1100).replace(/\s+\S*$/, '') + '…' : t.pitch) + '</p>' : '') +
         (t.credentials ? '<p class="cred">' + esc(t.credentials) + '</p>' : '') +
         ((t.praise || []).length ? '<p class="praise">' + t.praise.slice(0, 3).map(function (p) { return '<q>' + esc(p.quote) + '</q>' + (p.by ? ' <b>' + esc(p.by) + '</b>' : ''); }).join('<br>') + '</p>' : '') +

@@ -19,10 +19,15 @@
  * GET  ?action=agency_public&slug=&pw=       catalogue data (respects visibility)
  * GET  ?action=agency_title&slug=&id=        one title's topline, for the enquiry page
  * GET  ?action=agency_imgs&slug=&ids=a,b     uploaded images as data URIs
- * POST {action:"agency_save", slug, k, agency?, titles?, deletes?, confirm_all?}
+ * POST {action:"agency_save", slug, k, agency?, titles?, deletes?, confirm_all?, confirm_catalogue?, catalogue?:{add:[ids], remove:[ids]}}
  * POST {action:"agency_upload", slug, k, data (data URI, already resized in the browser)}
  * POST {action:"agency_enquire", slug, id, name, email, company, role, message, via, website}
- * admin ops (secret): agency_seed {seed:{agency,titles}, replace}, agency_link {slug}, agency_list
+ * admin ops (secret): agency_seed {seed:{agency,titles}, replace}, agency_link {slug}, agency_list, agency_curate {slug, dry}
+ *
+ * Backlist and rights catalogue (Tara, 26 Nov 2026, after Sheila David's feedback): every title on a page is the
+ * agency's private BACKLIST (inventory, no rights status shown). The RIGHTS CATALOGUE is the selection the agency
+ * curates from it: a title is in the catalogue when in_guide is true. Only catalogue titles reach the public
+ * catalogue and the rights guide. We pre-pick the most recent titles as a starting point (agencyIsRecent_).
  *
  * The Ariel never shows agencies producer match counts (Tara, 9 Nov 2026). Enquiries are introductions:
  * one email from tara@theariel.tv to the agency's film/TV contact, copying the producer, Reply-To the producer.
@@ -40,11 +45,12 @@ var AG = {
   TITLE_FIELDS: ['title', 'author', 'year', 'pub_date', 'form', 'genre', 'section', 'status', 'option_lapse', 'optioned_to',
     'pitch', 'credentials', 'praise', 'bio', 'cover', 'agent', 'screen_agent', 'uk_pub', 'us_pub', 'material', 'length',
     'rights_sold', 'stage', 'source', 'confirmed', 'in_guide', 'highlight', 'added_by', 'cover_auto', 'agent_note',
-    'show_optioned_to', 'pitch_src', 'via_agency', 'aka', 'series', 'series_no'],
+    'show_optioned_to', 'pitch_src', 'via_agency', 'aka', 'series', 'series_no', 'story'],
   PRIVATE_TITLE_FIELDS: ['agent_note', 'added_by', 'source', 'cover_auto', 'pitch_src'],
   AGENCY_FIELDS: ['name', 'short', 'site', 'address', 'phone', 'contact_name', 'contact_role', 'contact_email', 'cc_email',
     'guide_title', 'season', 'intro', 'cover_image', 'logo', 'accent', 'fairs', 'sections', 'authors_to_add', 'guide_sort', 'guide_scope'],
-  PRIVATE_AGENCY_FIELDS: ['authors_to_add', 'cc_email']
+  PRIVATE_AGENCY_FIELDS: ['authors_to_add', 'cc_email'],
+  RECENT_YEARS: 2
 };
 
 /* ───────── routing (called from doGet / doPost / admin_) ───────── */
@@ -76,6 +82,11 @@ function agencyAdmin_(b) {
     var sh = agencySheet_(AG.PAGES, AG.PAGE_HEADERS), v = sh.getDataRange().getValues(), out = [];
     for (var i = 1; i < v.length; i++) out.push({ slug: v[i][0], name: v[i][1], visibility: v[i][3], last_agent_save: v[i][8], last_agent_view: v[i][9] });
     return { ok: true, agencies: out };
+  }
+  if (b.op === 'agency_curate') {
+    var ca = agencyRow_(b.slug);
+    if (!ca) return { ok: false, error: 'not_found' };
+    return agencyCurate_(ca, b.dry === true);
   }
   return null;
 }
@@ -149,11 +160,66 @@ function agencyLog_(slug, who, what) {
   try { agencySheet_(AG.LOG, ['time', 'slug', 'who', 'what']).appendRow([new Date(), slug, who, String(what).slice(0, 500)]); } catch (e) { /* ignore */ }
 }
 
+/* ───────── backlist and rights catalogue ───────── */
+
+function agencyYear_(t) { var m = /(\d{4})/.exec(String(t.pub_date || t.year || '')); return m ? +m[1] : 0; }
+
+/* The starting selection we pre-pick for an agency: the last two years, anything not yet published, anything featured. */
+function agencyIsRecent_(t) {
+  if (t.highlight === true) return true;
+  if (t.stage && t.stage !== 'Published') return true;
+  return agencyYear_(t) >= new Date().getFullYear() - AG.RECENT_YEARS;
+}
+
+/* Write many title rows in as few sheet calls as possible (runs of neighbouring rows go in one write). */
+function agencyWriteTitles_(sh, list, now, by) {
+  list.sort(function (x, y) { return x._row - y._row; });
+  var i = 0;
+  while (i < list.length) {
+    var j = i;
+    while (j + 1 < list.length && list[j + 1]._row === list[j]._row + 1) j++;
+    var block = [];
+    for (var n = i; n <= j; n++) block.push([JSON.stringify(cleanTitle_({}, list[n])), now, by]);
+    sh.getRange(list[i]._row, 3, block.length, 3).setValues(block);
+    i = j + 1;
+  }
+}
+
+/* One-off per agency: move a pre-filled page from "everything listed" to a private backlist with a short starting
+   catalogue. Titles the agency added itself stay in the catalogue. Sets data.curated so it never runs twice. */
+function agencyCurate_(a, dry) {
+  var titles = agencyTitles_(a.slug), keep = 0, moved = [];
+  titles.forEach(function (t) {
+    var want = t.added_by === 'agency' ? t.in_guide !== false : agencyIsRecent_(t);
+    if (want) keep++;
+    if ((t.in_guide !== false) !== want || t.in_guide === undefined) { t.in_guide = want; moved.push(t); }
+  });
+  if (dry) return { ok: true, dry: true, slug: a.slug, backlist: titles.length, catalogue: keep, would_change: moved.length };
+  var now = new Date();
+  if (moved.length) agencyWriteTitles_(agencySheet_(AG.TITLES, AG.TITLE_HEADERS), moved, now, 'ariel-curate');
+  a.data.curated = now.toISOString();
+  a.sh.getRange(a.row, 6).setValue(JSON.stringify(a.data));
+  agencyLog_(a.slug, 'ariel', 'curated: backlist ' + titles.length + ', starting catalogue ' + keep);
+  return { ok: true, slug: a.slug, backlist: titles.length, catalogue: keep, changed: moved.length };
+}
+
+/* Pages built before 26 Nov 2026 are curated the first time they are opened, so nobody sees the old full listing. */
+function agencyEnsureCurated_(a) {
+  if (a.data.curated) return;
+  var lock = LockService.getScriptLock();
+  try {
+    lock.waitLock(20000);
+    var fresh = agencyRow_(a.slug);
+    if (fresh && !fresh.data.curated) { agencyCurate_(fresh, false); a.data.curated = fresh.data.curated; }
+  } catch (e) { log_('error', 'agency curate: ' + e); } finally { try { lock.releaseLock(); } catch (e2) { /* ignore */ } }
+}
+
 /* ───────── reads ───────── */
 
 function agencyGetPrivate_(slug, k) {
   var a = agencyAuth_(slug, k);
   if (!a) return { ok: false, error: 'forbidden' };
+  agencyEnsureCurated_(a);
   a.sh.getRange(a.row, AG.PAGE_HEADERS.indexOf('last_agent_view') + 1).setValue(new Date());
   var ag = agencyPublicAgency_(a);
   AG.PRIVATE_AGENCY_FIELDS.forEach(function (f) { if (a.data[f] !== undefined) ag[f] = a.data[f]; });
@@ -165,11 +231,12 @@ function agencyPublic_(slug, pw) {
   var a = agencyRow_(slug);
   if (!a) return { ok: false, error: 'not_found' };
   if (a.visibility === 'private' || a.visibility === 'off') return { ok: false, error: a.visibility, name: a.data.name || a.name };
+  agencyEnsureCurated_(a);
   if (a.visibility === 'password' && (!pw || pwHash_(a.slug, pw) !== a.pw_hash)) {
     return { ok: false, error: pw ? 'wrong_password' : 'password', name: a.data.name || a.name };
   }
   var titles = agencyTitles_(a.slug).filter(function (t) {
-    return t.in_guide !== false && AG.PUBLIC_STATUSES.indexOf(t.status) >= 0;
+    return t.in_guide === true && AG.PUBLIC_STATUSES.indexOf(t.status) >= 0;
   }).map(agencyPublicTitle_);
   return { ok: true, agency: agencyPublicAgency_(a), titles: titles };
 }
@@ -251,13 +318,11 @@ function agencySave_(b) {
     var sh = agencySheet_(AG.TITLES, AG.TITLE_HEADERS);
     var existing = agencyTitles_(a.slug), byId = {}, byKey = {};
     existing.forEach(function (t) { byId[t.id] = t; byKey[(String(t.title) + '|' + String(t.author)).toLowerCase()] = t; });
-    if (b.confirm_all === true) {
-      existing.forEach(function (t) {
-        if (t.confirmed) return;
-        t.confirmed = true;
-        sh.getRange(t._row, 3, 1, 3).setValues([[JSON.stringify(cleanTitle_({}, t)), now, 'agency']]);
-        changed++;
-      });
+    if (b.confirm_all === true || b.confirm_catalogue === true) {
+      var conf = existing.filter(function (t) { return !t.confirmed && (b.confirm_all === true || t.in_guide === true); });
+      conf.forEach(function (t) { t.confirmed = true; });
+      if (conf.length) agencyWriteTitles_(sh, conf, now, 'agency');
+      changed += conf.length;
     }
     (Array.isArray(b.titles) ? b.titles : []).slice(0, 500).forEach(function (src) {
       var id = String(src.id || '');
@@ -267,6 +332,7 @@ function agencySave_(b) {
         var t = cleanTitle_(src, prev);
         if (src.pitch !== undefined && String(src.pitch) !== String(prev.pitch || '')) t.pitch_src = 'agency';
         sh.getRange(prev._row, 3, 1, 3).setValues([[JSON.stringify(t), now, 'agency']]);
+        t._row = prev._row; t.id = prev.id; byId[prev.id] = t;
       } else {
         if (!String(src.title || '').trim()) return;
         id = Utilities.getUuid().replace(/-/g, '').slice(0, 8);
@@ -278,13 +344,27 @@ function agencySave_(b) {
       }
       changed++;
     });
+    // Quick add / back to backlist: {catalogue:{add:[ids], remove:[ids]}}. A quick-added title keeps its
+    // "To confirm" state until the agency sets or confirms its rights status.
+    var cat = b.catalogue && typeof b.catalogue === 'object' ? b.catalogue : {}, moved = [], inCat = 0, outCat = 0;
+    [[cat.add, true], [cat.remove, false]].forEach(function (pair) {
+      (Array.isArray(pair[0]) ? pair[0] : []).slice(0, 2000).forEach(function (id) {
+        var t = byId[String(id)];
+        if (!t || t.in_guide === pair[1]) return;
+        t.in_guide = pair[1];
+        if (moved.indexOf(t) < 0) moved.push(t);
+        if (pair[1]) inCat++; else outCat++;
+      });
+    });
+    if (moved.length) { agencyWriteTitles_(sh, moved, now, 'agency'); changed += moved.length; }
     (Array.isArray(b.deletes) ? b.deletes : []).forEach(function (id) {
       var t = byId[String(id)];
       if (t) { sh.getRange(t._row, 6).setValue(true); changed++; }
     });
     a.sh.getRange(a.row, 8, 1, 2).setValues([[now, now]]);
-    agencyLog_(a.slug, 'agency', 'save: ' + changed + ' change(s)' + (added.length ? ', added ' + added.map(function (x) { return x.title; }).join('; ') : ''));
-    agencyNotifyTara_(a, changed, added, b.confirm_all === true);
+    agencyLog_(a.slug, 'agency', 'save: ' + changed + ' change(s)' + (added.length ? ', added ' + added.map(function (x) { return x.title; }).join('; ') : '') +
+      (inCat ? ', ' + inCat + ' into catalogue' : '') + (outCat ? ', ' + outCat + ' back to backlist' : ''));
+    agencyNotifyTara_(a, changed, added, b.confirm_all === true || b.confirm_catalogue === true);
     return { ok: true, changed: changed, added: added, saved_at: now.toISOString() };
   } finally {
     lock.releaseLock();
@@ -298,7 +378,7 @@ function agencyNotifyTara_(a, changed, added, confirmAll) {
     var last = Number(props.getProperty(key) || 0);
     if (!confirmAll && !added.length && Date.now() - last < 60 * 60 * 1000) return;
     props.setProperty(key, String(Date.now()));
-    alertTara_('[Agency page] ' + (a.data.name || a.name) + (confirmAll ? ' confirmed their whole list' : ' updated their page'),
+    alertTara_('[Agency page] ' + (a.data.name || a.name) + (confirmAll ? ' confirmed their rights catalogue' : ' updated their page'),
       (a.data.name || a.name) + ' saved ' + changed + ' change(s)' + (added.length ? ', and added: ' + added.map(function (x) { return x.title; }).join('; ') : '') +
       '.\n\nTheir page: ' + agencyEditUrl_(a.slug, a.token));
   } catch (e) { log_('error', 'agency alert: ' + e); }
@@ -328,6 +408,7 @@ function agencySeed_(seed, replace) {
     var a = agencyRow_(slug), token, now = new Date();
     var data = {};
     AG.AGENCY_FIELDS.forEach(function (f) { if (ag[f] !== undefined) data[f] = ag[f]; });
+    data.curated = now.toISOString();
     if (a) {
       if (!replace) return { ok: false, error: 'exists', message: 'Agency exists; pass replace:true to overwrite its titles.' };
       token = a.token;
@@ -341,7 +422,10 @@ function agencySeed_(seed, replace) {
     }
     var rows = (seed.titles || []).map(function (src) {
       var id = String(src.id || Utilities.getUuid().replace(/-/g, '').slice(0, 8));
-      return [slug, id, JSON.stringify(cleanTitle_(src, {})), now, 'ariel', false];
+      var st = cleanTitle_(src, {});
+      // Seeded titles are backlist; only the most recent start in the catalogue, unless the seed says otherwise.
+      if (src.in_guide === undefined) st.in_guide = agencyIsRecent_(st);
+      return [slug, id, JSON.stringify(st), now, 'ariel', false];
     });
     if (rows.length) {
       var tsh2 = agencySheet_(AG.TITLES, AG.TITLE_HEADERS);

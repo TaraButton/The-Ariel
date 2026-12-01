@@ -59,8 +59,29 @@ Enquiries are introductions (Tara, 9 Nov): one email from tara@theariel.tv to th
 - Catapult run: 167 titles (16 from Sheila's own productions list, confirmed; 150 from CMM's author pages, To confirm),
   116 covers and 121 blurbs from Google Books after eye checks. Seed: Agency_Pages/catapult-source/.
 
+## Backlist and rights catalogue (Tara, 26 Nov 2026)
+Why: Sheila David (Catapult) declined her page on 25 Nov. A full list made hundreds of titles look "equally unwanted"
+and lost each title's history. Lucy Fawcett (Sheil Land) also asked not to have an external page of her own.
+- Every title on a page is the agency's **Backlist**: inventory, private to the agency, no rights status shown.
+- The **Rights catalogue** is the selection the agency curates from it (`in_guide` true). Only catalogue titles reach
+  the public catalogue and the rights guide. The one-author rights summary still draws on the whole backlist.
+- Backlist tab: "+ Quick add" on every title (one click, nothing asked), "Add all", "Add the N shown" (search an
+  author first), "Add the last two years", and "Add everything by <author>" in Details. "Back to backlist" / "Take out"
+  reverses it. Quick-added titles stay "To confirm" until the agency sets or confirms the rights status.
+- Each catalogue title has an optional "story so far" line (`story`), in the agency's own words, shown with the
+  title in the guide, catalogue and enquiry page. Never write this for them.
+- Starting catalogue: we pre-pick the last two years, anything not yet published and anything featured
+  (`agencyIsRecent_`). New seeds do this automatically unless the seed sets `in_guide`. Pages seeded before
+  26 Nov are curated once, the first time they are opened (`agencyEnsureCurated_`, flag `curated` in the page JSON);
+  admin op `agency_curate {slug, dry}` does the same on demand.
+- Only a rights decision confirms a title (status, option dates, the Confirm button, "My catalogue is correct").
+  Editing a pitch or a story line does not.
+- The page tells the agency: only they see the backlist; producers only ever see the catalogue; if a producer's
+  brief matches a backlist title, we ask the agency first.
+- Save API: `catalogue: {add:[ids], remove:[ids]}` and `confirm_catalogue: true` on `agency_save`.
+
 ## Admin ops
-`agency_seed {seed, replace}` · `agency_link {slug}` · `agency_list` (visibility, last save, last view).
+`agency_seed {seed, replace}` · `agency_link {slug}` · `agency_list` (visibility, last save, last view) · `agency_curate {slug, dry}`.
 
 ## Data ownership and the agency's switches (Tara, 10 Nov 2026)
 - What came from public sources (their website, published guides: titles, authors, publication details, statuses)
