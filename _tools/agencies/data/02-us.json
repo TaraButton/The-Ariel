@@ -1,419 +1,533 @@
 {
-  "region": "US",
-  "checked": "2026-11-08",
-  "agencies": [
+ "region": "US",
+ "checked": "2026-12-02",
+ "agencies": [
+  {
+   "name": "Submarine Entertainment",
+   "website": "https://www.submarine.com",
+   "type": "sales agent",
+   "what_they_do": "Self-described 'hybrid sales, production and distribution company' run by co-founders Dan and Josh Braun; says it has been involved in selling six of the last twelve Academy Award-winning documentaries; also produces films and non-fiction series.",
+   "contact_route": "General info email printed on the company's own Info page. No submissions policy published.",
+   "contact_url": "https://www.submarine.com/info",
+   "published_email": "info@submarine.com",
+   "email_source_url": "https://www.submarine.com/info",
+   "agents": [
     {
-      "name": "Submarine Entertainment",
-      "website": "https://www.submarine.com",
-      "type": "sales agent",
-      "what_they_do": "Self-described 'hybrid sales, production and distribution company' run by co-founders Dan and Josh Braun; says it has been involved in selling six of the last twelve Academy Award-winning documentaries; also produces films and non-fiction series.",
-      "contact_route": "General info email printed on the company's own Info page. No submissions policy published.",
-      "contact_url": "https://www.submarine.com/info",
-      "published_email": "info@submarine.com",
-      "email_source_url": "https://www.submarine.com/info",
-      "agents": [
-        {
-          "name": "Dan Braun",
-          "title": "Co-founder (no formal title given on site)",
-          "covers": "Documentary sales, production and distribution",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "high",
-          "sources": [
-            "https://www.submarine.com/info"
-          ]
-        },
-        {
-          "name": "Josh Braun",
-          "title": "Co-founder (no formal title given on site)",
-          "covers": "Documentary sales, production and distribution",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "high",
-          "sources": [
-            "https://www.submarine.com/info"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "high",
-      "sources": [
-        "https://www.submarine.com/info",
-        "https://www.submarine.com"
-      ]
+     "name": "Dan Braun",
+     "title": "Co-founder (no formal title given on site)",
+     "covers": "Documentary sales, production and distribution",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "high",
+     "sources": [
+      "https://www.submarine.com/info"
+     ]
     },
     {
-      "name": "Cinetic Media",
-      "website": "https://cineticmedia.com",
-      "type": "packager",
-      "what_they_do": "Representation, content sales, financing, corporate advisory and marketing/PR for director-driven film; its Content Sales page shows doc titles such as Free Solo, Amy, Summer of Soul in its select work (not labelled as deals).",
-      "contact_route": "Does NOT accept unsolicited project submissions and will not respond to inquiries. Offices: 26 Broadway, 14th Floor, New York, NY 10004; 8800 Wilshire Blvd, Suite 200, Beverly Hills, CA 90211. No email printed.",
-      "contact_url": "https://cineticmedia.com/submissions-policy/",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [],
-      "notable": [],
-      "confidence": "high",
-      "sources": [
-        "https://cineticmedia.com/content-sales",
-        "https://cineticmedia.com/submissions-policy/",
-        "https://cineticmedia.com/contact-us/"
-      ]
-    },
-    {
-      "name": "WME (non-scripted TV department; WME Independent)",
-      "website": "https://www.wmeagency.com",
-      "type": "agency",
-      "what_they_do": "Non-scripted TV department represents and packages unscripted/docuseries prodcos and talent. WME Independent is 'the film sales and financing arm of the agency' (domestic packaging, financing consulting, sales) - its page names no documentaries.",
-      "contact_route": "WME 'does not accept submissions of any kind through the Website, email, or otherwise'.",
-      "contact_url": "https://www.wmeagency.com/terms-of-use",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Sara Wortman",
-          "title": "Non-scripted agent",
-          "covers": "Producers, talent and production companies in unscripted; brands and celebrity-led prodcos (Seven Bucks, Hartbeat, Apatow Productions, Hyphenate, Outlier Society, Hasbro)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "high",
-          "sources": [
-            "https://realscreen.com/2026/02/06/from-agents-to-management-casting-to-creators-and-more-factual-under-40-26/",
-            "https://realscreen.com/factual40/sara-wortman/"
-          ]
-        },
-        {
-          "name": "Adam Harris",
-          "title": "Agent, non-scripted",
-          "covers": "Multi-hyphenate tastemakers and sports stars; media businesses built around athletes",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/factual40/adam-harris/"
-          ]
-        },
-        {
-          "name": "Braden Currier",
-          "title": "Partner, non-scripted TV department",
-          "covers": "Top prodcos and talent; packages unscripted shows (clients incl. Smuggler, Cream Productions, October Films)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
-          ]
-        },
-        {
-          "name": "Amir Shahkhalili",
-          "title": "Co-head, non-scripted department",
-          "covers": "Department leadership (clients incl. Kinetic Content, Eureka, Scout Productions, ITV Studios)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
-          ]
-        },
-        {
-          "name": "David Sherman",
-          "title": "Co-head, non-scripted department",
-          "covers": "Department leadership",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
-          ]
-        },
-        {
-          "name": "Danielle Hammer",
-          "title": "Unscripted TV agent",
-          "covers": "Unscripted TV; spoke on brand-partnership funding",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
-          ]
-        }
-      ],
-      "notable": [
-        {
-          "title": "Heist (Netflix docuseries)",
-          "desc": "Braden Currier brokered Dirty Robber's Netflix deal for the docuseries, per Realscreen",
-          "date": "2024-03",
-          "url": "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
-        }
-      ],
-      "confidence": "check",
-      "sources": [
-        "https://www.wmeagency.com/expertise/wme-independent",
-        "https://www.wmeagency.com/terms-of-use"
-      ]
-    },
-    {
-      "name": "Gersh (Alternative Department)",
-      "website": "https://gersh.com",
-      "type": "agency",
-      "what_they_do": "Alternative Department 'specializes in representation across all genres of unscripted programming' across streaming, digital, broadcast, cable, syndication and international; packages and staffs projects for on-camera talent, creators and documentarians. Absorbed A3 Artists Agency's digital and alternative departments (Jan 2024).",
-      "contact_route": "Does not accept or consider unsolicited material. No email printed.",
-      "contact_url": "https://gersh.com/legal/submissions/",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Bill Gersh",
-          "title": "Managing partner",
-          "covers": "Alternative/unscripted: on-camera talent, directors, production companies, executives",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/factual40/bill-gersh/"
-          ]
-        },
-        {
-          "name": "Alec Shankman",
-          "title": "Senior partner and Head of Alternative",
-          "covers": "Leads the Alternative department",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://prnewswire.com/news-releases/gersh-acquires-a3s-digital-and-alternative-departments-302030262.html"
-          ]
-        },
-        {
-          "name": "Debra Goldfarb",
-          "title": "Senior agent and partner",
-          "covers": "Alternative department (works alongside Shankman)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://prnewswire.com/news-releases/gersh-acquires-a3s-digital-and-alternative-departments-302030262.html"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "high",
-      "sources": [
-        "https://gersh.com/alternative",
-        "https://gersh.com/legal/submissions/"
-      ]
-    },
-    {
-      "name": "Range Media Partners (Non-Scripted TV)",
-      "website": "https://www.rangemp.com",
-      "type": "management",
-      "what_they_do": "Management/'cultural capital' firm; lists Non-Scripted TV under Studio + Production. Non-scripted group represents EPs, production companies and talent and packages/sells series.",
-      "contact_route": "General contact email printed on homepage; no submissions policy shown.",
-      "contact_url": "https://www.rangemp.com",
-      "published_email": "info@rangemp.com",
-      "email_source_url": "https://www.rangemp.com",
-      "agents": [
-        {
-          "name": "Denise Draper",
-          "title": "Partner and co-head of domestic non-scripted TV",
-          "covers": "Executive producers, production companies and talent in unscripted (Jeff Jenkins Productions, Hot Snakes Media, Big Table Media)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "high",
-          "sources": [
-            "https://realscreen.com/2026/02/06/from-agents-to-management-casting-to-creators-and-more-factual-under-40-26/",
-            "https://realscreen.com/factual40/denise-draper/"
-          ]
-        }
-      ],
-      "notable": [
-        {
-          "title": "Secret Lives of Mormon Wives (Hulu)",
-          "desc": "Draper packaged and sold the series for client Jeff Jenkins Productions, per Realscreen Factual Under 40 profile",
-          "date": "2026-02",
-          "url": "https://realscreen.com/factual40/denise-draper/"
-        },
-        {
-          "title": "Love Overboard (Hulu)",
-          "desc": "Draper partnered Jeff Jenkins Productions with Alex Cooper's Unwell Productions on the series",
-          "date": "2026-02",
-          "url": "https://realscreen.com/factual40/denise-draper/"
-        }
-      ],
-      "confidence": "high",
-      "sources": [
-        "https://www.rangemp.com"
-      ]
-    },
-    {
-      "name": "Verve (Non-Fiction team)",
-      "website": "",
-      "type": "agency",
-      "what_they_do": "Non-fiction team at Verve Talent and Literary Agency handles nonfiction TV representation and documentary.",
-      "contact_route": "",
-      "contact_url": "",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Andy Stabile",
-          "title": "Partner and agent, leads the non-fiction team",
-          "covers": "Nonfiction TV and documentary",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://summit.realscreen.com/2025/speakers/995607/"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "check",
-      "sources": [
-        "https://summit.realscreen.com/2025/speakers/995607/"
-      ]
-    },
-    {
-      "name": "Independent Artist Group (IAG) - Non-Scripted",
-      "website": "https://independentartistgroup.com",
-      "type": "agency",
-      "what_they_do": "Non-Scripted division represents unscripted production companies, producers, directors and branded personalities; packaging and staffing across all unscripted genres.",
-      "contact_route": "",
-      "contact_url": "",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Hayden K. Meyer",
-          "title": "Partner, EVP, head of alternative and factual programming and senior agent",
-          "covers": "Alternative and factual programming; international coproductions",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "check",
-      "sources": [
-        "https://independentartistgroup.com/divisions/"
-      ]
-    },
-    {
-      "name": "Innovative Artists (Alternative & Unscripted)",
-      "website": "https://innovativeartists.com",
-      "type": "agency",
-      "what_they_do": "Alternative & Unscripted department focused on non-fiction programming; guides clients from concept through development and production.",
-      "contact_route": "Department email printed on the agency's own Alternative & Unscripted page (Los Angeles).",
-      "contact_url": "https://innovativeartists.com/?p=1222",
-      "published_email": "alternative@iala.com",
-      "email_source_url": "https://innovativeartists.com/?p=1222",
-      "agents": [
-        {
-          "name": "Rabih Gholam",
-          "title": "Head of Alternative and Unscripted (appointed Dec 2020)",
-          "covers": "Department lead",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/?p=239424"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "check",
-      "sources": [
-        "https://innovativeartists.com/?p=1222",
-        "https://realscreen.com/?p=239424"
-      ]
-    },
-    {
-      "name": "Buchwald (Unscripted Talent and Content)",
-      "website": "",
-      "type": "agency",
-      "what_they_do": "Unscripted talent and content department representing talent and production companies.",
-      "contact_route": "",
-      "contact_url": "",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Julie Choi",
-          "title": "Head of unscripted talent and content",
-          "covers": "Unscripted talent and production companies (UNconventional Entertainment, Deep Fusion Films, Michael Levitt Productions)",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/2024/10/02/buchwald-elevates-julie-choi-to-head-of-unscripted-talent-and-content/",
-            "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "check",
-      "sources": [
-        "https://realscreen.com/2024/10/02/buchwald-elevates-julie-choi-to-head-of-unscripted-talent-and-content/"
-      ]
-    },
-    {
-      "name": "CAA (Non-Fiction Television)",
-      "website": "",
-      "type": "agency",
-      "what_they_do": "Non-fiction TV agents represent showrunners, production companies, personalities and digital creators; CAA Media Finance also handles worldwide sales/financing of feature docs.",
-      "contact_route": "",
-      "contact_url": "",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Alixandra Haley",
-          "title": "Non-fiction television agent",
-          "covers": "Showrunners, prodcos (Magical Elves, Purveyors of Pop, OBB Media), personalities and digital creators",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "check",
-          "sources": [
-            "https://realscreen.com/factual40/alixandra-haley/"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "check",
-      "sources": [
-        "https://realscreen.com/factual40/alixandra-haley/"
-      ]
-    },
-    {
-      "name": "Osmosis Management (Osmosis Global)",
-      "website": "",
-      "type": "management",
-      "what_they_do": "New NYC-based management division (launched Dec 2025) of independent distributor Osmosis Global, focused on production companies, content creators and digital platforms; tied to Osmosis's first-run studio model (deficit/full financing of originals, global distribution).",
-      "contact_route": "",
-      "contact_url": "",
-      "published_email": "",
-      "email_source_url": "",
-      "agents": [
-        {
-          "name": "Ra Kumar",
-          "title": "Head of Osmosis Management (no formal title given; ex-UTA, 15 years)",
-          "covers": "Production companies incl. Warm Springs Productions, Texas Crew Productions (Sean Combs: The Reckoning), TeamSheed",
-          "published_email": "",
-          "email_source_url": "",
-          "confidence": "high",
-          "sources": [
-            "https://realscreen.com/2025/12/10/uta-veteran-agent-ra-kumar-joins-osmosis-global-to-launch-new-management-division/"
-          ]
-        }
-      ],
-      "notable": [],
-      "confidence": "high",
-      "sources": [
-        "https://realscreen.com/2025/12/10/uta-veteran-agent-ra-kumar-joins-osmosis-global-to-launch-new-management-division/"
-      ]
+     "name": "Josh Braun",
+     "title": "Co-founder (no formal title given on site)",
+     "covers": "Documentary sales, production and distribution",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "high",
+     "sources": [
+      "https://www.submarine.com/info"
+     ]
     }
-  ]
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.submarine.com/info",
+    "https://www.submarine.com"
+   ]
+  },
+  {
+   "name": "Cinetic Media",
+   "website": "https://cineticmedia.com",
+   "type": "packager",
+   "what_they_do": "Representation, content sales, financing, corporate advisory and marketing/PR for director-driven film; its Content Sales page shows doc titles such as Free Solo, Amy, Summer of Soul in its select work (not labelled as deals).",
+   "contact_route": "Does NOT accept unsolicited project submissions and will not respond to inquiries. Offices: 26 Broadway, 14th Floor, New York, NY 10004; 8800 Wilshire Blvd, Suite 200, Beverly Hills, CA 90211. No email printed.",
+   "contact_url": "https://cineticmedia.com/submissions-policy/",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://cineticmedia.com/content-sales",
+    "https://cineticmedia.com/submissions-policy/",
+    "https://cineticmedia.com/contact-us/"
+   ]
+  },
+  {
+   "name": "WME (non-scripted TV department; WME Independent)",
+   "website": "https://www.wmeagency.com",
+   "type": "agency",
+   "what_they_do": "Non-scripted TV department represents and packages unscripted/docuseries prodcos and talent. WME Independent is 'the film sales and financing arm of the agency' (domestic packaging, financing consulting, sales) - its page names no documentaries.",
+   "contact_route": "WME 'does not accept submissions of any kind through the Website, email, or otherwise'.",
+   "contact_url": "https://www.wmeagency.com/terms-of-use",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Sara Wortman",
+     "title": "Non-scripted agent",
+     "covers": "Producers, talent and production companies in unscripted; brands and celebrity-led prodcos (Seven Bucks, Hartbeat, Apatow Productions, Hyphenate, Outlier Society, Hasbro)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "high",
+     "sources": [
+      "https://realscreen.com/2026/02/06/from-agents-to-management-casting-to-creators-and-more-factual-under-40-26/",
+      "https://realscreen.com/factual40/sara-wortman/"
+     ]
+    },
+    {
+     "name": "Adam Harris",
+     "title": "Agent, non-scripted",
+     "covers": "Multi-hyphenate tastemakers and sports stars; media businesses built around athletes",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/factual40/adam-harris/"
+     ]
+    },
+    {
+     "name": "Braden Currier",
+     "title": "Partner, non-scripted TV department",
+     "covers": "Top prodcos and talent; packages unscripted shows (clients incl. Smuggler, Cream Productions, October Films)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
+     ]
+    },
+    {
+     "name": "Amir Shahkhalili",
+     "title": "Co-head, non-scripted department",
+     "covers": "Department leadership (clients incl. Kinetic Content, Eureka, Scout Productions, ITV Studios)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
+     ]
+    },
+    {
+     "name": "David Sherman",
+     "title": "Co-head, non-scripted department",
+     "covers": "Department leadership",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
+     ]
+    },
+    {
+     "name": "Danielle Hammer",
+     "title": "Unscripted TV agent",
+     "covers": "Unscripted TV; spoke on brand-partnership funding",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "Heist (Netflix docuseries)",
+     "desc": "Braden Currier brokered Dirty Robber's Netflix deal for the docuseries, per Realscreen",
+     "date": "2024-03",
+     "url": "https://realscreen.com/2024/03/07/wme-ups-braden-currier-to-non-scripted-partner/"
+    }
+   ],
+   "confidence": "check",
+   "sources": [
+    "https://www.wmeagency.com/expertise/wme-independent",
+    "https://www.wmeagency.com/terms-of-use"
+   ]
+  },
+  {
+   "name": "Gersh (Alternative Department)",
+   "website": "https://gersh.com",
+   "type": "agency",
+   "what_they_do": "Alternative Department 'specializes in representation across all genres of unscripted programming' across streaming, digital, broadcast, cable, syndication and international; packages and staffs projects for on-camera talent, creators and documentarians. Absorbed A3 Artists Agency's digital and alternative departments (Jan 2024).",
+   "contact_route": "Does not accept or consider unsolicited material. No email printed.",
+   "contact_url": "https://gersh.com/legal/submissions/",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Bill Gersh",
+     "title": "Managing partner",
+     "covers": "Alternative/unscripted: on-camera talent, directors, production companies, executives",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/factual40/bill-gersh/"
+     ]
+    },
+    {
+     "name": "Alec Shankman",
+     "title": "Senior partner and Head of Alternative",
+     "covers": "Leads the Alternative department",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://prnewswire.com/news-releases/gersh-acquires-a3s-digital-and-alternative-departments-302030262.html"
+     ]
+    },
+    {
+     "name": "Debra Goldfarb",
+     "title": "Senior agent and partner",
+     "covers": "Alternative department (works alongside Shankman)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://prnewswire.com/news-releases/gersh-acquires-a3s-digital-and-alternative-departments-302030262.html"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://gersh.com/alternative",
+    "https://gersh.com/legal/submissions/"
+   ]
+  },
+  {
+   "name": "Range Media Partners (Non-Scripted TV)",
+   "website": "https://www.rangemp.com",
+   "type": "management",
+   "what_they_do": "Management/'cultural capital' firm; lists Non-Scripted TV under Studio + Production. Non-scripted group represents EPs, production companies and talent and packages/sells series.",
+   "contact_route": "General contact email printed on homepage; no submissions policy shown.",
+   "contact_url": "https://www.rangemp.com",
+   "published_email": "info@rangemp.com",
+   "email_source_url": "https://www.rangemp.com",
+   "agents": [
+    {
+     "name": "Denise Draper",
+     "title": "Partner and co-head of domestic non-scripted TV",
+     "covers": "Executive producers, production companies and talent in unscripted (Jeff Jenkins Productions, Hot Snakes Media, Big Table Media)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "high",
+     "sources": [
+      "https://realscreen.com/2026/02/06/from-agents-to-management-casting-to-creators-and-more-factual-under-40-26/",
+      "https://realscreen.com/factual40/denise-draper/"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "Secret Lives of Mormon Wives (Hulu)",
+     "desc": "Draper packaged and sold the series for client Jeff Jenkins Productions, per Realscreen Factual Under 40 profile",
+     "date": "2026-02",
+     "url": "https://realscreen.com/factual40/denise-draper/"
+    },
+    {
+     "title": "Love Overboard (Hulu)",
+     "desc": "Draper partnered Jeff Jenkins Productions with Alex Cooper's Unwell Productions on the series",
+     "date": "2026-02",
+     "url": "https://realscreen.com/factual40/denise-draper/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.rangemp.com"
+   ]
+  },
+  {
+   "name": "Verve (Non-Fiction team)",
+   "website": "",
+   "type": "agency",
+   "what_they_do": "Non-fiction team at Verve Talent and Literary Agency handles nonfiction TV representation and documentary.",
+   "contact_route": "",
+   "contact_url": "",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Andy Stabile",
+     "title": "Partner and agent, leads the non-fiction team",
+     "covers": "Nonfiction TV and documentary",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://summit.realscreen.com/2025/speakers/995607/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "check",
+   "sources": [
+    "https://summit.realscreen.com/2025/speakers/995607/"
+   ]
+  },
+  {
+   "name": "Independent Artist Group (IAG) - Non-Scripted",
+   "website": "https://independentartistgroup.com",
+   "type": "agency",
+   "what_they_do": "Non-Scripted division represents unscripted production companies, producers, directors and branded personalities; packaging and staffing across all unscripted genres.",
+   "contact_route": "",
+   "contact_url": "",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Hayden K. Meyer",
+     "title": "Partner, EVP, head of alternative and factual programming and senior agent",
+     "covers": "Alternative and factual programming; international coproductions",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "check",
+   "sources": [
+    "https://independentartistgroup.com/divisions/"
+   ]
+  },
+  {
+   "name": "Innovative Artists (Alternative & Unscripted)",
+   "website": "https://innovativeartists.com",
+   "type": "agency",
+   "what_they_do": "Alternative & Unscripted department focused on non-fiction programming; guides clients from concept through development and production.",
+   "contact_route": "Department email printed on the agency's own Alternative & Unscripted page (Los Angeles).",
+   "contact_url": "https://innovativeartists.com/?p=1222",
+   "published_email": "alternative@iala.com",
+   "email_source_url": "https://innovativeartists.com/?p=1222",
+   "agents": [
+    {
+     "name": "Rabih Gholam",
+     "title": "Head of Alternative and Unscripted (appointed Dec 2020)",
+     "covers": "Department lead",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/?p=239424"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "check",
+   "sources": [
+    "https://innovativeartists.com/?p=1222",
+    "https://realscreen.com/?p=239424"
+   ]
+  },
+  {
+   "name": "Buchwald (Unscripted Talent and Content)",
+   "website": "",
+   "type": "agency",
+   "what_they_do": "Unscripted talent and content department representing talent and production companies.",
+   "contact_route": "",
+   "contact_url": "",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Julie Choi",
+     "title": "Head of unscripted talent and content",
+     "covers": "Unscripted talent and production companies (UNconventional Entertainment, Deep Fusion Films, Michael Levitt Productions)",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/2024/10/02/buchwald-elevates-julie-choi-to-head-of-unscripted-talent-and-content/",
+      "https://realscreen.com/2025/02/04/rss-25-four-takeaways-from-the-agents-on-agency-panel/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "check",
+   "sources": [
+    "https://realscreen.com/2024/10/02/buchwald-elevates-julie-choi-to-head-of-unscripted-talent-and-content/"
+   ]
+  },
+  {
+   "name": "CAA (Non-Fiction Television)",
+   "website": "",
+   "type": "agency",
+   "what_they_do": "Non-fiction TV agents represent showrunners, production companies, personalities and digital creators; CAA Media Finance also handles worldwide sales/financing of feature docs.",
+   "contact_route": "",
+   "contact_url": "",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Alixandra Haley",
+     "title": "Non-fiction television agent",
+     "covers": "Showrunners, prodcos (Magical Elves, Purveyors of Pop, OBB Media), personalities and digital creators",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "check",
+     "sources": [
+      "https://realscreen.com/factual40/alixandra-haley/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "check",
+   "sources": [
+    "https://realscreen.com/factual40/alixandra-haley/"
+   ]
+  },
+  {
+   "name": "Osmosis Management (Osmosis Global)",
+   "website": "",
+   "type": "management",
+   "what_they_do": "New NYC-based management division (launched Dec 2025) of independent distributor Osmosis Global, focused on production companies, content creators and digital platforms; tied to Osmosis's first-run studio model (deficit/full financing of originals, global distribution).",
+   "contact_route": "",
+   "contact_url": "",
+   "published_email": "",
+   "email_source_url": "",
+   "agents": [
+    {
+     "name": "Ra Kumar",
+     "title": "Head of Osmosis Management (no formal title given; ex-UTA, 15 years)",
+     "covers": "Production companies incl. Warm Springs Productions, Texas Crew Productions (Sean Combs: The Reckoning), TeamSheed",
+     "published_email": "",
+     "email_source_url": "",
+     "confidence": "high",
+     "sources": [
+      "https://realscreen.com/2025/12/10/uta-veteran-agent-ra-kumar-joins-osmosis-global-to-launch-new-management-division/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://realscreen.com/2025/12/10/uta-veteran-agent-ra-kumar-joins-osmosis-global-to-launch-new-management-division/"
+   ]
+  },
+  {
+   "name": "Ken Lindner & Associates (KLA)",
+   "website": "https://www.kenlindner.com/",
+   "type": "agency",
+   "what_they_do": "News and hosting talent agency: on-air anchors, hosts, correspondents, meteorologists and sports talent, plus news and programming executives and producers. Does not take theatrical, commercial, radio or children's submissions.",
+   "contact_route": "Reel link to the KLA Team (not a named agent) by email or the website form",
+   "contact_url": "https://www.kenlindner.com/",
+   "published_email": "submissions@klateam.com",
+   "email_source_url": "https://www.kenlindner.com/",
+   "agents": [
+    {
+     "name": "Ken Lindner",
+     "title": "Owner and Chief Executive Officer",
+     "covers": "News, hosting and sports talent",
+     "confidence": "high",
+     "sources": [
+      "https://www.kenlindner.com/"
+     ]
+    },
+    {
+     "name": "Melissa Van Fleet",
+     "title": "Vice President and Agent",
+     "covers": "News and programming departments",
+     "confidence": "high",
+     "sources": [
+      "https://www.kenlindner.com/"
+     ]
+    },
+    {
+     "name": "Rob Jordan",
+     "title": "Agent and Executive",
+     "covers": "News and hosting talent",
+     "confidence": "high",
+     "sources": [
+      "https://www.kenlindner.com/"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.kenlindner.com/"
+   ]
+  },
+  {
+   "name": "Paradigm - News & Sports Media Talent",
+   "website": "https://windishagency.com/news-sports",
+   "type": "agency",
+   "what_they_do": "Division representing 500+ news and sports media personalities: anchors, studio hosts, sportscasters, reporters, meteorologists, correspondents and content creators across streaming, cable and digital media.",
+   "contact_route": "Division email printed on its page",
+   "contact_url": "https://windishagency.com/news-sports",
+   "published_email": "mediatalent@paradigmagency.com",
+   "email_source_url": "https://windishagency.com/news-sports",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://windishagency.com/news-sports"
+   ]
+  },
+  {
+   "name": "UTA - News & Broadcasting",
+   "website": "https://www.unitedtalent.com/",
+   "type": "agency",
+   "what_they_do": "UTA's department negotiating for journalists and news personalities; built on N.S. Bienstock, the news-talent agency UTA acquired in 2014, which also brought an unscripted television and packaging division.",
+   "agents": [
+    {
+     "name": "Ryan Hayden",
+     "title": "Co-Head, News & Broadcasting (named Apr 2024)",
+     "covers": "Journalists and news personalities",
+     "confidence": "check",
+     "sources": [
+      "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html"
+     ]
+    },
+    {
+     "name": "Marc Paskin",
+     "title": "Co-Head, News & Broadcasting (named Apr 2024)",
+     "covers": "Journalists and news personalities; previously senior roles at ABC News",
+     "confidence": "check",
+     "sources": [
+      "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html"
+     ]
+    },
+    {
+     "name": "Peter Goldberg",
+     "title": "Partner and senior agent (led the department 2017-2024)",
+     "covers": "News talent",
+     "confidence": "check",
+     "sources": [
+      "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "UTA names co-heads of News and Broadcasting",
+     "desc": "The Hollywood Reporter, via Yahoo News",
+     "date": "2024-04",
+     "url": "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html"
+    },
+    {
+     "title": "UTA acquires N.S. Bienstock",
+     "desc": "600+ TV news anchors, reporters and producers; unscripted and packaging division",
+     "date": "2014-01",
+     "url": "https://www.adweek.com/tvnewser/n-s-bienstock-acquired-by-united-talent-agency/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html",
+    "https://www.adweek.com/tvnewser/n-s-bienstock-acquired-by-united-talent-agency/"
+   ]
+  }
+ ]
 }

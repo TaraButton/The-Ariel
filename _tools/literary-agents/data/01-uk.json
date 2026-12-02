@@ -1,0 +1,337 @@
+{
+ "region": "UK",
+ "checked": "2026-12-02",
+ "agencies": [
+  {
+   "name": "Catapult Rights",
+   "website": "https://www.catapultrights.com/",
+   "type": "dramatic rights agency",
+   "what_they_do": "Sheila David's dramatic rights agency. Places books with film, TV and stage on behalf of UK and US literary agents, selling to studios, broadcasters and independent producers. Also represents screenwriters for original work.",
+   "contact_route": "Genuine emails come only from @catapultrights.com; no unsolicited submissions",
+   "contact_url": "https://www.catapultrights.com/",
+   "agents": [
+    {
+     "name": "Sheila David",
+     "title": "Founder and agent",
+     "covers": "Screen, stage and documentary rights in books and articles, working with literary agents (e.g. Darley Anderson, Greenstone Literary)",
+     "confidence": "high",
+     "sources": [
+      "https://www.catapultrights.com/",
+      "https://www.greenstoneliterary.com/rights---translations",
+      "https://darleyanderson.com/film-tv/"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "The Dark (ITV)",
+     "desc": "from From the Shadows",
+     "date": "2026-07",
+     "url": "https://www.catapultrights.com/"
+    },
+    {
+     "title": "The Flatshare (Paramount+)",
+     "desc": "Beth O'Leary",
+     "date": "2022",
+     "url": "https://www.greenstoneliterary.com/rights---translations"
+    },
+    {
+     "title": "You Don't Know Me (BBC One)",
+     "desc": "Imran Mahmood",
+     "date": "2021",
+     "url": "https://www.catapultrights.com/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.catapultrights.com/"
+   ]
+  },
+  {
+   "name": "David Higham Associates - Film, TV & Stage",
+   "website": "https://davidhigham.co.uk/film-tv-theatre/",
+   "type": "literary agency",
+   "what_they_do": "In-house department that negotiates the sale of screen and stage rights in the agency's books (authors and estates including Paula Hawkins, Bernard Cornwell, Graham Greene) and represents screenwriters and directors.",
+   "contact_route": "Rights guides and agent pages on the agency site",
+   "contact_url": "https://davidhigham.co.uk/film-tv-theatre/",
+   "agents": [
+    {
+     "name": "Nicky Lund",
+     "title": "Director; Film and TV Agent at Large",
+     "covers": "Film and TV rights for Bernard Cornwell, Cressida Cowell, J M Coetzee, Paula Hawkins, Kate Morton, Rosie Walsh and others",
+     "confidence": "high",
+     "sources": [
+      "https://davidhigham.co.uk/?p=207"
+     ]
+    },
+    {
+     "name": "Clare Israel",
+     "title": "Film & TV Rights",
+     "covers": "Listed for film and TV rights in the London Book Fair 2026 rights guide",
+     "confidence": "high",
+     "sources": [
+      "https://davidhigham.co.uk/wp-content/uploads/LBF-Rights-Guide-Digital_compressed-1.pdf"
+     ]
+    },
+    {
+     "name": "Georgie Smith",
+     "title": "Film & TV Rights",
+     "covers": "Listed for film and TV rights in the London Book Fair 2026 rights guide",
+     "confidence": "high",
+     "sources": [
+      "https://davidhigham.co.uk/wp-content/uploads/LBF-Rights-Guide-Digital_compressed-1.pdf"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "Spring 2026 rights guide",
+     "desc": "includes a Film and TV news section",
+     "date": "2026",
+     "url": "https://davidhigham.co.uk/wp-content/uploads/LBF-Rights-Guide-Digital_compressed-1.pdf"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://davidhigham.co.uk/film-tv-theatre/",
+    "https://davidhigham.co.uk/?p=207"
+   ]
+  },
+  {
+   "name": "Blake Friedmann - Media Department",
+   "website": "https://blakefriedmann.co.uk/book-to-screen",
+   "type": "literary agency",
+   "what_they_do": "Media Department sells film, TV and stage rights in the agency's fiction and non-fiction, with 70+ titles under option worldwide; sells into the US with co-agents and also handles select titles for A.M. Heath and Laxfield Literary Associates.",
+   "contact_route": "Book-to-screen enquiries to the named agent",
+   "contact_url": "https://blakefriedmann.co.uk/book-to-screen",
+   "published_email": "leyla@blakefriedmann.co.uk",
+   "email_source_url": "https://blakefriedmann.co.uk/book-to-screen",
+   "agents": [
+    {
+     "name": "Leyla Hattabi",
+     "title": "Book-to-screen contact",
+     "covers": "Film, TV and stage rights in Blake Friedmann books",
+     "published_email": "leyla@blakefriedmann.co.uk",
+     "email_source_url": "https://blakefriedmann.co.uk/book-to-screen",
+     "confidence": "high",
+     "sources": [
+      "https://blakefriedmann.co.uk/book-to-screen"
+     ]
+    },
+    {
+     "name": "Conrad Williams",
+     "title": "Head of Media",
+     "covers": "Media department",
+     "confidence": "high",
+     "sources": [
+      "https://blakefriedmann.co.uk/the-agency"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "Titles currently being adapted",
+     "desc": "incl. Hamnet, The Chamber (Will Dean), The Mermaid of Black Conch",
+     "url": "https://blakefriedmann.co.uk/book-to-screen"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://blakefriedmann.co.uk/book-to-screen",
+    "https://blakefriedmann.co.uk/the-agency"
+   ]
+  },
+  {
+   "name": "Madeleine Milburn Literary, TV & Film Agency",
+   "website": "https://www.madeleinemilburn.co.uk/",
+   "type": "literary agency",
+   "what_they_do": "Literary agency with its own Film & TV department handling book-to-screen rights for the agency's titles, working directly with producers and with LA agencies.",
+   "contact_route": "General email printed on the site",
+   "contact_url": "https://www.madeleinemilburn.co.uk/our-team/",
+   "published_email": "info@madeleinemilburn.com",
+   "email_source_url": "https://www.madeleinemilburn.co.uk/our-team/",
+   "agents": [
+    {
+     "name": "Hannah Ladds",
+     "title": "Head of Film & TV Department",
+     "covers": "Dramatic rights in the agency's books; previously David Higham and Carnival Films",
+     "confidence": "high",
+     "sources": [
+      "https://www.madeleinemilburn.co.uk/our-team/",
+      "https://www.madeleinemilburn.co.uk/news/new-deals/the-agency-welcomes-dramatic-rights-agent-hannah-ladds/"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "The Burning Girls (C.J. Tudor) coming to Netflix",
+     "date": "2024-10",
+     "url": "https://www.madeleinemilburn.co.uk/news/new-deals/c-j-tudors-the-burning-girls-tv-series-coming-to-netflix/"
+    },
+    {
+     "title": "Anna O (Matthew Blake) optioned for Netflix",
+     "desc": "Warner Bros/Berlanti",
+     "date": "2024-04",
+     "url": "https://www.madeleinemilburn.co.uk/news/film-tv/tv-adaptation-of-matthew-blakes-anna-o-to-be-developed-for-netflix/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.madeleinemilburn.co.uk/our-team/"
+   ]
+  },
+  {
+   "name": "Rogers, Coleridge & White (RCW)",
+   "website": "https://rcwlitagency.com/film-tv",
+   "type": "literary agency",
+   "what_they_do": "Shapes its authors' books for film and TV and partners with UK and US screen agencies (The Agency, M42, United Agents, Independent, The Artists Partnership, CAA, ICM). Does not represent scripts.",
+   "contact_route": "Film and TV enquiries to the general address",
+   "contact_url": "https://rcwlitagency.com/film-tv",
+   "published_email": "info@rcwlitagency.com",
+   "email_source_url": "https://rcwlitagency.com/film-tv",
+   "agents": [],
+   "notable": [
+    {
+     "title": "Impossible Creatures (Katherine Rundell)",
+     "desc": "being adapted by Disney",
+     "url": "https://rcwlitagency.com/film-tv"
+    },
+    {
+     "title": "Death's A Bitch (Eloise Rodger)",
+     "desc": "acquired by Conker Pictures",
+     "date": "2025-10",
+     "url": "https://deadline.com/2025/10/conker-pictures-elodie-rodger-novel-deaths-a-bitch-1236568276"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://rcwlitagency.com/film-tv"
+   ]
+  },
+  {
+   "name": "Casarotto Ramsay & Associates - Film & TV",
+   "website": "https://www.casarotto.co.uk/film-and-tv/agents",
+   "type": "screen agency",
+   "what_they_do": "Film & TV department representing directors, writers, producers and estates, plus the film and TV rights in a select number of books. Does not handle publishing rights.",
+   "contact_route": "General email; individual agent emails printed on the agents page",
+   "contact_url": "https://www.casarotto.co.uk/film-and-tv/agents",
+   "published_email": "info@casarotto.co.uk",
+   "email_source_url": "https://www.casarotto.co.uk/film-and-tv/agents",
+   "agents": [
+    {
+     "name": "Tracy Brimm",
+     "title": "Head of Film & Television and Creative Affairs",
+     "confidence": "high",
+     "sources": [
+      "https://www.casarotto.co.uk/film-and-tv/agents"
+     ]
+    },
+    {
+     "name": "Jodi Shields",
+     "title": "Chairwoman",
+     "confidence": "high",
+     "sources": [
+      "https://www.casarotto.co.uk/film-and-tv/agents"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.casarotto.co.uk/film-and-tv/agents"
+   ]
+  },
+  {
+   "name": "Darley Anderson Literary, TV & Film Agency",
+   "website": "https://darleyanderson.com/film-tv/",
+   "type": "literary agency",
+   "what_they_do": "Places its authors' books with UK and international producers through co-agents: Sheila David (Catapult) in the UK and Sylvie Rabineau (WME) in the US.",
+   "contact_route": "Contact form",
+   "contact_url": "https://darleyanderson.com/contact-us/",
+   "agents": [],
+   "notable": [
+    {
+     "title": "Reacher returns for Season 5 (Prime Video)",
+     "date": "2026-10",
+     "url": "https://darleyanderson.com/film-tv/"
+    },
+    {
+     "title": "The House Hunt (C.M. Ewan) optioned by Eleventh Hour Films",
+     "date": "2023-10",
+     "url": "https://darleyanderson.com/film-tv/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://darleyanderson.com/film-tv/"
+   ]
+  },
+  {
+   "name": "Sheil Land Associates - Film, TV & Theatre",
+   "website": "https://www.sheilland.com/filmtvtheatre",
+   "type": "literary agency",
+   "what_they_do": "Film, TV & Theatre department represents screen and stage writers and producers, and the film, TV, stage and broadcasting interests of Sheil Land's authors and books.",
+   "contact_route": "General email printed on the site",
+   "contact_url": "https://sheilland.com/",
+   "published_email": "info@sheilland.co.uk",
+   "email_source_url": "https://sheilland.com/",
+   "agents": [
+    {
+     "name": "Lucy Fawcett",
+     "title": "Head of Film & TV",
+     "covers": "Joined 2007; screen and stage rights in Sheil Land books",
+     "confidence": "high",
+     "sources": [
+      "https://www.sheilland.com/filmtvtheatre",
+      "https://sheilland.com/about"
+     ]
+    },
+    {
+     "name": "Rebecca Lyon",
+     "title": "Department assistant",
+     "confidence": "high",
+     "sources": [
+      "https://www.sheilland.com/filmtvtheatre"
+     ]
+    }
+   ],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.sheilland.com/filmtvtheatre",
+    "https://sheilland.com/about"
+   ]
+  },
+  {
+   "name": "Berlin Associates",
+   "website": "https://www.berlinassociates.com/about-us",
+   "type": "screen agency",
+   "what_they_do": "Handles the sale of film, theatre, television and radio rights in books, and specialises in negotiating intellectual property rights.",
+   "contact_route": "UK rights: the relevant agent or the general agents address",
+   "contact_url": "https://www.berlinassociates.com/about-us",
+   "published_email": "agents@berlinassociates.com",
+   "email_source_url": "https://www.berlinassociates.com/about-us",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.berlinassociates.com/about-us"
+   ]
+  },
+  {
+   "name": "The Agency (London)",
+   "website": "https://theagency.co.uk/",
+   "type": "screen agency",
+   "what_they_do": "Represents drama writers and directors across film, TV and theatre, and represents media rights for other book agencies (RCW names it as a screen partner).",
+   "contact_route": "Contact page and submission guidelines",
+   "contact_url": "https://theagency.co.uk/",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://theagency.co.uk/?p=7",
+    "https://rcwlitagency.com/film-tv"
+   ]
+  }
+ ]
+}

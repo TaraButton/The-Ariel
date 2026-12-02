@@ -76,7 +76,7 @@ def main():
     for g in groups:
         r = g.get("region", "UK")
         secs.append(f'<h2 class="region-h" data-r="{r}">{"United Kingdom" if r == "UK" else "United States"} <span class="n">{len(g["agencies"])} agencies</span></h2><div class="grid">' + "".join(card(r, a) for a in g["agencies"]) + "</div>")
-    desc = f"Which agencies represent unscripted and documentary producers, presenters and showrunners? {n_ag} UK and US agencies and {n_p} named agents who package and sell factual projects to broadcasters and streamers. Every line sourced. Free."
+    desc = f"Which agencies represent unscripted and documentary producers, presenters, showrunners and news and sports broadcasters? {n_ag} UK and US agencies and {n_p} named agents who package and sell factual projects to broadcasters and streamers. Every line sourced. Free."
     # FAQ built only from the data on the page (answers the questions people actually search)
     TYPE = {"agency": "talent agencies with an unscripted or non-fiction department", "management": "management companies", "packager": "packagers and production-finance companies", "sales agent": "documentary sales agents"}
     tc = {}
@@ -94,6 +94,15 @@ def main():
     n_route = sum(1 for g in groups for a in g["agencies"] if a.get("contact_url") or a.get("contact_route"))
     qa.append(("How do I approach a documentary or unscripted agent?",
                f"{n_route} of the {n_ag} agencies publish an approach route or submissions policy, linked on each entry under How to approach. Most do not accept unsolicited submissions, so check the policy first."))
+    # Questions people search that the cards answer (Search Console, Dec 2026); every claim is on a card above
+    qa.append(("Which agencies represent news correspondents moving into documentary and long-form programming?",
+               "In the US: UTA News & Broadcasting (built on N.S. Bienstock, which also has an unscripted and packaging side), Ken Lindner & Associates and Paradigm's News & Sports Media Talent division. In the UK, Knight Ayton Management represents journalists and correspondents who anchor factual TV, radio and podcasts. For the documentary itself, the unscripted departments at CAA, WME, Gersh and United Agents package projects."))
+    qa.append(("Which agencies represent broadcasters across television, podcasts and live events?",
+               "United Agents Unscripted, Independent Talent 360, YMU and Noel Gay all list TV, radio or podcast and live or digital work for presenters and broadcasters. Knight Ayton covers factual TV, radio and podcasts."))
+    qa.append(("Which agencies represent sportscasters, and what are the alternatives to STAA?",
+               "Ken Lindner & Associates and Paradigm's News & Sports Media Talent division both represent sports talent. Sportscasters Talent Agency of America (STAA) describes itself as a membership service (job leads, coaching, critiques) rather than an agency that negotiates for you."))
+    qa.append(("Are literary agents the same as these talent agencies?",
+               "No. Literary agents represent authors and sell book rights, including film and TV rights, to producers. Talent agencies represent the people who make and present television. Some houses (United Agents, PFD, CAA, WME) do both, in separate departments. See our list of literary agents who sell film and TV rights."))
     faq_html = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in qa)
     faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}, ensure_ascii=False).replace("</", "<\\/")
     page = f'''<!DOCTYPE html>
@@ -137,10 +146,18 @@ main{{padding-block:20px 48px}}
 .src{{margin:14px 0 0;font-size:13px;color:var(--muted)}} .src a{{color:var(--muted)}}
 .flag{{display:inline-block;vertical-align:middle;font-family:'Lato',sans-serif;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--warn);border:1px solid var(--warn);border-radius:2px;padding:1px 6px;margin-left:6px}}
 .note{{background:var(--paper);border-left:4px solid var(--gold);padding:16px 20px;border-radius:0 6px 6px 0;margin-top:28px}}
+.cta-box{{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;background:var(--ink);color:#FFF;border-radius:6px;padding:24px 26px;margin-top:32px}}
+.cta-box h2{{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;margin:0 0 6px}} .cta-box p{{margin:0;color:#E9E5DD}} .cta-box a{{color:var(--gold-light)}}
+.cta-box form{{display:flex;flex-direction:column;gap:10px}} .cta-box label[for=em]{{position:absolute;left:-9999px}}
+.cta-box input[type=email],.cta-box select{{min-height:48px;padding:8px 14px;border:0;border-radius:4px;font:inherit;font-size:16px}}
+.cta-box .chk{{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:#E9E5DD}} .cta-box .hp{{position:absolute;left:-9999px}}
+.cta-box button{{min-height:48px;border:0;border-radius:4px;background:var(--gold);color:var(--ink);font:inherit;font-weight:900;cursor:pointer}}
+.cta-box .msg{{min-height:1em;font-size:14px}} .cta-box .msg.err{{color:#F3B3B9}} .cta-box .msg.ok{{color:var(--gold-light)}}
+@media (max-width:820px){{ .cta-box{{grid-template-columns:1fr}} }}
 footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;padding:22px 16px}} footer a{{color:var(--gold-light)}}
 @media (max-width:820px){{ .grid{{grid-template-columns:1fr}} .tools{{position:static}} }}
 </style></head><body>
-<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
+<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/literary-agents/">Literary agents</a> &nbsp; <a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
 <section class="hero"><div class="wrap">
   <span class="badge">Free</span>
   <h1>Talent Agency Database: documentary and unscripted</h1>
@@ -152,17 +169,31 @@ footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;pad
 </div></div>
 <main class="wrap">
 {"".join(secs)}
+<section class="cta-box" id="get-list"><div><h2>Producers: who is buying?</h2><p>Our list of 168 UK and US factual and documentary commissioners, as a spreadsheet, free by email. Or <a href="/genres/?from=talent-agencies">start a free month of Ariel Genres</a> for a daily feed of stories in your genre.</p></div>
+<form id="get" novalidate><label for="em">Email</label><input type="email" id="em" name="email" autocomplete="email" required placeholder="you@company.com">
+<select id="rl" name="role" aria-label="I am a"><option value="">I am a...</option><option>Producer</option><option>Development executive</option><option>Director</option><option>Agent or publisher</option><option>Presenter or journalist</option><option>Other</option></select>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label class="chk"><input type="checkbox" id="wt" checked> <span>Also send Who&#8217;s Buying What, free each week. Unsubscribe any time.</span></label>
+<button type="submit">Email me the list</button><p id="msg" class="msg" role="status"></p></form></section>
 <section class="note faq"><h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;margin:0 0 6px">Quick answers</h2>{faq_html}</section>
 <div class="note"><p><strong>Agents: is your entry right?</strong> We build this from agencies&#8217; own sites and published announcements. To correct it, or to tell producers what you are looking for, email <a href="mailto:hello@theariel.tv?subject=Talent%20Agency%20Database">hello@theariel.tv</a>.</p>
 <p>Most agencies do not accept unsolicited submissions; where an agency publishes its policy we link it. Emails appear only where the agency prints them on its own site.</p></div>
 </main>
-<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a></footer>
+<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a> &middot; <a href="/literary-agents/">Literary agents for film and TV rights</a></footer>
 <script>
 (function(){{var rg='all',q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card'));
 function apply(){{var t=(q.value||'').trim().toLowerCase();cards.forEach(function(c){{c.hidden=!((rg==='all'||c.dataset.r===rg)&&(!t||c.dataset.q.indexOf(t)>-1));}});
 document.querySelectorAll('.region-h').forEach(function(h){{var any=cards.some(function(c){{return c.dataset.r===h.dataset.r&&!c.hidden;}});h.hidden=!any;h.nextElementSibling.hidden=!any;}});}}
 document.querySelectorAll('.tools button').forEach(function(b){{b.addEventListener('click',function(){{rg=b.dataset.r;document.querySelectorAll('.tools button').forEach(function(x){{x.setAttribute('aria-pressed',x===b);}});apply();}});}});
 q.addEventListener('input',apply);}})();
+(function(){{var EP="https://script.google.com/macros/s/AKfycbz2LY8eW--gMExOT-SkEgxytey5bBdULHkRTsjokCtukJJqQViFYG4PmiUPZQx0ENCqAw/exec",form=document.getElementById('get'),msg=document.getElementById('msg');if(!form)return;
+form.addEventListener('submit',function(ev){{ev.preventDefault();var em=form.email.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{{2,}}$/.test(em)){{msg.textContent='Please check your email address.';msg.className='msg err';form.email.focus();return;}}
+var btn=form.querySelector('button');btn.disabled=true;btn.textContent='Sending...';msg.textContent='';
+fetch(EP,{{method:'POST',headers:{{'Content-Type':'text/plain;charset=utf-8'}},body:JSON.stringify({{action:'commissioner_list',email:em,name:'',company:'',role:form.role.value,watch:document.getElementById('wt').checked,website:form.website.value,source:'talent-agencies'}})}})
+.then(function(r){{return r.json();}}).then(function(d){{if(!d||!d.ok)throw new Error(d&&d.message||'failed');msg.textContent='Sent. Check your inbox (and spam, just in case).';msg.className='msg ok';form.reset();}})
+.catch(function(err){{msg.textContent=(err&&err.message&&err.message!=='failed'&&err.message.indexOf('fetch')<0)?err.message:'That did not go through. Please try again, or email hello@theariel.tv.';msg.className='msg err';}})
+.then(function(){{btn.disabled=false;btn.textContent='Email me the list';}});}});}})();
 </script></body></html>'''
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(page, encoding="utf-8")

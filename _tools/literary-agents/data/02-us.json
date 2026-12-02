@@ -1,0 +1,200 @@
+{
+ "region": "US",
+ "checked": "2026-12-02",
+ "agencies": [
+  {
+   "name": "WME - Books & Literary Media",
+   "website": "https://www.wmeagency.com/?p=389",
+   "type": "agency",
+   "what_they_do": "Represents authors in the sale of dramatic rights across all media; its literary media department (formerly literary packaging, built on the 2016 acquisition of book-to-film agency RWSG) also co-agents books for other literary agencies.",
+   "agents": [
+    {
+     "name": "Sylvie Rabineau",
+     "title": "Co-head, literary media",
+     "covers": "Book to film and TV; co-agent for Darley Anderson and others",
+     "confidence": "check",
+     "sources": [
+      "https://www.hollywoodreporter.com/tv/tv-features/hollywood-books-boom-adaptations-trends-wme-1235826636/",
+      "https://darleyanderson.com/film-tv/"
+     ]
+    },
+    {
+     "name": "Hilary Zaitz Michael",
+     "title": "Co-head, literary media",
+     "confidence": "check",
+     "sources": [
+      "https://www.hollywoodreporter.com/tv/tv-features/hollywood-books-boom-adaptations-trends-wme-1235826636/"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "WME acquires RWSG",
+     "desc": "The Girl on the Train, The Leftovers",
+     "date": "2016-08",
+     "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/book-deals/article/71254-william-morris-endeavor-acquires-rwsg.html"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.wmeagency.com/?p=389"
+   ]
+  },
+  {
+   "name": "UTA - Media Rights Group",
+   "website": "https://www.unitedtalent.com/",
+   "type": "agency",
+   "what_they_do": "Represents authors, books, articles, podcasts, journalists, estates and life rights for film and TV. Sister company Curtis Brown in London.",
+   "agents": [
+    {
+     "name": "Jason Richman",
+     "title": "Partner and co-head, Media Rights",
+     "covers": "Clients have included Celeste Ng, Erik Larson, Jesmyn Ward",
+     "confidence": "high",
+     "sources": [
+      "https://www.thewrap.com/uta-appoints-jason-richman-co-head-media-rights-group",
+      "https://puck.news/podcasts/the-town/why-hollywood-needs-books-more-than-ever"
+     ]
+    },
+    {
+     "name": "Keya Khayatian",
+     "title": "Partner and co-head, Media Rights",
+     "confidence": "check",
+     "sources": [
+      "https://www.thewrap.com/uta-appoints-jason-richman-co-head-media-rights-group"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "Nomadland (Jessica Bruder)",
+     "desc": "rights sale behind the Oscar-winning film",
+     "date": "2021",
+     "url": "https://www.thewrap.com/uta-appoints-jason-richman-co-head-media-rights-group"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thewrap.com/uta-appoints-jason-richman-co-head-media-rights-group",
+    "https://deadline.com/2022/06/uta-acquires-curtis-brown-group-1235044161"
+   ]
+  },
+  {
+   "name": "CAA - Books to screen",
+   "website": "https://www.caa.com/",
+   "type": "agency",
+   "what_they_do": "Books department sells screen rights in its own authors and co-agents for literary agencies; book-to-screen specialists work from Los Angeles, New York and London.",
+   "agents": [
+    {
+     "name": "Michelle Kroes",
+     "title": "Books-to-screen agent (London)",
+     "covers": "Former scout; a dozen years at CAA in LA, New York and London",
+     "confidence": "high",
+     "sources": [
+      "https://www.thebookseller.com/features/film-and-tv-adaptations-producers-are-active-and-theyre-buying"
+     ]
+    },
+    {
+     "name": "Yasmin McDonald",
+     "title": "Books-to-screen agent (London)",
+     "covers": "Joined 2024 after 11 years at United Agents",
+     "confidence": "high",
+     "sources": [
+      "https://www.thebookseller.com/features/film-and-tv-adaptations-producers-are-active-and-theyre-buying"
+     ]
+    }
+   ],
+   "notable": [
+    {
+     "title": "CAA book-to-screen deals",
+     "desc": "incl. Where the Crawdads Sing, Erasure (American Fiction), Killers of the Flower Moon",
+     "date": "2025",
+     "url": "https://www.thebookseller.com/features/film-and-tv-adaptations-producers-are-active-and-theyre-buying"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.thebookseller.com/features/film-and-tv-adaptations-producers-are-active-and-theyre-buying"
+   ]
+  },
+  {
+   "name": "Aevitas Creative Management - Media Rights",
+   "website": "https://www.aevitascreative.com/film-television",
+   "type": "literary agency",
+   "what_they_do": "Packages, develops and sets up film and TV rights to its authors' books with talent agencies, managers and producers; has a production arm, Aevitas Entertainment, and a first-look partnership with Sony Pictures.",
+   "contact_route": "Film, TV and dramatic rights enquiries by email",
+   "contact_url": "https://www.aevitascreative.com/film-television",
+   "published_email": "film@aevitascreative.com",
+   "email_source_url": "https://www.aevitascreative.com/film-television",
+   "agents": [],
+   "notable": [
+    {
+     "title": "Sony Pictures film and TV partnership",
+     "date": "2025-07",
+     "url": "https://deadline.com/2025/07/sony-pictures-overall-film-tv-pact-aevitas-creative-management-1236465924"
+    },
+    {
+     "title": "Adapted titles on its page",
+     "desc": "incl. Black Mass, Wild, The Midnight Sky, The Beanie Bubble",
+     "url": "https://www.aevitascreative.com/film-television"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.aevitascreative.com/film-television"
+   ]
+  },
+  {
+   "name": "Writers House - Media Rights",
+   "website": "https://www.writershouse.com/media-rights/",
+   "type": "literary agency",
+   "what_they_do": "Media Rights department has negotiated hundreds of film, TV, stage and podcast adaptation deals, only for books its own literary agents represent. No screenplay submissions.",
+   "contact_route": "Rights enquiries only (not submissions)",
+   "contact_url": "https://www.writershouse.com/media-rights/",
+   "published_email": "rights@writershouse.com",
+   "email_source_url": "https://www.writershouse.com/media-rights/",
+   "agents": [],
+   "notable": [
+    {
+     "title": "Adaptations on its page",
+     "desc": "incl. The Night Agent, Kindred, The Big Short, Moneyball",
+     "url": "https://www.writershouse.com/media-rights/"
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.writershouse.com/media-rights/"
+   ]
+  },
+  {
+   "name": "Martin Literary Management",
+   "website": "https://www.martinlit.com/",
+   "type": "literary agency",
+   "what_they_do": "Literary management whose clients' works have been optioned and developed for film and TV; publishes a Film & TV Rights Catalog.",
+   "contact_route": "Film & TV Rights Catalog (PDF)",
+   "contact_url": "https://www.martinlit.com/_files/ugd/bca275_38501d07124949d18e7c39d9adcdcaa4.pdf",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.martinlit.com/"
+   ]
+  },
+  {
+   "name": "Sobel Weber Associates",
+   "website": "https://www.sobelweber.com/film-rights",
+   "type": "literary agency",
+   "what_they_do": "Represents the film and TV rights of its books to studios and production companies through Hollywood co-agents.",
+   "contact_route": "Film rights enquiries by email",
+   "contact_url": "https://www.sobelweber.com/film-rights",
+   "published_email": "info@sobelweber.com",
+   "email_source_url": "https://www.sobelweber.com/film-rights",
+   "agents": [],
+   "notable": [],
+   "confidence": "high",
+   "sources": [
+    "https://www.sobelweber.com/film-rights"
+   ]
+  }
+ ]
+}
