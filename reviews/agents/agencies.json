@@ -361,7 +361,8 @@
    "attention-seeking-behaviour-aea-varfis-van-warmelo",
    "the-age-of-confiscation-nicholas-mulder",
    "ten-lives-mona-chalabi",
-   "the-man-who-broke-reality-philip-ball"
+   "the-man-who-broke-reality-philip-ball",
+   "adder-stone-clare-clark"
   ],
   "guide_ask_sent": "",
   "nonfiction_note": "LBF 2026 guide has a Non-Fiction section from p.34."
@@ -1508,7 +1509,8 @@
    "the-vivisectors-missouri-williams",
    "natural-order-matthew-aldrich",
    "promise-me-america-joe-biden",
-   "abandoning-a-cat-haruki-murakami"
+   "abandoning-a-cat-haruki-murakami",
+   "ply-hernan-diaz"
   ],
   "guide_ask_sent": ""
  },
@@ -2085,7 +2087,10 @@
    "email": "rebecca@thecleggagency.com",
    "source_url": "gmail thread 1a1e91fdd5c78ed0 (she wrote 17 Nov 2026 offering title-by-title rights information)"
   },
-  "general_email": {},
+  "general_email": {
+   "email": "info@thecleggagency.com",
+   "source_url": "gmail thread 1a1e91fdd5c78ed0 (Rebecca Pittel, 1 Dec 2026)"
+  },
   "rights_guide": {
    "url": "",
    "kind": "none (answer title by title)",
@@ -2095,7 +2100,8 @@
    "public-access-afterworld-jane-schoenbrun"
   ],
   "guide_ask_sent": "",
-  "first_answer": "2026-11-18 Public Access Afterworld not available (author keeps rights); no agent_thanks as Rebecca said 17 Nov they answer title by title"
+  "first_answer": "2026-11-18 Public Access Afterworld not available (author keeps rights); no agent_thanks as Rebecca said 17 Nov they answer title by title",
+  "note": "1 Dec 2026 (gmail thread 1a1e91fdd5c78ed0): Rebecca Pittel says Ply film/TV is handled by Brooke Ehrlich at CAA; enquiries for Marjorie Garber's A Treacherous Secret Agent go to info@thecleggagency.com."
  },
  {
   "agency": "Verso Books",
@@ -2279,7 +2285,8 @@
    "date": ""
   },
   "book_ids": [
-   "green-kingdom-ben-dark"
+   "green-kingdom-ben-dark",
+   "the-village-in-britain-simon-jenkins"
   ],
   "guide_ask_sent": ""
  },
@@ -2395,6 +2402,203 @@
   },
   "book_ids": [
    "michael-bob-mortimer"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Williams & Connolly (Robert B. Barnett)",
+  "aliases": [
+   "Robert Barnett"
+  ],
+  "domain": "wc.com",
+  "film_tv_contact": {
+   "name": "Robert B. Barnett (no email printed)",
+   "email": "",
+   "source_url": "https://www.wc.com/rbarnett"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "secrets-bob-woodward-with-claire-mcmullen"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Libreria Editrice Vaticana",
+  "aliases": [
+   "LEV",
+   "Vatican Publishing House"
+  ],
+  "domain": "libreriaeditricevaticana.va",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "diritti.lev@spc.va",
+   "source_url": "https://www.libreriaeditricevaticana.va/en/content/16-foreign-rights"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "the-private-diary-of-pope-francis-edited-by-victor-manuel-fern-ndez"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Hachette Book Group",
+  "aliases": [
+   "HBG",
+   "PublicAffairs"
+  ],
+  "domain": "hachettebookgroup.com",
+  "film_tv_contact": {
+   "name": "HBG Subsidiary Rights (incl. dramatic)",
+   "email": "HBGRights@hbgusa.com",
+   "source_url": "https://hachettebookgroup.com/about/faqs/"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "kennedy-s-only-hero-how-jfk-s-obsession-with-winston-churchill-defined-his-presi"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "StraightForward Foundation",
+  "aliases": [],
+  "domain": "straightforward.foundation",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "rights@straightforward.foundation",
+   "source_url": "https://straightforward.foundation/contact-us"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "from-sovereigns-to-servants-how-the-war-against-ukraine-reshaped-russia-s-elite-"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Giramondo Publishing",
+  "aliases": [],
+  "domain": "giramondopublishing.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "rights@giramondopublishing.com",
+   "source_url": "https://giramondopublishing.com/contact/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "art-mania-geoffrey-bardon-and-the-painting-men-of-papunya-kitty-hauser"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Uitgeverij Passage / Pluim",
+  "aliases": [
+   "Uitgeverij Passage",
+   "Uitgeverij Pluim"
+  ],
+  "domain": "uitgeverijpluim.nl",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "info@uitgeverijpluim.nl",
+   "source_url": "https://uitgeverijpluim.nl/contact"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "not checked (uitgeverijpassage.nl international-rights page behind bot check)",
+   "date": ""
+  },
+  "book_ids": [
+   "the-song-of-stork-and-dromedary-anjet-daanje"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Copenhagen Literary Agency",
+  "aliases": [
+   "CPHLA"
+  ],
+  "domain": "cphla.dk",
+  "film_tv_contact": {
+   "name": "General enquiries (agency handles film and dramatisation rights)",
+   "email": "info@cphla.dk",
+   "source_url": "https://www.cphla.dk/contact"
+  },
+  "general_email": {
+   "email": "info@cphla.dk",
+   "source_url": "https://www.cphla.dk/contact"
+  },
+  "rights_guide": {
+   "url": "https://issuu.com/trykpartner/docs/copenhagen-literary-agency_rights-l/63",
+   "kind": "unchecked, likely translation only",
+   "date": ""
+  },
+  "book_ids": [
+   "on-the-calculation-of-volume-v-solvej-balle"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Winje Agency",
+  "aliases": [],
+  "domain": "winjeagency.com",
+  "film_tv_contact": {
+   "name": "Gina Winje",
+   "email": "gina@winjeagency.com",
+   "source_url": "https://winjeagency.com/contact"
+  },
+  "general_email": {
+   "email": "gina@winjeagency.com",
+   "source_url": "https://winjeagency.com/contact"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 2 Dec 2026"
+  },
+  "book_ids": [
+   "vaim-hotel-jon-fosse"
   ],
   "guide_ask_sent": ""
  }
