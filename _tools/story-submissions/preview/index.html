@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Share a Story for Film or Television | The Ariel</title>
+<meta name="description" content="Have a true story, access or an archive that should be on screen? Tell The Ariel in a few lines. If it fits what a producer is looking for, we ask you before we introduce you. Free.">
+<link rel="canonical" href="https://theariel.tv/share-your-story/"><meta name="robots" content="noindex">
+<link rel="icon" href="/ariel-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1F3B;--ivory:#F8F5F0;--paper:#FFFFFF;--gold:#B8965A;--gold-light:#E2C891;--gold-deep:#6E5428;--text:#1E2233;--muted:#454D60;--line:#CFC9BE;--tint:#F4ECDD;--warn:#8A2F3A}
+*,*::before,*::after{box-sizing:border-box} html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:'Lato',-apple-system,'Segoe UI',sans-serif;color:var(--text);background:var(--ivory);line-height:1.6;font-size:17px}
+a{color:var(--gold-deep);text-underline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.bar{background:var(--ink);padding-block:14px} .bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.bar a{color:#FFF;text-decoration:none;font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:600}
+.bar a.cta{font-family:'Lato',sans-serif;font-size:14px;font-weight:700;color:var(--gold-light)}
+.hero{background:var(--ink);color:#FFF;padding-block:34px 40px}
+.badge{display:inline-block;background:var(--gold);color:var(--ink);font-weight:900;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:2px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(38px,6vw,58px);line-height:1.05;margin:14px 0 10px}
+.dek{color:#E9E5DD;font-size:18px;margin:0}
+.tools{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--line);padding-block:12px}
+.tools .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tools button{min-height:44px;padding:0 18px;border:2px solid var(--ink);background:var(--paper);border-radius:4px;font:inherit;font-weight:900;color:var(--ink);cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:#FFF}
+.tools input{flex:1;min-width:200px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:16px;background:var(--paper)}
+main{padding-block:20px 48px}
+.region-h{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;margin:18px 0 12px} .region-h .n{font-family:'Lato',sans-serif;font-size:14px;color:var(--muted);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px 20px}
+.card h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;margin:2px 0 4px;line-height:1.15} .card h3 a{color:var(--ink);text-decoration:none}
+.type{font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep)}
+.what{margin:4px 0 0;color:var(--muted);font-size:15px} .row{margin-top:12px;font-size:15px}
+.k{display:block;font-size:12px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:2px}
+.card ul{margin:0;padding-left:18px} .card li{margin:4px 0} .meta{color:var(--muted)}
+.src{margin:14px 0 0;font-size:13px;color:var(--muted)} .src a{color:var(--muted)}
+.flag{display:inline-block;vertical-align:middle;font-family:'Lato',sans-serif;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--warn);border:1px solid var(--warn);border-radius:2px;padding:1px 6px;margin-left:6px}
+.note{background:var(--paper);border-left:4px solid var(--gold);padding:16px 20px;border-radius:0 6px 6px 0;margin-top:28px}
+.cta-box{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;background:var(--ink);color:#FFF;border-radius:6px;padding:24px 26px;margin-top:32px}
+.cta-box h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;margin:0 0 6px} .cta-box p{margin:0;color:#E9E5DD} .cta-box a{color:var(--gold-light)}
+.cta-box form{display:flex;flex-direction:column;gap:10px} .cta-box label[for=em]{position:absolute;left:-9999px}
+.cta-box input[type=email],.cta-box select{min-height:48px;padding:8px 14px;border:0;border-radius:4px;font:inherit;font-size:16px}
+.cta-box .chk{display:flex;gap:8px;align-items:flex-start;font-size:14px;color:#E9E5DD} .cta-box .hp{position:absolute;left:-9999px}
+.cta-box button{min-height:48px;border:0;border-radius:4px;background:var(--gold);color:var(--ink);font:inherit;font-weight:900;cursor:pointer}
+.cta-box .btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:900;text-decoration:none;padding:12px 18px;border-radius:4px}
+.cta-box .msg{min-height:1em;font-size:14px} .cta-box .msg.err{color:#F3B3B9} .cta-box .msg.ok{color:var(--gold-light)}
+@media (max-width:820px){ .cta-box{grid-template-columns:1fr} }
+footer{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;padding:22px 16px} footer a{color:var(--gold-light)}
+@media (max-width:820px){ .grid{grid-template-columns:1fr} .tools{position:static} }
+
+.narrow{max-width:760px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0} .steps div{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px;font-size:15px}
+.steps b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold-deep)}
+form.sf{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin-bottom:28px}
+.sf label,.sf legend{font-weight:900;display:block;margin:18px 0 6px;padding:0} .sf fieldset{border:0;padding:0;margin:0} .hint{font-weight:400;color:var(--muted);font-size:15px;display:block}
+.sf input[type=text],.sf input[type=email],.sf input[type=url],.sf select,.sf textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:4px;font:inherit;font-size:16px;background:#FFF}
+.sf textarea{min-height:130px} .sf .tick{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:8px 0} .sf .tick input{margin-top:6px;width:18px;height:18px;flex:none}
+.opt{color:var(--muted);font-weight:400;font-size:14px} .sf button{margin-top:22px;min-height:52px;width:100%;border:0;border-radius:4px;background:var(--gold);color:var(--ink);font:inherit;font-weight:900;font-size:17px;cursor:pointer}
+.agree{background:var(--tint);border-radius:6px;padding:14px 16px;margin-top:20px;font-size:15px} .agree ul{margin:6px 0 0;padding-left:20px}
+.sf .hp{position:absolute;left:-9999px} .sf .msg{min-height:1.2em;margin:12px 0 0;font-weight:700} .sf .msg.err{color:var(--warn)} .sf .msg.ok{color:#1F4D1A}
+.count{float:right;font-weight:400;color:var(--muted);font-size:14px}
+.preview{background:var(--warn);color:#FFF;text-align:center;font-weight:900;padding:10px 14px;font-size:15px}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+</style></head><body>
+<div class="preview">PREVIEW. Not on the site. Submissions are refused until the form is opened.</div>
+<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/get-your-idea-made/">Which route is mine?</a> &nbsp; <a class="cta" href="/production-companies/">Production companies</a></span></div></header>
+<section class="hero"><div class="wrap narrow">
+  <span class="badge">Free</span>
+  <h1>Have a story that should be on screen?</h1>
+  <p class="dek">Tell us what happened and what you hold: the people, the place or the material. If it fits what a producer on The Ariel is looking for, we will ask you before we introduce you. Our producers include BAFTA and Emmy award winners.</p>
+</div></section>
+<main class="wrap narrow">
+<div class="steps"><div><b>1</b>You tell us the story in a few lines. No treatment, no attachments.</div><div><b>2</b>We read it. If it fits, producers see a short description, never your name.</div><div><b>3</b>A producer asks to meet you. We ask you first. You decide.</div></div>
+<form class="sf" id="sf" novalidate>
+<fieldset><legend>What do you hold? <span class="hint">Tick all that apply. We can only take stories with at least one. If you have none yet, <a href="/get-your-idea-made/">see which route fits you</a>.</span></legend>
+<label class="tick"><input type="checkbox" name="holds" value="story"> <span><b>It is my story</b>, or my family&#x27;s, and I am willing to take part.</span></label><label class="tick"><input type="checkbox" name="holds" value="people"> <span><b>I can reach the people.</b> Someone at the centre of it has agreed to work with me.</span></label><label class="tick"><input type="checkbox" name="holds" value="material"> <span><b>I hold material</b> that has not been broadcast: an archive, footage, tapes, letters, files or photographs.</span></label><label class="tick"><input type="checkbox" name="holds" value="rights"> <span><b>I hold the rights</b> to an article or book I wrote.</span></label></fieldset>
+<label for="st">The story <span class="count" id="wc">0 / 100 words</span><span class="hint">What happened, to whom, and why it matters now.</span></label><textarea id="st" name="story" maxlength="900" required></textarea>
+<label for="ac">What you hold, in a sentence or two <span class="hint">For example: "40 hours of unseen home video" or "the family have agreed to be filmed".</span></label><textarea id="ac" name="holding" maxlength="500" style="min-height:84px" required></textarea>
+<label for="fm">How firm is it?</label><select id="fm" name="firmness"><option value="">Choose one</option><option>Agreed in writing</option><option>Agreed in conversation</option><option>Not asked yet</option><option>It is mine, so nobody else needs to agree</option></select>
+<label for="nm">Your name</label><input type="text" id="nm" name="name" autocomplete="name" maxlength="80" required>
+<label for="em">Email</label><input type="email" id="em" name="email" autocomplete="email" required>
+<label for="co">Country</label><select id="co" name="country"><option>United Kingdom</option><option>United States</option><option>Ireland</option><option>Canada</option><option>Australia</option><option>Somewhere else</option></select>
+<label for="wh">I am <span class="opt">(optional)</span></label><select id="wh" name="who"><option value="">Choose one</option><option>A journalist or writer</option><option>Part of the story</option><option>The holder of an archive or collection</option><option>Something else</option></select>
+<label for="ln">A link <span class="opt">(optional: an article, a clip or a website)</span></label><input type="url" id="ln" name="link" placeholder="https://" maxlength="300">
+<label for="sh">Have you shown this to anyone in television? <span class="opt">(optional)</span></label><input type="text" id="sh" name="shown_to" placeholder="No / Yes, to ..." maxlength="200">
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="agree"><b>Before you send, the short version of our agreement:</b><ul>
+<li>Your story stays yours. We only describe it to producers.</li><li>We cannot promise to keep it confidential, so do not send secrets.</li>
+<li>Similar ideas may already exist. A programme like yours does not mean yours was used.</li><li>The Ariel only introduces. It is free, and nothing happens without your yes.</li></ul>
+<label class="tick" style="margin-top:12px"><input type="checkbox" name="agree" id="ag"> <span>I have read and agree to the <a href="agreement/" target="_blank" rel="noopener">submission agreement</a>, and I am 18 or over.</span></label></div>
+<button type="submit">Send my story</button><p id="msg" class="msg" role="status"></p>
+</form>
+</main>
+<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/get-your-idea-made/">Get your idea made</a> &middot; <a href="/production-companies/">Production companies</a></footer>
+<script>
+(function(){var EP="https://script.google.com/macros/s/AKfycbz2LY8eW--gMExOT-SkEgxytey5bBdULHkRTsjokCtukJJqQViFYG4PmiUPZQx0ENCqAw/exec",f=document.getElementById('sf'),msg=document.getElementById('msg'),st=document.getElementById('st'),wc=document.getElementById('wc');
+function words(s){s=s.trim();return s?s.split(/\s+/).length:0;}
+st.addEventListener('input',function(){var n=words(st.value);wc.textContent=n+' / 100 words';wc.style.color=n>100?'#8A2F3A':'';});
+function fail(t,el){msg.textContent=t;msg.className='msg err';if(el)el.focus();}
+f.addEventListener('submit',function(ev){ev.preventDefault();
+  var holds=[].slice.call(f.querySelectorAll('input[name=holds]:checked')).map(function(x){return x.value;});
+  if(!holds.length)return fail('Please tick at least one thing you hold.',f.querySelector('input[name=holds]'));
+  if(words(st.value)<8)return fail('Please tell us the story in a few sentences.',st);
+  if(words(st.value)>100)return fail('Please keep the story to 100 words.',st);
+  if(f.holding.value.trim().length<10)return fail('Please say what you hold, in a sentence.',f.holding);
+  if(f.name.value.trim().length<2)return fail('Please tell us your name.',f.name);
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.value.trim()))return fail('Please check your email address.',f.email);
+  if(!document.getElementById('ag').checked)return fail('Please read and accept the submission agreement.',document.getElementById('ag'));
+  var btn=f.querySelector('button');btn.disabled=true;btn.textContent='Sending...';msg.textContent='';
+  fetch(EP,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'story_submission',name:f.name.value,email:f.email.value,country:f.country.value,who:f.who.value,holds:holds,firmness:f.firmness.value,story:st.value,holding:f.holding.value,link:f.link.value,shown_to:f.shown_to.value,agree:true,website:f.website.value})})
+  .then(function(r){return r.json();}).then(function(d){if(!d||!d.ok)throw new Error(d&&d.message||'failed');f.reset();wc.textContent='0 / 100 words';msg.textContent='Thank you. We have your story and a person will read it. Check your inbox for a receipt.';msg.className='msg ok';})
+  .catch(function(err){fail((err&&err.message&&err.message!=='failed'&&err.message.indexOf('fetch')<0)?err.message:'That did not go through. Please try again, or email hello@theariel.tv.');})
+  .then(function(){btn.disabled=false;btn.textContent='Send my story';});});})();
+</script></body></html>

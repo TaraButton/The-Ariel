@@ -152,6 +152,8 @@ function doPost(e) {
     if (cp) return json_(cp);
     var ap = agencyPost_(action, body);
     if (ap) return json_(ap);
+    var sp = storyPost_(action, body);
+    if (sp) return json_(sp);
     if (action === 'subscribe') return json_(subscribe_(body));
     if (action === 'click') return json_(logClick_(body));
     if (action === 'check_rights') return json_(checkRights_(body));
@@ -172,6 +174,8 @@ function doGet(e) {
     if (gg) return json_(gg);
     var ag = agencyGet_(action, p);
     if (ag) return json_(ag);
+    var sg = storyGet_(action, p);
+    if (sg) return sg.page ? page_(sg.page) : json_(sg.json);
     if (action === 'confirm') return page_(confirm_(p.t));
     if (action === 'unsubscribe') return page_(unsubscribe_(p.t));
     if (action === 'wbw_unsub') return page_(wbwUnsub_(p.t));
