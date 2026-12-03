@@ -6,6 +6,9 @@
  *   the requester the download links (so the address is proven real). watch=true
  *   records consent to the weekly Who's Buying What email.
  *
+ * If the request carries route (one of the keys in Routes.js, sent by theariel.tv/get-your-idea-made/)
+ *   the requester is emailed that route's checklist instead of the list. Same tab, source = get-your-idea-made.
+ *
  * The list files themselves are static on the site:
  *   https://theariel.tv/commissioners/download/uk-tv-commissioners.xlsx  (+ .csv)
  * built by _tools/commissioners/build.py from _tools/commissioners/data/*.json
@@ -62,15 +65,48 @@ function commissionerList_(b) {
         created_at: now, last_sent: now, count: 1, idea: idea };
       sh.appendRow(COMM.HEADERS.map(function (h) { return rec[h]; }));
       try {
-        GmailApp.sendEmail(CONFIG.ALERT_TO, '[Commissioners] List downloaded: ' + email,
+        GmailApp.sendEmail(CONFIG.ALERT_TO, (b.route ? '[Route finder] Checklist sent: ' : '[Commissioners] List downloaded: ') + email,
           [email, name, role, company, watch ? 'wants Who\'s Buying What' : 'list only', idea ? 'Quick match idea: ' + idea : ''].filter(String).join('\n'));
       } catch (e) { log_('error', 'commissioner alert: ' + e); }
+    }
+    // Route finder (theariel.tv/get-your-idea-made/, 2026-12-03): a request that names a known route
+    // gets that route's checklist instead of the commissioners list. ROUTE_CHECKLISTS lives in Routes.js.
+    var route = String(b.route || '');
+    if (route && typeof ROUTE_CHECKLISTS !== 'undefined' && ROUTE_CHECKLISTS.hasOwnProperty(route)) {
+      sendRouteChecklist_(email, route, watch);
+      return { ok: true, status: 'sent', route: route };
     }
     sendCommissionerList_(email, name, watch);
     return { ok: true, status: 'sent', xlsx: COMM.XLSX, csv: COMM.CSV };
   } finally {
     lock.releaseLock();
   }
+}
+
+function sendRouteChecklist_(email, route, watch) {
+  var r = ROUTE_CHECKLISTS[route];
+  var steps = r.steps.map(function (s, i) {
+    return '<tr><td valign="top" style="padding:0 10px 10px 0;font-family:' + SERIF + ';font-size:20px;color:' + C.goldDeep + ';">' + (i + 1) + '</td>' +
+      '<td valign="top" style="padding:0 0 10px 0;font-family:' + SANS + ';font-size:15px;line-height:1.55;color:' + C.body + ';">' + esc_(s) + '</td></tr>';
+  }).join('');
+  var links = r.links.map(function (l) {
+    return '<table role="presentation" cellpadding="0" cellspacing="0" style="display:inline-table;margin:0 8px 8px 0;"><tr><td bgcolor="' + C.ink + '" style="background-color:' + C.ink + ';border-radius:2px;">' +
+      '<a href="' + l[1] + '" style="display:inline-block;padding:12px 18px;font-family:' + SANS + ';font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:' + C.ivory + ';text-decoration:none;">' + esc_(l[0]) + '</a></td></tr></table>';
+  }).join('');
+  var html = '<!doctype html><html><body style="margin:0;background:' + C.ivory + ';" bgcolor="' + C.ivory + '">' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="' + C.ivory + '"><tr><td align="center" style="padding:24px 12px;">' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;">' +
+    '<tr><td bgcolor="' + C.ink + '" style="background-color:' + C.ink + ';padding:24px 28px;font-family:' + SERIF + ';font-size:28px;line-height:1.15;color:' + C.ivory + ';">Your route: ' + esc_(r.title) + '</td></tr>' +
+    '<tr><td bgcolor="' + C.cream + '" style="background-color:' + C.cream + ';padding:24px 28px;font-family:' + SANS + ';font-size:15px;line-height:1.6;color:' + C.body + ';">' +
+    esc_(r.short) + '<br><br><table role="presentation" cellpadding="0" cellspacing="0">' + steps + '</table><br>' + links + '<br>' +
+    'All six routes are written out at <a href="' + ROUTE_PAGE + '" style="color:' + C.goldDeep + ';">theariel.tv/get-your-idea-made</a>, if your plans change.<br><br>' +
+    (watch ? 'You are also signed up to Who&#8217;s Buying What: a short weekly email of what UK and US broadcasters and streamers have commissioned, who has moved, and which briefs have opened. Every issue has an unsubscribe link.<br><br>' : '') +
+    'This is a starting point, not advice: always read a company&#8217;s or funder&#8217;s own rules before you approach them. Reply to this email if anything here is out of date.<br><br>The Ariel</td></tr></table></td></tr></table></body></html>';
+  var text = 'Your route: ' + r.title + '\n\n' + r.short + '\n\n' + r.steps.map(function (s, i) { return (i + 1) + '. ' + s; }).join('\n') + '\n\n' +
+    r.links.map(function (l) { return l[0] + ': ' + l[1]; }).join('\n') + '\n\nAll six routes: ' + ROUTE_PAGE;
+  var opts = { htmlBody: html, name: CONFIG.SENDER_NAME, replyTo: CONFIG.REPLY_TO };
+  if (aliasOk_()) opts.from = CONFIG.FROM_ALIAS;
+  GmailApp.sendEmail(email, 'Your route into production: ' + r.title, text, opts);
 }
 
 function sendCommissionerList_(email, name, watch) {

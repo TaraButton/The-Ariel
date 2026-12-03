@@ -1,0 +1,2405 @@
+{
+ "region": "UK",
+ "checked": "2026-12-03",
+ "note": "Every line read on the company's own site on the checked date unless the source URL is a broadcaster press page.",
+ "companies": [
+  {
+   "name": "72 Films",
+   "website": "https://72films.com/",
+   "base": "",
+   "what_they_make": "Documentary series and films on history, politics and big contemporary figures.",
+   "genres": "history politics documentary series",
+   "development": [
+    {
+     "name": "Silke Abele",
+     "title": "Head of Development",
+     "source": "https://72films.com/team-members/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Beethoven: Rise of a Genius",
+     "desc": "BBC Two",
+     "url": "https://www.bbc.co.uk/mediacentre/2026/bbc-arts-beethoven-rise-of-a-genius",
+     "date": "2026-11"
+    },
+    {
+     "title": "World War II: Behind Enemy Lines",
+     "desc": "",
+     "url": "https://72films.com/productions/world-war-ii-behind-enemy-lines/"
+    },
+    {
+     "title": "Megastorm",
+     "desc": "",
+     "url": "https://72films.com/productions/megastorm/"
+    }
+   ],
+   "sources": [
+    "https://72films.com/our-productions/",
+    "https://72films.com/team-members/"
+   ],
+   "published_email": "info@72films.com",
+   "email_source_url": "https://72films.com/contact/"
+  },
+  {
+   "name": "Air TV",
+   "website": "https://airtv.co.uk/",
+   "base": "",
+   "what_they_make": "High-volume factual series for television and digital, including emergency services and heritage series.",
+   "genres": "factual series popular factual",
+   "development": [],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Big Cat Investigator",
+     "desc": "",
+     "url": "https://airtv.co.uk/index.php/portfolio-items/the-big-cat-investigator-our-lives/"
+    },
+    {
+     "title": "Bangers & Cash",
+     "desc": "",
+     "url": "https://airtv.co.uk/index.php/portfolio-items/bangers-cash-2/"
+    },
+    {
+     "title": "Yorkshire Air 999",
+     "desc": "",
+     "url": "https://airtv.co.uk/index.php/portfolio-items/yorkshire-air-999/"
+    }
+   ],
+   "sources": [
+    "https://airtv.co.uk/"
+   ],
+   "published_email": "info@airtv.co.uk",
+   "email_source_url": "https://airtv.co.uk/"
+  },
+  {
+   "name": "AMOS Pictures",
+   "website": "https://www.amospictures.co.uk/",
+   "base": "London",
+   "what_they_make": "Feature-length documentaries told through the people directly involved. Founded by director Dan Reed.",
+   "genres": "feature documentary current affairs",
+   "development": [],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Terror on Bondi Beach",
+     "desc": "",
+     "url": "https://www.amospictures.co.uk/"
+    },
+    {
+     "title": "One Day in Southport",
+     "desc": "",
+     "url": "https://www.amospictures.co.uk/"
+    },
+    {
+     "title": "Leaving Neverland 2: Surviving Michael Jackson",
+     "desc": "",
+     "url": "https://www.amospictures.co.uk/"
+    }
+   ],
+   "sources": [
+    "https://www.amospictures.co.uk/"
+   ]
+  },
+  {
+   "name": "Big Wave Productions",
+   "website": "https://www.bigwavetv.com/",
+   "base": "",
+   "what_they_make": "Science, wildlife, history and adventure documentaries.",
+   "genres": "natural history wildlife science adventure",
+   "development": [
+    {
+     "name": "Emma Ross",
+     "title": "Director of Natural History (development lead)",
+     "source": "https://www.bigwavetv.com/the-team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Sharks: Great White Gauntlet",
+     "desc": "National Geographic",
+     "url": "https://www.bigwavetv.com/productions/sharks-reef-rivals-national-geographic-itv-studios-2/"
+    },
+    {
+     "title": "Shark vs Giant Croc",
+     "desc": "National Geographic",
+     "url": "https://www.bigwavetv.com/productions/shark-vs-giant-croc/"
+    },
+    {
+     "title": "My Best Friend's An Animal, series 2",
+     "desc": "",
+     "url": "https://www.bigwavetv.com/productions/my-best-friends-an-animal-series-2/"
+    }
+   ],
+   "sources": [
+    "https://www.bigwavetv.com/",
+    "https://www.bigwavetv.com/the-team/"
+   ]
+  },
+  {
+   "name": "Blast! Films",
+   "website": "https://www.blastfilms.co.uk/",
+   "base": "London and Brighton",
+   "what_they_make": "Documentary series and films for Netflix, BBC, Sky Documentaries, Channel 4, Nat Geo and Discovery.",
+   "genres": "documentary true crime history",
+   "development": [
+    {
+     "name": "Sharon Foley",
+     "title": "Head of UK Development",
+     "source": "https://www.blastfilms.co.uk/team/"
+    },
+    {
+     "name": "Tanya Winston",
+     "title": "Creative Director",
+     "source": "https://www.blastfilms.co.uk/team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Real Rooneys",
+     "desc": "",
+     "url": "https://www.blastfilms.co.uk/project/the-real-rooneys/"
+    },
+    {
+     "title": "Chilean Mine Rescue",
+     "desc": "",
+     "url": "https://www.blastfilms.co.uk/project/chilean-mine-rescue-race-against-time/"
+    },
+    {
+     "title": "Secrets of the Bayeux Tapestry",
+     "desc": "",
+     "url": "https://www.blastfilms.co.uk/project/secrets-of-the-bayeux-tapestry/"
+    }
+   ],
+   "sources": [
+    "https://www.blastfilms.co.uk/about/",
+    "https://www.blastfilms.co.uk/team/"
+   ],
+   "published_email": "blast@blastfilms.co.uk",
+   "email_source_url": "https://www.blastfilms.co.uk/contact/"
+  },
+  {
+   "name": "Blink Films",
+   "website": "https://www.blinkfilmsuk.com/",
+   "base": "London",
+   "what_they_make": "Factual, documentaries, features, factual entertainment and drama-documentary.",
+   "genres": "history science true crime specialist factual",
+   "development": [
+    {
+     "name": "James Pope",
+     "title": "Head of Development",
+     "source": "https://www.blinkfilmsuk.com/people/"
+    },
+    {
+     "name": "Lesley Davies",
+     "title": "Development Executive",
+     "source": "https://www.blinkfilmsuk.com/people/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Does not accept unsolicited scripts, programme ideas, pilots, formats, taster tapes or showreels, and says it will not read them.",
+    "url": "https://www.blinkfilmsuk.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "Hitler's DNA: Blueprint of a Dictator",
+     "desc": "",
+     "url": "https://www.blinkfilmsuk.com/productions/hitlers-dna-blueprint-of-a-dictator/"
+    },
+    {
+     "title": "Operation Space Station",
+     "desc": "",
+     "url": "https://www.blinkfilmsuk.com/productions/operation-space-station/"
+    },
+    {
+     "title": "Fred and Rose West: A British Horror Story",
+     "desc": "",
+     "url": "https://www.blinkfilmsuk.com/productions/fred-and-rose-west-a-british-horror-story/"
+    }
+   ],
+   "sources": [
+    "https://www.blinkfilmsuk.com/contact/",
+    "https://www.blinkfilmsuk.com/people/"
+   ]
+  },
+  {
+   "name": "Brook Lapping",
+   "website": "https://brooklapping.com/",
+   "base": "London",
+   "what_they_make": "Current affairs and investigative documentaries for television and radio, known for access to world leaders. Part of Zinc Media.",
+   "genres": "current affairs politics investigative history",
+   "development": [],
+   "ideas": {
+    "status": "yes",
+    "text": "Its contact page says: \"We are always keen to hear new ideas for programmes. Feel free to drop us a line.\"",
+    "url": "https://brooklapping.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "Brexit: A Very British Civil War",
+     "desc": "",
+     "url": "https://brooklapping.com/work/brexit-a-very-british-civil-war/"
+    },
+    {
+     "title": "Clash of the Superpowers: America vs China",
+     "desc": "",
+     "url": "https://brooklapping.com/work/clash-of-the-superpowers-america-vs-china/"
+    },
+    {
+     "title": "Putin vs the West: At War",
+     "desc": "",
+     "url": "https://brooklapping.com/work/putin-vs-the-west-at-war/"
+    }
+   ],
+   "sources": [
+    "https://brooklapping.com/about/",
+    "https://brooklapping.com/contact/"
+   ],
+   "published_email": "hello@zincmedia.com",
+   "email_source_url": "https://brooklapping.com/contact/"
+  },
+  {
+   "name": "Candour Productions",
+   "website": "https://candour.tv/",
+   "base": "",
+   "what_they_make": "Documentaries and factual series on social issues. Founded by Anna Hall.",
+   "genres": "documentary social issues true crime",
+   "development": [
+    {
+     "name": "Anna Hall",
+     "title": "Founder and Chief Creative Officer",
+     "source": "https://candour.tv/team"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Libby, Are You Home Yet?",
+     "desc": "BAFTA for Best Factual Series, 2023",
+     "url": "https://candour.tv/about"
+    },
+    {
+     "title": "The Push",
+     "desc": "Grierson for Best Documentary Series, 2024",
+     "url": "https://candour.tv/about"
+    }
+   ],
+   "sources": [
+    "https://candour.tv/team"
+   ]
+  },
+  {
+   "name": "Cardiff Productions",
+   "website": "https://www.cardiffproductions.co.uk/",
+   "base": "Cardiff",
+   "what_they_make": "Documentaries, specialist factual series, returnable formats and scripted, in English and Welsh.",
+   "genres": "documentary specialist factual welsh",
+   "development": [
+    {
+     "name": "Cara Ludlow",
+     "title": "Development Producer",
+     "source": "https://www.cardiffproductions.co.uk/team/"
+    }
+   ],
+   "ideas": {
+    "status": "conditional",
+    "text": "Does not read unsolicited proposals. If you have a proposal to discuss, it asks you to email your name and CV or credits and request a meeting.",
+    "url": "https://www.cardiffproductions.co.uk/contact/"
+   },
+   "recent": [
+    {
+     "title": "Gareth Southgate: Changing the Game for Young Men",
+     "desc": "BBC One",
+     "url": "https://www.cardiffproductions.co.uk/"
+    },
+    {
+     "title": "The Soldiers that Saved Britain",
+     "desc": "Channel 4",
+     "url": "https://www.cardiffproductions.co.uk/"
+    },
+    {
+     "title": "Whites Only: Ade's Extremist Adventure",
+     "desc": "Channel 4",
+     "url": "https://www.cardiffproductions.co.uk/"
+    }
+   ],
+   "sources": [
+    "https://www.cardiffproductions.co.uk/contact/",
+    "https://www.cardiffproductions.co.uk/team/"
+   ],
+   "published_email": "contact@cardiffproductions.co.uk",
+   "email_source_url": "https://www.cardiffproductions.co.uk/contact/"
+  },
+  {
+   "name": "Chalkboard TV",
+   "website": "https://www.chalkboardtv.com/",
+   "base": "",
+   "what_they_make": "Documentaries, factual series, drama and quiz shows.",
+   "genres": "factual documentary travel",
+   "development": [
+    {
+     "name": "James Mills",
+     "title": "Development Producer",
+     "source": "https://www.chalkboardtv.com/about"
+    },
+    {
+     "name": "Tom Popay",
+     "title": "Creative Director",
+     "source": "https://www.chalkboardtv.com/about"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Sue Perkins: Lost in Alaska",
+     "desc": "",
+     "url": "https://www.chalkboardtv.com/production/18734/sue-perkins-lost-in-alaska"
+    },
+    {
+     "title": "Once Were Lions",
+     "desc": "",
+     "url": "https://www.chalkboardtv.com/production/18395/once-were-lions"
+    },
+    {
+     "title": "Babies 24/7: The Maternity Ward",
+     "desc": "",
+     "url": "https://www.chalkboardtv.com/production/18218/babies-247-the-maternity-ward"
+    }
+   ],
+   "sources": [
+    "https://www.chalkboardtv.com/about"
+   ],
+   "published_email": "info@chalkboardtv.com",
+   "email_source_url": "https://www.chalkboardtv.com/"
+  },
+  {
+   "name": "Chatterbox Media",
+   "website": "https://chatterbox.media/",
+   "base": "",
+   "what_they_make": "Factual and documentary series from a female-led company founded by Nav Raman and Ali Quirk.",
+   "genres": "factual documentary popular factual",
+   "development": [
+    {
+     "name": "Nav Raman",
+     "title": "CEO and Creative Director",
+     "source": "https://chatterbox.media/people/"
+    },
+    {
+     "name": "Ali Quirk",
+     "title": "CEO and Creative Director",
+     "source": "https://chatterbox.media/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Extraordinary Portraits",
+     "desc": "",
+     "url": "https://chatterbox.media/content/extraordinary-portraits"
+    },
+    {
+     "title": "The Fabulous Funeral Parlour",
+     "desc": "",
+     "url": "https://chatterbox.media/content/fabulous-funeral-parlour"
+    },
+    {
+     "title": "To Catch a Stalker",
+     "desc": "",
+     "url": "https://chatterbox.media/content/stalked"
+    }
+   ],
+   "sources": [
+    "https://chatterbox.media/people/"
+   ]
+  },
+  {
+   "name": "Crackit Productions",
+   "website": "https://crackit.tv/",
+   "base": "",
+   "what_they_make": "Popular factual series and documentaries, many with access to hospitals, police and institutions.",
+   "genres": "popular factual access observational",
+   "development": [
+    {
+     "name": "Dan Gilbert",
+     "title": "Head of Development",
+     "source": "https://crackit.tv/people/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says Crackit does not take unsolicited ideas.",
+    "url": "https://crackit.tv/contact/"
+   },
+   "recent": [
+    {
+     "title": "Cruising Paradise: Above and Below Deck",
+     "desc": "",
+     "url": "https://crackit.tv/productions/cruising-paradise-above-and-below-deck/"
+    },
+    {
+     "title": "Garden Makeovers from Hell",
+     "desc": "",
+     "url": "https://crackit.tv/productions/garden-makeovers-from-hell/"
+    },
+    {
+     "title": "A&E After Dark, series 5",
+     "desc": "",
+     "url": "https://crackit.tv/productions/ae-after-dark-series-5/"
+    }
+   ],
+   "sources": [
+    "https://crackit.tv/contact/",
+    "https://crackit.tv/people/"
+   ]
+  },
+  {
+   "name": "Curve Media",
+   "website": "https://curvemedia.com/",
+   "base": "",
+   "what_they_make": "Returning factual series, factual entertainment and documentaries.",
+   "genres": "factual entertainment returning series documentary",
+   "development": [
+    {
+     "name": "Iain Taylor",
+     "title": "Director of Development",
+     "source": "https://curvemedia.com/about/"
+    },
+    {
+     "name": "Kelly Holt",
+     "title": "Development Producer, Factual",
+     "source": "https://curvemedia.com/about/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Chess Masters: The Endgame",
+     "desc": "",
+     "url": "https://curvemedia.com/curve_productions/chess-masters-the-endgame/"
+    },
+    {
+     "title": "On Thin Ice: Putin v Greenpeace",
+     "desc": "",
+     "url": "https://curvemedia.com/curve_productions/on-thin-ice-putin-v-greenpeace/"
+    },
+    {
+     "title": "Clean It, Fix It",
+     "desc": "BBC One",
+     "url": "https://curvemedia.com/curve_productions/clean-it-fix-it-bbc-one-30x60/"
+    }
+   ],
+   "sources": [
+    "https://curvemedia.com/about/"
+   ]
+  },
+  {
+   "name": "Dorothy St Pictures",
+   "website": "https://dorothystpictures.com/",
+   "base": "London",
+   "what_they_make": "Documentary films and series about culture, music and well-known figures. Founded by Julia Nottingham and backed by Sister.",
+   "genres": "documentary music culture celebrity",
+   "development": [
+    {
+     "name": "Katie Mokhtar-Elmes",
+     "title": "Development Executive",
+     "source": "https://dorothystpictures.com/team/"
+    },
+    {
+     "name": "Amelia Lim",
+     "title": "Development Producer",
+     "source": "https://dorothystpictures.com/team/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Does not accept unsolicited scripts, concepts or similar materials and will not respond to or return submissions.",
+    "url": "https://dorothystpictures.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "Raising Chelsea, series 2",
+     "desc": "",
+     "url": "https://dorothystpictures.com/work/raising-chelsea-series-2/"
+    },
+    {
+     "title": "Victoria Beckham",
+     "desc": "",
+     "url": "https://dorothystpictures.com/work/victoria-beckham/"
+    },
+    {
+     "title": "Pamela",
+     "desc": "",
+     "url": "https://dorothystpictures.com/work/pamela/"
+    }
+   ],
+   "sources": [
+    "https://dorothystpictures.com/contact/",
+    "https://dorothystpictures.com/team/"
+   ]
+  },
+  {
+   "name": "Dragonfly",
+   "website": "https://www.dragonfly.tv/",
+   "base": "London and Manchester",
+   "what_they_make": "Factual series and documentaries for the BBC, ITV, Channel 4, Discovery+ and Netflix. Part of Banijay since 2020.",
+   "genres": "factual medical observational documentary",
+   "development": [
+    {
+     "name": "Will Yearsley",
+     "title": "Head of Development",
+     "source": "https://www.dragonfly.tv/people/"
+    },
+    {
+     "name": "Jess Waite",
+     "title": "Development Executive, Dragonfly North",
+     "source": "https://www.dragonfly.tv/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Kaleb: Off the Farm",
+     "desc": "",
+     "url": "https://www.dragonfly.tv/work/kaleb-off-the-farm/"
+    },
+    {
+     "title": "Escaping Idi Amin",
+     "desc": "",
+     "url": "https://www.dragonfly.tv/work/escaping-idi-amin/"
+    },
+    {
+     "title": "Cancer Detectives: Finding the Cure",
+     "desc": "",
+     "url": "https://www.dragonfly.tv/work/cancer-detectives-finding-the-cure/"
+    }
+   ],
+   "sources": [
+    "https://www.dragonfly.tv/people/"
+   ]
+  },
+  {
+   "name": "DSP (Darlow Smithson Productions)",
+   "website": "https://www.dsp.tv/",
+   "base": "",
+   "what_they_make": "Popular factual, documentaries and specialist factual for UK, US and international broadcasters.",
+   "genres": "specialist factual documentary popular factual",
+   "development": [
+    {
+     "name": "Jessica Gomez",
+     "title": "Head of Development",
+     "source": "https://www.dsp.tv/about/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "In Cold Blood",
+     "desc": "ITV",
+     "url": "https://www.dsp.tv/about/"
+    }
+   ],
+   "sources": [
+    "https://www.dsp.tv/about/"
+   ]
+  },
+  {
+   "name": "Emporium Productions",
+   "website": "https://emporiumproductions.co.uk/",
+   "base": "",
+   "what_they_make": "Popular factual series built on access to people and institutions.",
+   "genres": "popular factual crime prisons access",
+   "development": [
+    {
+     "name": "David Emerson",
+     "title": "Creative Director",
+     "source": "https://emporiumproductions.co.uk/team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Richard E. Grant's Very Modern Odyssey",
+     "desc": "",
+     "url": "https://emporiumproductions.co.uk/work/"
+    },
+    {
+     "title": "Rich Holiday Poor Holiday, series 5 and 6",
+     "desc": "",
+     "url": "https://emporiumproductions.co.uk/work/"
+    },
+    {
+     "title": "Donal MacIntyre's Killer Evidence, series 2 and 3",
+     "desc": "",
+     "url": "https://emporiumproductions.co.uk/work/"
+    }
+   ],
+   "sources": [
+    "https://emporiumproductions.co.uk/team/"
+   ],
+   "published_email": "info@emporiumproductions.co.uk",
+   "email_source_url": "https://emporiumproductions.co.uk/contact-us/"
+  },
+  {
+   "name": "Erica Starling Productions",
+   "website": "https://www.ericastarling.com/",
+   "base": "Belfast",
+   "what_they_make": "Documentary films for television and cinema. Headed by director Alison Millar.",
+   "genres": "feature documentary arts northern ireland",
+   "development": [
+    {
+     "name": "Alison Millar",
+     "title": "Director, heads the company",
+     "source": "https://www.ericastarling.com/about"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Disappearance of Captain Nairac",
+     "desc": "BBC iPlayer",
+     "url": "https://www.ericastarling.com/"
+    },
+    {
+     "title": "Lyra",
+     "desc": "Channel 4",
+     "url": "https://www.ericastarling.com/films"
+    },
+    {
+     "title": "Lee Miller: A Life on the Frontline",
+     "desc": "BBC iPlayer",
+     "url": "https://www.ericastarling.com/films"
+    }
+   ],
+   "sources": [
+    "https://www.ericastarling.com/about"
+   ],
+   "published_email": "info@ericastarling.com",
+   "email_source_url": "https://www.ericastarling.com/"
+  },
+  {
+   "name": "Expectation",
+   "website": "https://www.expectationtv.com/",
+   "base": "",
+   "what_they_make": "Factual, entertainment, scripted comedy and drama.",
+   "genres": "factual true crime entertainment",
+   "development": [
+    {
+     "name": "Sarah Harris",
+     "title": "Head of Development, Factual",
+     "source": "https://www.expectationtv.com/our-team/"
+    },
+    {
+     "name": "Colin Barr",
+     "title": "Creative Director, Factual and Factual Drama",
+     "source": "https://www.expectationtv.com/our-team/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Says it is unable to accept unsolicited scripts, programme formats or showreels.",
+    "url": "https://www.expectationtv.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "The Swan",
+     "desc": "Factual",
+     "url": "https://www.expectationtv.com/show/the-swan/"
+    },
+    {
+     "title": "Murder 24/7",
+     "desc": "Factual",
+     "url": "https://www.expectationtv.com/show/murder-24-7/"
+    },
+    {
+     "title": "The Essex Murders: Who Killed Goldfinger",
+     "desc": "Factual",
+     "url": "https://www.expectationtv.com/show/the-essex-murders-who-killed-goldfinger/"
+    }
+   ],
+   "sources": [
+    "https://www.expectationtv.com/contact/",
+    "https://www.expectationtv.com/our-team/"
+   ]
+  },
+  {
+   "name": "Fine Point Films",
+   "website": "https://finepointfilms.com/",
+   "base": "",
+   "what_they_make": "Feature documentaries and scripted films. Led by producer Trevor Birney.",
+   "genres": "feature documentary film northern ireland",
+   "development": [
+    {
+     "name": "Anna Callan",
+     "title": "Development Executive",
+     "source": "https://finepointfilms.com/team"
+    }
+   ],
+   "ideas": {
+    "status": "agent",
+    "text": "Does not accept unsolicited scripts or treatments and takes material only through an agent. Unsolicited submissions are deleted unread.",
+    "url": "https://finepointfilms.com/contact"
+   },
+   "recent": [
+    {
+     "title": "The Slightest Touch",
+     "desc": "acquired by HBO Documentary Films",
+     "url": "https://finepointfilms.com/"
+    },
+    {
+     "title": "Saipan",
+     "desc": "",
+     "url": "https://finepointfilms.com/team"
+    },
+    {
+     "title": "Kneecap",
+     "desc": "",
+     "url": "https://finepointfilms.com/team"
+    }
+   ],
+   "sources": [
+    "https://finepointfilms.com/contact",
+    "https://finepointfilms.com/team"
+   ]
+  },
+  {
+   "name": "Firecracker Films",
+   "website": "https://www.firecrackerfilms.com/",
+   "base": "London and Glasgow",
+   "what_they_make": "Popular factual series and documentaries. Part of Tinopolis.",
+   "genres": "popular factual documentary true crime",
+   "development": [
+    {
+     "name": "Tammy Hoyle",
+     "title": "Creative Director",
+     "source": "https://www.firecrackerfilms.com/people/"
+    }
+   ],
+   "ideas": {
+    "status": "yes",
+    "text": "Its contact page says: \"Some of our most successful shows have come from ideas sent in by members of the public,\" and gives an email for ideas.",
+    "url": "https://www.firecrackerfilms.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "The Kim Kardashian Diamond Heist",
+     "desc": "",
+     "url": "https://www.firecrackerfilms.com/tv-production/the-kim-kardashian-diamond-heist/"
+    },
+    {
+     "title": "The Young Midwives of Essex",
+     "desc": "",
+     "url": "https://www.firecrackerfilms.com/tv-production/the-young-midwives-of-essex/"
+    },
+    {
+     "title": "Limbs in the Loch: Catching a Killer",
+     "desc": "",
+     "url": "https://www.firecrackerfilms.com/tv-production/limbs-in-the-loch-catching-a-killer/"
+    }
+   ],
+   "sources": [
+    "https://www.firecrackerfilms.com/contact/",
+    "https://www.firecrackerfilms.com/people/"
+   ],
+   "published_email": "info@firecrackerfilms.com",
+   "email_source_url": "https://www.firecrackerfilms.com/contact/"
+  },
+  {
+   "name": "Firecrest Films",
+   "website": "https://www.firecrestfilms.com/",
+   "base": "",
+   "what_they_make": "Documentaries, series and current affairs for UK broadcasters and streamers.",
+   "genres": "documentary current affairs true crime scotland",
+   "development": [
+    {
+     "name": "Iain Scollay",
+     "title": "Creative Director",
+     "source": "https://www.firecrestfilms.com/people"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Inside Murder Trial: Death of a Dog Walker",
+     "desc": "BBC Scotland",
+     "url": "https://www.bbc.co.uk/mediacentre/2026/bbc-scotland-murder-trial-podcast",
+     "date": "2026-11"
+    },
+    {
+     "title": "Fire in the Suburbs",
+     "desc": "",
+     "url": "https://www.firecrestfilms.com/films/fire-in-the-suburbs"
+    },
+    {
+     "title": "Young, British and Trad Wife",
+     "desc": "BBC",
+     "url": "https://www.firecrestfilms.com/films/young-british-and-trad-wife"
+    }
+   ],
+   "sources": [
+    "https://www.firecrestfilms.com/about",
+    "https://www.firecrestfilms.com/people"
+   ],
+   "published_email": "mail@firecrestfilms.com",
+   "email_source_url": "https://www.firecrestfilms.com/films"
+  },
+  {
+   "name": "The Garden",
+   "website": "https://www.thegarden.tv/",
+   "base": "London and Manchester",
+   "what_they_make": "Factual series and documentaries, including long-running access series.",
+   "genres": "access observational documentary factual",
+   "development": [
+    {
+     "name": "Michael Philo",
+     "title": "Director of Development",
+     "source": "https://www.thegarden.tv/people"
+    },
+    {
+     "name": "Nic Brown",
+     "title": "Creative Director",
+     "source": "https://www.thegarden.tv/people"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says: \"We do not accept unsolicited programme ideas so please don't send us any.\"",
+    "url": "https://www.thegarden.tv/contact"
+   },
+   "recent": [
+    {
+     "title": "The Wargame",
+     "desc": "",
+     "url": "https://www.thegarden.tv/productions/the-wargame"
+    },
+    {
+     "title": "Critical: Between Life and Death",
+     "desc": "",
+     "url": "https://www.thegarden.tv/productions/critical-between-life-and-death"
+    },
+    {
+     "title": "Apocalypse",
+     "desc": "",
+     "url": "https://www.thegarden.tv/productions/apocalypse"
+    }
+   ],
+   "sources": [
+    "https://www.thegarden.tv/contact",
+    "https://www.thegarden.tv/people"
+   ]
+  },
+  {
+   "name": "Grain Media",
+   "website": "https://grainmedia.co.uk/",
+   "base": "London",
+   "what_they_make": "Documentary films and television with close access to their subjects. Co-founded by director Orlando von Einsiedel.",
+   "genres": "feature documentary social purpose",
+   "development": [
+    {
+     "name": "Joe Fowler",
+     "title": "Head of Development",
+     "source": "https://grainmedia.co.uk/team"
+    },
+    {
+     "name": "Chloe Leland",
+     "title": "Creative Director",
+     "source": "https://grainmedia.co.uk/team"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Cycle of Love",
+     "desc": "",
+     "url": "https://grainmedia.co.uk/"
+    }
+   ],
+   "sources": [
+    "https://grainmedia.co.uk/about",
+    "https://grainmedia.co.uk/team"
+   ]
+  },
+  {
+   "name": "Hardcash Productions",
+   "website": "https://www.hardcashproductions.com/",
+   "base": "",
+   "what_they_make": "Investigative documentaries and current affairs, including undercover films.",
+   "genres": "investigative current affairs undercover",
+   "development": [
+    {
+     "name": "Esella Hawkey",
+     "title": "Creative Director",
+     "source": "https://www.hardcashproductions.com/people-2/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Undercover: A Year In Reform",
+     "desc": "",
+     "url": "https://www.hardcashproductions.com/project/undercover-a-year-in-reform/"
+    },
+    {
+     "title": "Grooming Gangs: Why Were We Ignored?",
+     "desc": "",
+     "url": "https://www.hardcashproductions.com/project/grooming-gangs-why-were-we-ignored/"
+    },
+    {
+     "title": "Hunting Britain's Parcel Thieves",
+     "desc": "",
+     "url": "https://www.hardcashproductions.com/project/hunting-britains-parcel-thieves/"
+    }
+   ],
+   "sources": [
+    "https://www.hardcashproductions.com/about/",
+    "https://www.hardcashproductions.com/people-2/"
+   ],
+   "published_email": "hardcash@hardcashproductions.com",
+   "email_source_url": "https://www.hardcashproductions.com/contact/"
+  },
+  {
+   "name": "ITN Productions",
+   "website": "https://www.itn.co.uk/productions",
+   "base": "",
+   "what_they_make": "Documentaries, current affairs, crime, access series and live programmes from the makers of ITV News, Channel 4 News and 5 News.",
+   "genres": "current affairs crime documentary access",
+   "development": [
+    {
+     "name": "Rubina Pabani",
+     "title": "Head of Development",
+     "source": "https://www.itn.co.uk/productions"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [],
+   "sources": [
+    "https://www.itn.co.uk/productions"
+   ],
+   "published_email": "rubina.pabani@itn.co.uk",
+   "email_source_url": "https://www.itn.co.uk/productions"
+  },
+  {
+   "name": "KEO Films",
+   "website": "https://www.keofilms.com/",
+   "base": "",
+   "what_they_make": "Documentaries, feature films and series with a social purpose. A Passion Pictures label.",
+   "genres": "documentary social purpose series",
+   "development": [
+    {
+     "name": "Will Anderson",
+     "title": "Creative Director",
+     "source": "https://www.keofilms.com/our-team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Once Upon A Time In Space",
+     "desc": "",
+     "url": "https://www.keofilms.com/projects/once-upon-a-time-in-space/"
+    },
+    {
+     "title": "Poison Water",
+     "desc": "",
+     "url": "https://www.keofilms.com/projects/poison-water/"
+    },
+    {
+     "title": "Bradley Walsh's Million Pound Shot",
+     "desc": "",
+     "url": "https://www.keofilms.com/projects/bradley-walshs-million-pound-shot/"
+    }
+   ],
+   "sources": [
+    "https://www.keofilms.com/about-us/",
+    "https://www.keofilms.com/our-team/",
+    "https://www.passion-pictures.com/about/"
+   ],
+   "published_email": "keo@keofilms.com",
+   "email_source_url": "https://www.keofilms.com/contact/"
+  },
+  {
+   "name": "Lambent Productions",
+   "website": "https://lambent.tv/",
+   "base": "Brighton",
+   "what_they_make": "Access-led documentaries and factual series.",
+   "genres": "documentary access true crime",
+   "development": [
+    {
+     "name": "Alice Bennett-Leyh",
+     "title": "Development Producer",
+     "source": "https://lambent.tv/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Girl Who Sails With Her Breath",
+     "desc": "BBC One",
+     "url": "https://lambent.tv/productions/"
+    },
+    {
+     "title": "Devil in Disguise: The Murder of Ronald Platt",
+     "desc": "Channel 5",
+     "url": "https://lambent.tv/productions/"
+    },
+    {
+     "title": "Gucci: Sex, Money and Power",
+     "desc": "Paramount+",
+     "url": "https://lambent.tv/productions/"
+    }
+   ],
+   "sources": [
+    "https://lambent.tv/about/",
+    "https://lambent.tv/people/"
+   ],
+   "published_email": "info@lambent.tv",
+   "email_source_url": "https://lambent.tv/"
+  },
+  {
+   "name": "Lightbox",
+   "website": "https://www.lightboxent.com/",
+   "base": "London and Los Angeles",
+   "what_they_make": "Documentary features and series for streamers and broadcasters.",
+   "genres": "feature documentary series true crime",
+   "development": [
+    {
+     "name": "Gabby Peeters",
+     "title": "VP and Head of Development, UK",
+     "source": "https://www.lightboxent.com/media-company/"
+    },
+    {
+     "name": "Ben Samuel",
+     "title": "Creative Director, UK",
+     "source": "https://www.lightboxent.com/media-company/"
+    }
+   ],
+   "ideas": {
+    "status": "yes",
+    "text": "Its contact page has a \"Careers and ideas\" section: \"If you have an idea you would like to share with us, please email\" the UK office address.",
+    "url": "https://www.lightboxent.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "Clown Panic",
+     "desc": "",
+     "url": "https://www.lightboxent.com/projects/clown-panic/"
+    },
+    {
+     "title": "The Pet Cemetery Murders: A Ghost Story",
+     "desc": "",
+     "url": "https://www.lightboxent.com/projects/the-pet-cemetery-murders-a-ghost-story/"
+    },
+    {
+     "title": "Hurricane Katrina: Race Against Time",
+     "desc": "",
+     "url": "https://www.lightboxent.com/projects/katrina/"
+    }
+   ],
+   "sources": [
+    "https://www.lightboxent.com/contact/",
+    "https://www.lightboxent.com/media-company/"
+   ],
+   "published_email": "info.uk@lightboxent.com",
+   "email_source_url": "https://www.lightboxent.com/contact/"
+  },
+  {
+   "name": "Lion Television",
+   "website": "https://www.liontv.com/",
+   "base": "London and Glasgow",
+   "what_they_make": "Unscripted and children's series, history and current affairs. Part of All3Media.",
+   "genres": "history factual current affairs children's",
+   "development": [
+    {
+     "name": "Pauline Boyle",
+     "title": "Head of Development, Lion Scotland",
+     "source": "https://www.liontv.com/our-people"
+    },
+    {
+     "name": "Lizzie Bolton",
+     "title": "Development Executive",
+     "source": "https://www.liontv.com/our-people"
+    },
+    {
+     "name": "Richard Bradley",
+     "title": "Chief Creative Officer and Founder",
+     "source": "https://www.liontv.com/our-people"
+    }
+   ],
+   "ideas": {
+    "status": "conditional",
+    "text": "Its contact page says: \"We happily discuss specialist access and fascinating stories from third parties but don't accept unsolicited scripts or television 'formats'.\"",
+    "url": "https://www.liontv.com/contact-us"
+   },
+   "recent": [
+    {
+     "title": "Invasion of the E-Bikes: Scourge of Our Streets?",
+     "desc": "",
+     "url": "https://www.liontv.com/our-shows/invasion-of-the-e-bikes-scourge-of-our-streets"
+    },
+    {
+     "title": "Rich Lives, Poor Lives, series 2",
+     "desc": "",
+     "url": "https://www.liontv.com/our-shows/rich-lives-poor-lives-series-2"
+    },
+    {
+     "title": "Hunting Britain's Fugitives: Dispatches",
+     "desc": "",
+     "url": "https://www.liontv.com/our-shows/hunting-britains-fugitives-dispatches"
+    }
+   ],
+   "sources": [
+    "https://www.liontv.com/contact-us",
+    "https://www.liontv.com/our-people"
+   ],
+   "published_email": "london@liontv.co.uk",
+   "email_source_url": "https://www.liontv.com/contact-us"
+  },
+  {
+   "name": "Love Productions",
+   "website": "https://www.loveproductions.co.uk/",
+   "base": "",
+   "what_they_make": "Feel-good formats and factual entertainment.",
+   "genres": "formats factual entertainment",
+   "development": [],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says it is unable to accept unsolicited ideas.",
+    "url": "https://www.loveproductions.co.uk/contact/"
+   },
+   "recent": [
+    {
+     "title": "The Piano",
+     "desc": "",
+     "url": "https://www.loveproductions.co.uk/programmes/the-piano/"
+    },
+    {
+     "title": "Our Welsh Chapel Dream",
+     "desc": "",
+     "url": "https://www.loveproductions.co.uk/programmes/our-welsh-chapel-dream/"
+    },
+    {
+     "title": "The Great British Sewing Bee",
+     "desc": "",
+     "url": "https://www.loveproductions.co.uk/programmes/the-great-british-sewing-bee/"
+    }
+   ],
+   "sources": [
+    "https://www.loveproductions.co.uk/contact/"
+   ]
+  },
+  {
+   "name": "Mentorn Media",
+   "website": "https://www.mentorn.tv/",
+   "base": "London and Glasgow",
+   "what_they_make": "Factual, factual entertainment, entertainment and current affairs. Part of Tinopolis.",
+   "genres": "current affairs factual entertainment",
+   "development": [],
+   "ideas": {
+    "status": "no",
+    "text": "Under \"Got an idea?\" its contact page says Mentorn does not accept unsolicited format ideas.",
+    "url": "https://www.mentorn.tv/contact/"
+   },
+   "recent": [
+    {
+     "title": "Dinosaur with Stephen Fry",
+     "desc": "",
+     "url": "https://www.mentorn.tv/"
+    },
+    {
+     "title": "Traffic Cops",
+     "desc": "",
+     "url": "https://www.mentorn.tv/programmes/programme-list/traffic-cops/"
+    },
+    {
+     "title": "Secrets Of An ISIS Smartphone",
+     "desc": "",
+     "url": "https://www.mentorn.tv/"
+    }
+   ],
+   "sources": [
+    "https://www.mentorn.tv/about/",
+    "https://www.mentorn.tv/contact/"
+   ]
+  },
+  {
+   "name": "Middlechild and Northern Child",
+   "website": "https://www.middlechild.tv/",
+   "base": "Brighton and Newcastle",
+   "what_they_make": "Observational documentaries, factual formats and current affairs films. Part of the Family Tree group.",
+   "genres": "observational documentary current affairs",
+   "development": [
+    {
+     "name": "Oliver Smith",
+     "title": "Head of Development",
+     "source": "https://www.middlechild.tv/about"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Sin City: The Real Las Vegas",
+     "desc": "BBC Three",
+     "url": "https://www.middlechild.tv/films/programmes"
+    },
+    {
+     "title": "Claudia Winkleman: Behind the Fringe",
+     "desc": "Channel 5",
+     "url": "https://www.middlechild.tv/films/programmes"
+    },
+    {
+     "title": "The Facebook Honeytrap",
+     "desc": "Amazon Prime",
+     "url": "https://www.middlechild.tv/films/programmes"
+    }
+   ],
+   "sources": [
+    "https://www.middlechild.tv/about"
+   ],
+   "published_email": "info@middlechild.tv",
+   "email_source_url": "https://www.middlechild.tv/"
+  },
+  {
+   "name": "Minnow Films",
+   "website": "https://minnowfilms.co.uk/",
+   "base": "",
+   "what_they_make": "Documentaries, constructed factual and drama. Founded by Morgan Matthews.",
+   "genres": "documentary constructed factual drama",
+   "development": [
+    {
+     "name": "Hannah Demidowicz",
+     "title": "Creative director of development",
+     "source": "https://minnowfilms.co.uk/team/"
+    },
+    {
+     "name": "Sophie Jones",
+     "title": "Head of documentaries",
+     "source": "https://minnowfilms.co.uk/team/"
+    },
+    {
+     "name": "Chitsidzo Kurangwa",
+     "title": "Senior development producer",
+     "source": "https://minnowfilms.co.uk/team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Atomic People",
+     "desc": "",
+     "url": "https://minnowfilms.co.uk/"
+    }
+   ],
+   "sources": [
+    "https://minnowfilms.co.uk/team/"
+   ],
+   "published_email": "info@minnowfilms.co.uk",
+   "email_source_url": "https://minnowfilms.co.uk/"
+  },
+  {
+   "name": "MultiStory Media",
+   "website": "https://multistory.tv/",
+   "base": "",
+   "what_they_make": "Current affairs, documentaries, factual entertainment and drama. An ITV Studios label.",
+   "genres": "current affairs documentary factual entertainment",
+   "development": [
+    {
+     "name": "Mike Blair",
+     "title": "Creative Director, Factual Programming",
+     "source": "https://multistory.tv/team/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Says that unless it specifically asks, it does not accept external programme ideas.",
+    "url": "https://multistory.tv/contact-us/"
+   },
+   "recent": [
+    {
+     "title": "I Fought The Law: The Ann Ming Story",
+     "desc": "",
+     "url": "https://multistory.tv/factual/i-fought-the-law-the-ann-ming-story/"
+    },
+    {
+     "title": "Brianna: A Mother's Story",
+     "desc": "",
+     "url": "https://multistory.tv/factual/brianna-a-mothers-story/"
+    },
+    {
+     "title": "Yorkshire's Poshest Hotel: Grantley Hall",
+     "desc": "",
+     "url": "https://multistory.tv/factual/yorkshires-poshest-hotel-grantley-hall/"
+    }
+   ],
+   "sources": [
+    "https://multistory.tv/about-us/",
+    "https://multistory.tv/contact-us/",
+    "https://multistory.tv/team/"
+   ]
+  },
+  {
+   "name": "Nutopia",
+   "website": "https://nutopia.com/",
+   "base": "",
+   "what_they_make": "Large-scale factual series for US and UK networks and streamers. Led by CEO Jane Root.",
+   "genres": "history premium factual series",
+   "development": [
+    {
+     "name": "Samantha Fernandes",
+     "title": "EVP Development",
+     "source": "https://nutopia.com/meet-the-team/"
+    },
+    {
+     "name": "Simon Willgoss",
+     "title": "Chief Creative Officer",
+     "source": "https://nutopia.com/meet-the-team/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says it does not accept unsolicited ideas or proposals.",
+    "url": "https://nutopia.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "World War II with Tom Hanks",
+     "desc": "History and Sky History",
+     "url": "https://nutopia.com/our-work/world-war-ii-with-tom-hanks/"
+    },
+    {
+     "title": "Pole to Pole with Will Smith",
+     "desc": "Disney+ and Hulu",
+     "url": "https://nutopia.com/our-work/pole-to-pole/"
+    },
+    {
+     "title": "The White House",
+     "desc": "Fox Nation",
+     "url": "https://nutopia.com/our-work/the-white-house/"
+    }
+   ],
+   "sources": [
+    "https://nutopia.com/contact/",
+    "https://nutopia.com/meet-the-team/"
+   ]
+  },
+  {
+   "name": "October Films",
+   "website": "https://octoberfilms.co.uk/",
+   "base": "London, New York and Los Angeles",
+   "what_they_make": "Documentaries, factual series and unscripted for UK, US and international broadcasters. Employee-owned.",
+   "genres": "documentary true crime history",
+   "development": [
+    {
+     "name": "Matt Dewar",
+     "title": "Head of Development, UK",
+     "source": "https://octoberfilms.co.uk/about/"
+    },
+    {
+     "name": "Jos Cushing",
+     "title": "Head of Factual, UK",
+     "source": "https://octoberfilms.co.uk/about/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "This Land",
+     "desc": "CNN Originals",
+     "url": "https://octoberfilms.co.uk/work/"
+    },
+    {
+     "title": "Lost Women of Alaska",
+     "desc": "HBO Max and Investigation Discovery",
+     "url": "https://octoberfilms.co.uk/work/"
+    },
+    {
+     "title": "Emperor: Rise & Fall of a Dynasty",
+     "desc": "Channel 5",
+     "url": "https://octoberfilms.co.uk/work/"
+    }
+   ],
+   "sources": [
+    "https://octoberfilms.co.uk/about/"
+   ]
+  },
+  {
+   "name": "Optomen",
+   "website": "https://www.optomen.com/",
+   "base": "",
+   "what_they_make": "Factual entertainment, documentaries and specialist factual. Part of All3Media.",
+   "genres": "factual entertainment documentary food",
+   "development": [
+    {
+     "name": "Eliana Capitani",
+     "title": "Director of Development and Executive Producer",
+     "source": "https://www.optomen.com/people"
+    },
+    {
+     "name": "Sarah Eglin",
+     "title": "Head of Specialist Factual",
+     "source": "https://www.optomen.com/people"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Damilola: The Untold Story",
+     "desc": "",
+     "url": "https://www.optomen.com/shows/damilola-taylor-the-last-24-hours"
+    },
+    {
+     "title": "Tyson Fury",
+     "desc": "",
+     "url": "https://www.optomen.com/shows/fury"
+    },
+    {
+     "title": "Secret Lives of Gypsy Wives",
+     "desc": "Channel 4",
+     "url": "https://www.optomen.com/shows/secret-lives-of-gypsy-wives"
+    }
+   ],
+   "sources": [
+    "https://www.optomen.com/people"
+   ],
+   "published_email": "otv@optomen.com",
+   "email_source_url": "https://www.optomen.com/"
+  },
+  {
+   "name": "Outline Productions",
+   "website": "https://www.outlineproductions.co.uk/",
+   "base": "",
+   "what_they_make": "Factual series on property, food and lifestyle, and documentaries.",
+   "genres": "lifestyle property food factual",
+   "development": [],
+   "ideas": {
+    "status": "no",
+    "text": "Does not accept unsolicited scripts, programme ideas, pilots, formats, taster tapes or showreels, and says it will not read them.",
+    "url": "https://www.outlineproductions.co.uk/contact"
+   },
+   "recent": [
+    {
+     "title": "Remarkable Places To Eat, series 3",
+     "desc": "Channel 4",
+     "url": "https://www.outlineproductions.co.uk/productions/remarkable-places-to-eat-series-3"
+    },
+    {
+     "title": "Sarah Beeny vs Cancer",
+     "desc": "Channel 4",
+     "url": "https://www.outlineproductions.co.uk/productions/sarah-beeny-vs-cancer"
+    },
+    {
+     "title": "Sarah Beeny's New Country Lives",
+     "desc": "Channel 4",
+     "url": "https://www.outlineproductions.co.uk/productions/sarah-beenys-new-country-lives"
+    }
+   ],
+   "sources": [
+    "https://www.outlineproductions.co.uk/contact"
+   ]
+  },
+  {
+   "name": "Passion Pictures",
+   "website": "https://www.passion-pictures.com/",
+   "base": "",
+   "what_they_make": "Feature documentaries and documentary series (Passion Docs), natural history (Passion Planet) and KEO Films.",
+   "genres": "feature documentary natural history music",
+   "development": [
+    {
+     "name": "Jess Bird",
+     "title": "Head of Development",
+     "source": "https://www.passion-pictures.com/people/"
+    },
+    {
+     "name": "Hamish Fergusson",
+     "title": "Creative Director, Passion Docs",
+     "source": "https://www.passion-pictures.com/about/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its policy is not to accept unsolicited creative materials. Anything sent is deleted unread, and it says it owes no duty of confidentiality for material sent against that policy.",
+    "url": "https://www.passion-pictures.com/"
+   },
+   "recent": [
+    {
+     "title": "McCartney: The Hunt for the Lost Bass",
+     "desc": "",
+     "url": "https://www.passion-pictures.com/projects/mccartney-the-hunt-for-the-lost-bass/"
+    },
+    {
+     "title": "Elizabeth Taylor: Rebel Superstar",
+     "desc": "",
+     "url": "https://www.passion-pictures.com/projects/elizabeth-taylor-rebel-superstar/"
+    },
+    {
+     "title": "Devil in the Family: The Fall of Ruby Franke",
+     "desc": "",
+     "url": "https://www.passion-pictures.com/projects/devil-in-the-family-the-fall-of-ruby-franke/"
+    }
+   ],
+   "sources": [
+    "https://www.passion-pictures.com/",
+    "https://www.passion-pictures.com/about/",
+    "https://www.passion-pictures.com/people/"
+   ]
+  },
+  {
+   "name": "Plimsoll Productions",
+   "website": "https://plimsollstudios.com/",
+   "base": "",
+   "what_they_make": "Natural history, adventure, live events and entertainment. Now trading as Plimsoll Studios.",
+   "genres": "natural history adventure live",
+   "development": [
+    {
+     "name": "Becky Morrison",
+     "title": "Head of Development",
+     "source": "https://plimsollstudios.com/team/"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says it does not accept unsolicited ideas or proposals.",
+    "url": "https://plimsollstudios.com/contact/"
+   },
+   "recent": [
+    {
+     "title": "Pompeii: Out of Time with Tom Hiddleston",
+     "desc": "National Geographic",
+     "url": "https://plimsollstudios.com/shows/pompeii-out-of-time-with-tom-hiddleston/"
+    },
+    {
+     "title": "Secret Garden",
+     "desc": "BBC",
+     "url": "https://plimsollstudios.com/shows/secret-garden/"
+    },
+    {
+     "title": "Skyscraper Live",
+     "desc": "Netflix",
+     "url": "https://plimsollstudios.com/shows/skyscraper-live/"
+    }
+   ],
+   "sources": [
+    "https://plimsollstudios.com/contact/",
+    "https://plimsollstudios.com/team/"
+   ]
+  },
+  {
+   "name": "Raw",
+   "website": "https://www.raw.co.uk/",
+   "base": "London",
+   "what_they_make": "Documentaries, feature films and series, from true crime to travel.",
+   "genres": "documentary true crime feature film",
+   "development": [
+    {
+     "name": "Rebecca North",
+     "title": "Head of Documentaries",
+     "source": "https://www.raw.co.uk/people"
+    },
+    {
+     "name": "Ed Phillips",
+     "title": "Development Executive",
+     "source": "https://www.raw.co.uk/people"
+    },
+    {
+     "name": "Dimitri Doganis",
+     "title": "Chief Creative Officer and Founder",
+     "source": "https://www.raw.co.uk/people"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Says: \"We don't accept unsolicited programme ideas, so please don't send us any.\"",
+    "url": "https://www.raw.co.uk/contact-us"
+   },
+   "recent": [
+    {
+     "title": "Trainwreck",
+     "desc": "",
+     "url": "https://www.raw.co.uk/about-us"
+    },
+    {
+     "title": "The Tinder Swindler",
+     "desc": "",
+     "url": "https://www.raw.co.uk/about-us"
+    },
+    {
+     "title": "Stanley Tucci: Searching For Italy",
+     "desc": "",
+     "url": "https://www.raw.co.uk/about-us"
+    }
+   ],
+   "sources": [
+    "https://www.raw.co.uk/contact-us",
+    "https://www.raw.co.uk/people"
+   ]
+  },
+  {
+   "name": "Ricochet",
+   "website": "https://www.ricochet.co.uk/",
+   "base": "Brighton and Glasgow",
+   "what_they_make": "Factual and entertainment series for broadcasters and streamers.",
+   "genres": "factual entertainment lifestyle",
+   "development": [
+    {
+     "name": "Lucy Bacon",
+     "title": "Head of Development",
+     "source": "https://www.ricochet.co.uk/people"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "The Repair Shop Beyond The Barn",
+     "desc": "",
+     "url": "https://www.ricochet.co.uk/program/2548/the-repair-shop-beyond-the-barn"
+    },
+    {
+     "title": "The Bidding Room, series 8",
+     "desc": "",
+     "url": "https://www.ricochet.co.uk/program/2547/the-bidding-room-series-8"
+    },
+    {
+     "title": "Guz Khan's Custom Cars",
+     "desc": "",
+     "url": "https://www.ricochet.co.uk/program/2529/guz-khans-custom-cars"
+    }
+   ],
+   "sources": [
+    "https://www.ricochet.co.uk/people",
+    "https://www.ricochet.co.uk/whatwedo"
+   ],
+   "published_email": "generalenquiries@ricochet.co.uk",
+   "email_source_url": "https://www.ricochet.co.uk/contact"
+  },
+  {
+   "name": "Rogan Productions",
+   "website": "https://www.roganproductions.co.uk/",
+   "base": "London, Glasgow and Johannesburg",
+   "what_they_make": "Documentary films and series for global audiences. Founded by James and Soleta Rogan.",
+   "genres": "feature documentary music history",
+   "development": [
+    {
+     "name": "Alice Lee",
+     "title": "Senior Development Executive",
+     "source": "https://www.roganproductions.co.uk/meet-the-team"
+    },
+    {
+     "name": "Jenny Popplewell",
+     "title": "Head of Factual, London",
+     "source": "https://www.roganproductions.co.uk/about-rogan"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "Its contact page rules out unsolicited drama submissions. It says nothing either way about documentary ideas.",
+    "url": "https://www.roganproductions.co.uk/contact"
+   },
+   "recent": [
+    {
+     "title": "Grenfell Uncovered",
+     "desc": "",
+     "url": "https://www.roganproductions.co.uk/films/grenfell-uncovered"
+    },
+    {
+     "title": "Bowie: The Final Act",
+     "desc": "",
+     "url": "https://www.roganproductions.co.uk/films/bowie-the-final-act"
+    },
+    {
+     "title": "Our Scottish Hotel",
+     "desc": "",
+     "url": "https://www.roganproductions.co.uk/films/our-scottish-hotel"
+    }
+   ],
+   "sources": [
+    "https://www.roganproductions.co.uk/about-rogan",
+    "https://www.roganproductions.co.uk/contact",
+    "https://www.roganproductions.co.uk/meet-the-team"
+   ]
+  },
+  {
+   "name": "Sandpaper Films",
+   "website": "https://sandpaperfilms.com/",
+   "base": "",
+   "what_they_make": "Documentary films and series for the UK and US, streamers and cinema.",
+   "genres": "feature documentary series",
+   "development": [
+    {
+     "name": "Bill Mostyn",
+     "title": "Development Executive",
+     "source": "https://sandpaperfilms.com/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Stacey Dooley: Death in the Barracks",
+     "desc": "BBC, 2026",
+     "url": "https://sandpaperfilms.com/productions/stacey-dooley-death-in-the-barracks-working-title/"
+    },
+    {
+     "title": "Groomed: The Truth Behind The Lie",
+     "desc": "Sky, 2026",
+     "url": "https://sandpaperfilms.com/productions/groomed-the-truth-behind-the-lie/"
+    }
+   ],
+   "sources": [
+    "https://sandpaperfilms.com/people/"
+   ],
+   "published_email": "info@sandpaperfilms.com",
+   "email_source_url": "https://sandpaperfilms.com/about/"
+  },
+  {
+   "name": "Silverback Films",
+   "website": "https://silverbackfilms.tv/",
+   "base": "Bristol",
+   "what_they_make": "Natural history series and films. Part of All3Media.",
+   "genres": "natural history wildlife",
+   "development": [
+    {
+     "name": "Huw Cordey",
+     "title": "Named Chief Creative Officer in the November 2026 leadership announcement",
+     "source": "https://silverbackfilms.tv/silverback-films-announces-new-leadership-team/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Dolphins: My Close Encounters",
+     "desc": "",
+     "url": "https://silverbackfilms.tv/shows/dolphins-my-close-encounters"
+    },
+    {
+     "title": "Wolf",
+     "desc": "",
+     "url": "https://silverbackfilms.tv/shows/wolf"
+    },
+    {
+     "title": "A Gorilla Story",
+     "desc": "",
+     "url": "https://silverbackfilms.tv/shows/a-gorilla-story"
+    }
+   ],
+   "sources": [
+    "https://silverbackfilms.tv/about-silverback-films/",
+    "https://silverbackfilms.tv/silverback-films-announces-new-leadership-team/"
+   ],
+   "published_email": "info@silverbackfilms.tv",
+   "email_source_url": "https://silverbackfilms.tv/contact-us/"
+  },
+  {
+   "name": "Story Films",
+   "website": "https://storyfilms.tv/",
+   "base": "",
+   "what_they_make": "Documentaries and factual drama. Founded by David Nath and Peter Beard.",
+   "genres": "documentary factual drama true crime",
+   "development": [],
+   "ideas": {
+    "status": "not_stated",
+    "text": "Its contact page rules out unsolicited drama submissions and gives an email for all other enquiries. It says nothing either way about documentary ideas.",
+    "url": "https://storyfilms.tv/contact/"
+   },
+   "recent": [
+    {
+     "title": "Madeleine McCann: The Case that Broke Britain",
+     "desc": "",
+     "url": "https://storyfilms.tv/projects/madeleine-mccann-the-case-that-broke-britain/"
+    },
+    {
+     "title": "To Catch A Copper",
+     "desc": "",
+     "url": "https://storyfilms.tv/projects/to-catch-a-copper/"
+    },
+    {
+     "title": "Love You To Death",
+     "desc": "",
+     "url": "https://storyfilms.tv/projects/love-you-to-death/"
+    }
+   ],
+   "sources": [
+    "https://storyfilms.tv/about/",
+    "https://storyfilms.tv/contact/"
+   ],
+   "published_email": "info@storyfilms.tv",
+   "email_source_url": "https://storyfilms.tv/contact/"
+  },
+  {
+   "name": "Summer Films",
+   "website": "https://summerfilms.co.uk/",
+   "base": "",
+   "what_they_make": "Documentaries and current affairs. Founded by executive producer Lucy Hillman.",
+   "genres": "documentary current affairs",
+   "development": [
+    {
+     "name": "Rose Walton",
+     "title": "Head of Development",
+     "source": "https://summerfilms.co.uk/people"
+    },
+    {
+     "name": "Lucy Hillman",
+     "title": "Creative Director",
+     "source": "https://summerfilms.co.uk/people"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Excluded at Seven",
+     "desc": "",
+     "url": "https://summerfilms.co.uk/people"
+    },
+    {
+     "title": "One Night of Ecstasy",
+     "desc": "",
+     "url": "https://summerfilms.co.uk/people"
+    },
+    {
+     "title": "Holidays Unpacked",
+     "desc": "",
+     "url": "https://summerfilms.co.uk/people"
+    }
+   ],
+   "sources": [
+    "https://summerfilms.co.uk/people"
+   ]
+  },
+  {
+   "name": "Swan Films",
+   "website": "https://www.swanfilms.tv/",
+   "base": "",
+   "what_they_make": "Arts, history and social documentaries.",
+   "genres": "arts history documentary",
+   "development": [
+    {
+     "name": "Neil Crombie",
+     "title": "Co-Founder and Creative Director",
+     "source": "https://www.swanfilms.tv/about-us/people"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Its contact page says: \"we do not accept unsolicited ideas for programmes\".",
+    "url": "https://www.swanfilms.tv/contact-us"
+   },
+   "recent": [
+    {
+     "title": "Grayson Perry Has Seen the Future",
+     "desc": "",
+     "url": "https://www.swanfilms.tv/production-detail/grayson-perry-has-seen-the-future"
+    },
+    {
+     "title": "The Mitford Sisters",
+     "desc": "",
+     "url": "https://www.swanfilms.tv/production-detail/the-mitford-sisters"
+    },
+    {
+     "title": "Miners' Strike 1984: The Battle for Britain",
+     "desc": "",
+     "url": "https://www.swanfilms.tv/production-detail/miners-strike-1984-the-battle-for-britain"
+    }
+   ],
+   "sources": [
+    "https://www.swanfilms.tv/about-us/people",
+    "https://www.swanfilms.tv/contact-us"
+   ]
+  },
+  {
+   "name": "Tigerlily Productions",
+   "website": "https://www.tigerlilyproductions.com/",
+   "base": "London and Glasgow",
+   "what_they_make": "Feature documentaries, television documentaries and fiction films.",
+   "genres": "feature documentary film",
+   "development": [],
+   "ideas": {
+    "status": "no",
+    "text": "Its site says: \"We do not accept any unsolicited material\".",
+    "url": "https://www.tigerlilyproductions.com/"
+   },
+   "recent": [
+    {
+     "title": "Pauline Black: A 2 Tone Story",
+     "desc": "",
+     "url": "https://www.tigerlilyproductions.com/film2"
+    },
+    {
+     "title": "Undercover: Exposing the Far Right",
+     "desc": "",
+     "url": "https://www.tigerlilyproductions.com/film2"
+    },
+    {
+     "title": "Spacewoman",
+     "desc": "",
+     "url": "https://www.tigerlilyproductions.com/film2"
+    }
+   ],
+   "sources": [
+    "https://www.tigerlilyproductions.com/"
+   ]
+  },
+  {
+   "name": "Title Role Productions",
+   "website": "https://www.titlerole.co.uk/",
+   "base": "",
+   "what_they_make": "True crime, popular factual and travel series.",
+   "genres": "true crime popular factual",
+   "development": [
+    {
+     "name": "Lizzie Gill",
+     "title": "Development Executive",
+     "source": "https://www.titlerole.co.uk/about-us"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "WhatsApp Obsession: The Murder of Stephanie Hansen",
+     "desc": "",
+     "url": "https://www.titlerole.co.uk/portfolio-collections/my-portfolio/whatsapp-obsession"
+    },
+    {
+     "title": "The Plot to Kill Holly Willoughby",
+     "desc": "",
+     "url": "https://www.titlerole.co.uk/portfolio-collections/my-portfolio/the-plot-to-kill-holly-willoughby"
+    },
+    {
+     "title": "Britain's Worst Weather Disasters",
+     "desc": "",
+     "url": "https://www.titlerole.co.uk/portfolio-collections/my-portfolio/britains-deadliest-weather"
+    }
+   ],
+   "sources": [
+    "https://www.titlerole.co.uk/about-us"
+   ],
+   "published_email": "info@titlerole.co.uk",
+   "email_source_url": "https://www.titlerole.co.uk/"
+  },
+  {
+   "name": "True North",
+   "website": "https://www.truenorth.tv/",
+   "base": "North of England",
+   "what_they_make": "Factual series, documentaries, true crime and lifestyle. Describes itself as the biggest factual indie in the North of England.",
+   "genres": "factual true crime lifestyle documentary",
+   "development": [
+    {
+     "name": "Emily Ryder",
+     "title": "Head of Development",
+     "source": "https://www.truenorth.tv/people/"
+    },
+    {
+     "name": "Katy Thorogood",
+     "title": "Chief Creative Officer",
+     "source": "https://www.truenorth.tv/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Top Guns: Inside the RAF, series 3",
+     "desc": "",
+     "url": "https://www.truenorth.tv/work/top-guns-inside-the-raf/top-guns-inside-the-raf-series-3/"
+    },
+    {
+     "title": "Forensics: Catching the Killer, series 6",
+     "desc": "",
+     "url": "https://www.truenorth.tv/"
+    },
+    {
+     "title": "A New Life In The Sun, series 11",
+     "desc": "",
+     "url": "https://www.truenorth.tv/"
+    }
+   ],
+   "sources": [
+    "https://www.truenorth.tv/people/"
+   ],
+   "published_email": "info@truenorth.tv",
+   "email_source_url": "https://www.truenorth.tv/"
+  },
+  {
+   "name": "True Vision",
+   "website": "https://www.truevisiontv.com/",
+   "base": "",
+   "what_they_make": "Documentaries on human rights and social issues, often told through children's stories, for the BBC, Channel 4 and HBO.",
+   "genres": "human rights social issues documentary",
+   "development": [
+    {
+     "name": "Frank MacDonald",
+     "title": "Director of Development",
+     "source": "https://www.truevisiontv.com/about"
+    },
+    {
+     "name": "Mark Roberts",
+     "title": "Creative Director",
+     "source": "https://www.truevisiontv.com/about"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Controlled: Can I Trust My Partner?",
+     "desc": "",
+     "url": "https://www.truevisiontv.com/films/controlled"
+    },
+    {
+     "title": "Born Poor",
+     "desc": "",
+     "url": "https://www.truevisiontv.com/films/born-poor"
+    },
+    {
+     "title": "The Covid Contracts: Follow the Money",
+     "desc": "",
+     "url": "https://www.truevisiontv.com/films/covid-contracts-follow-the-money"
+    }
+   ],
+   "sources": [
+    "https://www.truevisiontv.com/about"
+   ],
+   "published_email": "hello@truevisiontv.com",
+   "email_source_url": "https://www.truevisiontv.com/contact"
+  },
+  {
+   "name": "Two Rivers Media",
+   "website": "https://www.tworiversmedia.co.uk/",
+   "base": "Glasgow",
+   "what_they_make": "Documentaries, history and factual series for Scottish, UK and international broadcasters.",
+   "genres": "history documentary scotland",
+   "development": [
+    {
+     "name": "Ben Nisbet",
+     "title": "Development Producer",
+     "source": "https://www.tworiversmedia.co.uk/team"
+    }
+   ],
+   "ideas": {
+    "status": "agent",
+    "text": "Says it cannot accept unsolicited scripts or ideas and only considers submissions through a literary, TV or film agent.",
+    "url": "https://www.tworiversmedia.co.uk/contact"
+   },
+   "recent": [
+    {
+     "title": "Boris Johnson: Into Ukraine's Kill Zone",
+     "desc": "",
+     "url": "https://www.tworiversmedia.co.uk/our-work-1"
+    },
+    {
+     "title": "Dolly: The World's Most Famous Sheep",
+     "desc": "",
+     "url": "https://www.tworiversmedia.co.uk/our-work-1"
+    },
+    {
+     "title": "Britain's Murder Map with Vicky McClure and Jonny Owen",
+     "desc": "",
+     "url": "https://www.tworiversmedia.co.uk/our-work-1"
+    }
+   ],
+   "sources": [
+    "https://www.tworiversmedia.co.uk/about",
+    "https://www.tworiversmedia.co.uk/contact",
+    "https://www.tworiversmedia.co.uk/team"
+   ]
+  },
+  {
+   "name": "Voltage TV",
+   "website": "https://voltage.tv/",
+   "base": "London",
+   "what_they_make": "Factual series, documentaries and formats.",
+   "genres": "factual history formats",
+   "development": [
+    {
+     "name": "Helen Docherty",
+     "title": "Director of Development",
+     "source": "https://voltage.tv/people/"
+    },
+    {
+     "name": "Ariane Howie",
+     "title": "Head of Development",
+     "source": "https://voltage.tv/people/"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Empire with David Olusoga",
+     "desc": "BBC iPlayer",
+     "url": "https://voltage.tv/"
+    },
+    {
+     "title": "Amanda & Alan's Greek Job",
+     "desc": "BBC iPlayer",
+     "url": "https://voltage.tv/"
+    },
+    {
+     "title": "The Secret Life of Trees",
+     "desc": "Channel 5",
+     "url": "https://voltage.tv/"
+    }
+   ],
+   "sources": [
+    "https://voltage.tv/people/"
+   ],
+   "published_email": "info@voltage.tv",
+   "email_source_url": "https://voltage.tv/"
+  },
+  {
+   "name": "Waddell Media",
+   "website": "https://www.waddellmedia.com/",
+   "base": "Northern Ireland",
+   "what_they_make": "Lifestyle formats, documentaries and specialist factual for UK, Irish and international broadcasters.",
+   "genres": "lifestyle specialist factual northern ireland",
+   "development": [
+    {
+     "name": "David Cumming",
+     "title": "Managing Editor (works on series development)",
+     "source": "https://www.waddellmedia.com/about"
+    },
+    {
+     "name": "Jannine Waddell",
+     "title": "Managing Director",
+     "source": "https://www.waddellmedia.com/about"
+    }
+   ],
+   "ideas": {
+    "status": "not_stated",
+    "text": "",
+    "url": ""
+   },
+   "recent": [
+    {
+     "title": "Escape to Florida, series 2",
+     "desc": "Channel 4",
+     "url": "https://www.channel4.com/press/news/sunshine-success-waddell-media-channel-4-orders-more-escape-florida",
+     "date": "2026-11"
+    },
+    {
+     "title": "We Built a Zoo",
+     "desc": "",
+     "url": "https://www.waddellmedia.com/show/We-Built-a-Zoo"
+    },
+    {
+     "title": "At Your Service",
+     "desc": "",
+     "url": "https://www.waddellmedia.com/show/At-Your-Service"
+    }
+   ],
+   "sources": [
+    "https://www.waddellmedia.com/about"
+   ]
+  },
+  {
+   "name": "Wall to Wall",
+   "website": "https://www.walltowall.co.uk/",
+   "base": "",
+   "what_they_make": "Factual series, history and drama. Part of Warner Bros. TV Production UK.",
+   "genres": "history genealogy factual drama",
+   "development": [
+    {
+     "name": "Gavin Rota",
+     "title": "Director of Development",
+     "source": "https://www.walltowall.co.uk/people"
+    },
+    {
+     "name": "Emily Smith",
+     "title": "Creative Director, UK",
+     "source": "https://www.walltowall.co.uk/people"
+    }
+   ],
+   "ideas": {
+    "status": "agent",
+    "text": "Its contact page says it does not accept programme pitches through its inbox: \"Please reach out via agent for any submissions.\"",
+    "url": "https://www.walltowall.co.uk/contact"
+   },
+   "recent": [
+    {
+     "title": "Buried with Michael Sheen",
+     "desc": "",
+     "url": "https://www.walltowall.co.uk/"
+    },
+    {
+     "title": "L.S Lowry: The Unheard Tapes",
+     "desc": "",
+     "url": "https://www.walltowall.co.uk/"
+    },
+    {
+     "title": "Lucy Worsley's Victorian Murder Club",
+     "desc": "",
+     "url": "https://www.walltowall.co.uk/"
+    }
+   ],
+   "sources": [
+    "https://www.walltowall.co.uk/contact",
+    "https://www.walltowall.co.uk/people"
+   ]
+  },
+  {
+   "name": "Windfall Films",
+   "website": "https://windfallfilms.com/",
+   "base": "",
+   "what_they_make": "Science and engineering, history, natural history and documentary series.",
+   "genres": "science engineering history natural history",
+   "development": [
+    {
+     "name": "Leesa Rumley",
+     "title": "Director of Development",
+     "source": "https://windfallfilms.com/people"
+    },
+    {
+     "name": "Dan Kendall",
+     "title": "Creative Director",
+     "source": "https://windfallfilms.com/people"
+    }
+   ],
+   "ideas": {
+    "status": "no",
+    "text": "Does not accept unsolicited scripts, programme formats or showreels, and says its policy is not to read unsolicited ideas sent through the website.",
+    "url": "https://windfallfilms.com/contact"
+   },
+   "recent": [
+    {
+     "title": "AI: Probably Nothing to Worry About",
+     "desc": "",
+     "url": "https://windfallfilms.com/"
+    },
+    {
+     "title": "WWII: Secrets From Above, series 4",
+     "desc": "",
+     "url": "https://windfallfilms.com/"
+    },
+    {
+     "title": "Lost Treasures of Ancient Greece",
+     "desc": "",
+     "url": "https://windfallfilms.com/"
+    }
+   ],
+   "sources": [
+    "https://windfallfilms.com/contact",
+    "https://windfallfilms.com/people"
+   ]
+  }
+ ]
+}

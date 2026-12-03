@@ -40,7 +40,8 @@
    "sources": [
     "https://www.submarine.com/info",
     "https://www.submarine.com"
-   ]
+   ],
+   "section": "sales"
   },
   {
    "name": "Cinetic Media",
@@ -58,7 +59,8 @@
     "https://cineticmedia.com/content-sales",
     "https://cineticmedia.com/submissions-policy/",
     "https://cineticmedia.com/contact-us/"
-   ]
+   ],
+   "section": "sales"
   },
   {
    "name": "WME (non-scripted TV department; WME Independent)",
@@ -150,7 +152,8 @@
    "sources": [
     "https://www.wmeagency.com/expertise/wme-independent",
     "https://www.wmeagency.com/terms-of-use"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Gersh (Alternative Department)",
@@ -201,7 +204,8 @@
    "sources": [
     "https://gersh.com/alternative",
     "https://gersh.com/legal/submissions/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Range Media Partners (Non-Scripted TV)",
@@ -243,7 +247,8 @@
    "confidence": "high",
    "sources": [
     "https://www.rangemp.com"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Verve (Non-Fiction team)",
@@ -271,7 +276,8 @@
    "confidence": "check",
    "sources": [
     "https://summit.realscreen.com/2025/speakers/995607/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Independent Artist Group (IAG) - Non-Scripted",
@@ -299,7 +305,8 @@
    "confidence": "check",
    "sources": [
     "https://independentartistgroup.com/divisions/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Innovative Artists (Alternative & Unscripted)",
@@ -328,7 +335,8 @@
    "sources": [
     "https://innovativeartists.com/?p=1222",
     "https://realscreen.com/?p=239424"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Buchwald (Unscripted Talent and Content)",
@@ -357,7 +365,8 @@
    "confidence": "check",
    "sources": [
     "https://realscreen.com/2024/10/02/buchwald-elevates-julie-choi-to-head-of-unscripted-talent-and-content/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "CAA (Non-Fiction Television)",
@@ -385,7 +394,8 @@
    "confidence": "check",
    "sources": [
     "https://realscreen.com/factual40/alixandra-haley/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Osmosis Management (Osmosis Global)",
@@ -413,7 +423,8 @@
    "confidence": "high",
    "sources": [
     "https://realscreen.com/2025/12/10/uta-veteran-agent-ra-kumar-joins-osmosis-global-to-launch-new-management-division/"
-   ]
+   ],
+   "section": "makers"
   },
   {
    "name": "Ken Lindner & Associates (KLA)",
@@ -457,7 +468,8 @@
    "confidence": "high",
    "sources": [
     "https://www.kenlindner.com/"
-   ]
+   ],
+   "section": "presenters"
   },
   {
    "name": "Paradigm - News & Sports Media Talent",
@@ -473,7 +485,8 @@
    "confidence": "high",
    "sources": [
     "https://windishagency.com/news-sports"
-   ]
+   ],
+   "section": "presenters"
   },
   {
    "name": "UTA - News & Broadcasting",
@@ -527,7 +540,8 @@
    "sources": [
     "https://uk.news.yahoo.com/uta-names-ryan-hayden-marc-210558753.html",
     "https://www.adweek.com/tvnewser/n-s-bienstock-acquired-by-united-talent-agency/"
-   ]
+   ],
+   "section": "presenters"
   }
  ]
 }

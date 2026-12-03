@@ -146,7 +146,7 @@ main{{padding-block:20px 48px}}
 footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;padding:22px 16px}} footer a{{color:var(--gold-light)}}
 @media (max-width:820px){{ .grid{{grid-template-columns:1fr}} .tools{{position:static}} }}
 </style></head><body>
-<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/talent-agencies/">Talent agencies</a> &nbsp; <a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
+<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/production-companies/">Production companies</a> &nbsp; <a class="cta" href="/talent-agencies/">Talent agencies</a> &nbsp; <a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
 <section class="hero"><div class="wrap">
   <span class="badge">Free</span>
   <h1>Literary agents who sell film and TV rights</h1>
@@ -164,7 +164,7 @@ footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;pad
 <div class="note"><p><strong>Agents: is your entry right?</strong> We build this from agencies&#8217; own sites and published announcements. To correct your entry, or to add your agency, email <a href="mailto:hello@theariel.tv?subject=Literary%20agents%20page">hello@theariel.tv</a>.</p>
 <p>Most agencies do not accept unsolicited submissions; where an agency publishes its policy we link it. Emails appear only where the agency prints them on its own site.</p></div>
 </main>
-<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a> &middot; <a href="/talent-agencies/">Talent agencies</a></footer>
+<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a> &middot; <a href="/talent-agencies/">Talent agencies</a> &middot; <a href="/production-companies/">Production companies</a> &middot; <a href="/get-your-idea-made/">Get your idea made</a></footer>
 <script>
 (function(){{var rg='all',q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card'));
 function apply(){{var t=(q.value||'').trim().toLowerCase();cards.forEach(function(c){{c.hidden=!((rg==='all'||c.dataset.r===rg)&&(!t||c.dataset.q.indexOf(t)>-1));}});

@@ -72,10 +72,14 @@ def main():
     groups = load()
     n_ag = sum(len(g["agencies"]) for g in groups); n_p = sum(len(a["agents"]) for g in groups for a in g["agencies"])
     checked = max((g.get("checked", "") for g in groups), default="")
-    secs = []
-    for g in groups:
-        r = g.get("region", "UK")
-        secs.append(f'<h2 class="region-h" data-r="{r}">{"United Kingdom" if r == "UK" else "United States"} <span class="n">{len(g["agencies"])} agencies</span></h2><div class="grid">' + "".join(card(r, a) for a in g["agencies"]) + "</div>")
+    SECTIONS = [("makers", "People who make shows", "Agencies and managers for directors, producers, showrunners and production companies in documentary and unscripted."),
+                ("presenters", "Presenters, news and sports talent", "Agencies and managers for presenters, broadcasters, journalists, experts and sportscasters."),
+                ("sales", "Documentary sales and finance companies", "Sales agents and packagers who sell and finance finished or part-made documentaries. They are not talent agents.")]
+    secs = ['<ul class="jump">' + "".join(f'<li><a href="#{k}">{e(t)}</a></li>' for k, t, _ in SECTIONS) + "</ul>"]
+    for k, t, blurb in SECTIONS:
+        cards = [(g.get("region", "UK"), a) for g in groups for a in g["agencies"] if (a.get("section") or "makers") == k]
+        if not cards: continue
+        secs.append(f'<div class="sec" id="{k}"><h2 class="region-h">{e(t)} <span class="n">{len(cards)} agencies</span></h2><p class="sec-p">{e(blurb)}</p><div class="grid">' + "".join(card(r, a) for r, a in cards) + "</div></div>")
     desc = f"Which agencies represent unscripted and documentary producers, presenters, showrunners and news and sports broadcasters? {n_ag} UK and US agencies and {n_p} named agents who package and sell factual projects to broadcasters and streamers. Every line sourced. Free."
     # FAQ built only from the data on the page (answers the questions people actually search)
     TYPE = {"agency": "talent agencies with an unscripted or non-fiction department", "management": "management companies", "packager": "packagers and production-finance companies", "sales agent": "documentary sales agents"}
@@ -88,7 +92,7 @@ def main():
     for g in groups:
         rn = "the UK" if g.get("region") == "UK" else "the US"
         qa.append((f"Which agencies represent unscripted and documentary producers in {rn}?",
-                   f"We list {len(g['agencies'])} in {rn}: " + ", ".join(short(a["name"]) for a in g["agencies"]) + ". Each entry names its agents, recent deals and how to approach them."))
+                   f"For the people who make programmes (directors, producers, showrunners and production companies) we list {sum(1 for a in g['agencies'] if (a.get('section') or 'makers') == 'makers')} in {rn}: " + ", ".join(short(a["name"]) for a in g["agencies"] if (a.get("section") or "makers") == "makers") + ". Agencies for presenters and news talent, and documentary sales companies, are listed in their own sections. Each entry names its agents and how to approach them."))
     qa.append(("What types of agencies represent unscripted television creators?",
                "In this database: " + "; ".join(f"{TYPE.get(k, k)} ({v})" for k, v in sorted(tc.items(), key=lambda x: -x[1])) + ". Talent agencies and managers represent people (presenters, showrunners, directors); packagers and sales agents help put projects together and sell them."))
     n_route = sum(1 for g in groups for a in g["agencies"] if a.get("contact_url") or a.get("contact_route"))
@@ -135,7 +139,8 @@ h1{{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:cla
 .tools button[aria-pressed=true]{{background:var(--ink);color:#FFF}}
 .tools input{{flex:1;min-width:200px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:16px;background:var(--paper)}}
 main{{padding-block:20px 48px}}
-.region-h{{font-family:'Cormorant Garamond',Georgia,serif;font-size:44px;margin:18px 0 12px}} .region-h .n{{font-family:'Lato',sans-serif;font-size:14px;color:var(--muted);font-weight:700}}
+.region-h{{font-family:'Cormorant Garamond',Georgia,serif;font-size:40px;line-height:1.1;margin:26px 0 4px}} .sec-p{{margin:0 0 14px;color:var(--muted)}}
+.jump{{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0;padding:0;list-style:none}} .jump a{{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);text-decoration:none;font-size:15px;font-weight:700}} .region-h .n{{font-family:'Lato',sans-serif;font-size:14px;color:var(--muted);font-weight:700}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}}
 .card{{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:18px 20px}}
 .card h3{{font-family:'Cormorant Garamond',Georgia,serif;font-size:27px;margin:2px 0 4px;line-height:1.15}} .card h3 a{{color:var(--ink);text-decoration:none}}
@@ -157,7 +162,7 @@ main{{padding-block:20px 48px}}
 footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;padding:22px 16px}} footer a{{color:var(--gold-light)}}
 @media (max-width:820px){{ .grid{{grid-template-columns:1fr}} .tools{{position:static}} }}
 </style></head><body>
-<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/literary-agents/">Literary agents</a> &nbsp; <a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
+<header class="bar"><div class="wrap"><a href="/">The Ariel</a><span><a class="cta" href="/production-companies/">Production companies</a> &nbsp; <a class="cta" href="/literary-agents/">Literary agents</a> &nbsp; <a class="cta" href="/commissioners/">Commissioners</a> &nbsp; <a class="cta" href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a></span></div></header>
 <section class="hero"><div class="wrap">
   <span class="badge">Free</span>
   <h1>Talent Agency Database: documentary and unscripted</h1>
@@ -179,11 +184,11 @@ footer{{background:var(--ink);color:#D8D3C8;text-align:center;font-size:14px;pad
 <div class="note"><p><strong>Agents: is your entry right?</strong> We build this from agencies&#8217; own sites and published announcements. To correct it, or to tell producers what you are looking for, email <a href="mailto:hello@theariel.tv?subject=Talent%20Agency%20Database">hello@theariel.tv</a>.</p>
 <p>Most agencies do not accept unsolicited submissions; where an agency publishes its policy we link it. Emails appear only where the agency prints them on its own site.</p></div>
 </main>
-<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a> &middot; <a href="/literary-agents/">Literary agents for film and TV rights</a></footer>
+<footer>The Ariel &middot; Personalised story intelligence for screen &middot; <a href="/">theariel.tv</a> &middot; <a href="/commissioners/">UK &amp; US commissioners</a> &middot; <a href="/commissioners/whos-buying-what/">Who&#8217;s Buying What</a> &middot; <a href="/documentary-funding/">Documentary funding</a> &middot; <a href="/literary-agents/">Literary agents for film and TV rights</a> &middot; <a href="/production-companies/">Production companies</a> &middot; <a href="/get-your-idea-made/">Get your idea made</a></footer>
 <script>
 (function(){{var rg='all',q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('.card'));
 function apply(){{var t=(q.value||'').trim().toLowerCase();cards.forEach(function(c){{c.hidden=!((rg==='all'||c.dataset.r===rg)&&(!t||c.dataset.q.indexOf(t)>-1));}});
-document.querySelectorAll('.region-h').forEach(function(h){{var any=cards.some(function(c){{return c.dataset.r===h.dataset.r&&!c.hidden;}});h.hidden=!any;h.nextElementSibling.hidden=!any;}});}}
+document.querySelectorAll('.sec').forEach(function(x){{x.hidden=!x.querySelector('.card:not([hidden])');}});}}
 document.querySelectorAll('.tools button').forEach(function(b){{b.addEventListener('click',function(){{rg=b.dataset.r;document.querySelectorAll('.tools button').forEach(function(x){{x.setAttribute('aria-pressed',x===b);}});apply();}});}});
 q.addEventListener('input',apply);}})();
 (function(){{var EP="https://script.google.com/macros/s/AKfycbz2LY8eW--gMExOT-SkEgxytey5bBdULHkRTsjokCtukJJqQViFYG4PmiUPZQx0ENCqAw/exec",form=document.getElementById('get'),msg=document.getElementById('msg');if(!form)return;
