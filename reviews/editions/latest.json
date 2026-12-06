@@ -1,290 +1,1017 @@
 {
- "edition_id": "2026-11-30",
- "date_label": "30 November 2026",
- "window": "Reviews published 23 - 29 November 2026",
- "preheader": "18 books reviewed in the British papers this week, fiction and non-fiction, one line each.",
+ "edition_id": "2026-12-07",
+ "date_label": "7 December 2026",
+ "window": "Reviews published 27 November - 6 December 2026",
+ "preheader": "66 books reviewed in the British papers this week, fiction and non-fiction, one line each.",
  "books": [
   {
    "book": "Secrets",
    "author": "Bob Woodward with Claire McMullen",
    "subject": "Biography & memoir",
-   "line": "The Watergate reporter looks back on false starts, the art of cultivating sources and the stories that made his name.",
+   "line": "The Watergate reporter's memoir of how he works, which gives away rather less about the man himself.",
    "lead": true,
    "why": "The reporter who helped bring down Nixon on how secret sources are won and kept.",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/25/secrets-by-bob-woodward-with-claire-mcmullen-review-the-worlds-most-famous-reporter-reveals-all",
+     "pub": "FT",
+     "url": "https://www.ft.com/content/fd5a3011-6eed-44a1-b8c1-60f8319cf754",
      "verdict": "warm"
+    },
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/inside-man"
     }
    ],
    "book_id": "secrets-bob-woodward-with-claire-mcmullen"
   },
   {
-   "book": "Belonging",
-   "author": "Sonia Gandhi",
+   "book": "The Absent Woman: The Genius of Janet Malcolm",
+   "author": "Eve Sneider",
    "subject": "Biography & memoir",
-   "line": "The Italian-born kingmaker of Indian politics tells a personal story of love, grief, family and power.",
+   "line": "A life of the New Yorker writer Janet Malcolm, famous for picking apart the business of biography itself.",
    "lead": false,
    "why": "",
    "reviews": [
     {
      "pub": "FT",
-     "url": "https://www.ft.com/content/fa36caaa-85d8-4fac-82d6-a33fba093b28",
+     "url": "https://www.ft.com/content/0ecaf957-c00b-4fac-9a74-bf962627792c"
+    },
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/notes-on-not-niceness"
+    }
+   ],
+   "book_id": "the-absent-woman-the-genius-of-janet-malcolm-eve-sneider"
+  },
+  {
+   "book": "Epic: The Many Lives of Pelé",
+   "author": "Andrew Downie",
+   "subject": "Biography & memoir",
+   "line": "A deeply researched life that shows the gulf between Edson Arantes do Nascimento and the football star Pelé.",
+   "lead": true,
+   "why": "The most famous footballer in the world, and the ordinary man who had to live inside the myth.",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/77d57455-1328-4c83-a3e9-5f0d5d3a12d6",
      "verdict": "warm"
     }
    ],
-   "book_id": "belonging-sonia-gandhi"
+   "book_id": "epic-the-many-lives-of-pel-andrew-downie"
   },
   {
-   "book": "The Private Diary of Pope Francis",
-   "author": "Edited by Victor Manuel Fernández",
+   "book": "Defiance: A Memoir of Awakening, Rebellion, and Survival in Syria",
+   "author": "Loubna Mrie",
    "subject": "Biography & memoir",
-   "line": "The late pope's journals, edited and sorted by theme, showing his piety and humility but little of what drove him.",
+   "line": "A Syrian woman's memoir of waking up to politics, rebelling and surviving the civil war.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/27/the-private-diary-of-pope-francis-review-a-glimpse-of-life-inside-the-vatican",
-     "verdict": "mixed"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/unsettled-identities"
     }
    ],
-   "book_id": "the-private-diary-of-pope-francis-edited-by-victor-manuel-fern-ndez"
+   "book_id": "defiance-a-memoir-of-awakening-rebellion-and-survival-in-syria-loubna-mrie"
   },
   {
-   "book": "Look at Me",
-   "author": "Dustin Hoffman",
+   "book": "The Perils of Politeness: A Life of Lord Chesterfield",
+   "author": "Richard Wendorf",
    "subject": "Biography & memoir",
-   "line": "The star of The Graduate and Rain Man looks back on his life and career, written with Ariel Levy.",
+   "line": "A life of Lord Chesterfield, the great authority on good manners, and the traps that politeness set.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Spectator",
-     "url": "https://spectator.com/article/we-were-all-students-of-human-behaviour-dustin-hoffman-and-the-theatre-of-life/"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/slippery-conditions"
     }
    ],
-   "book_id": "look-at-me-dustin-hoffman"
+   "book_id": "the-perils-of-politeness-a-life-of-lord-chesterfield-richard-wendorf"
+  },
+  {
+   "book": "The Man Who Broke Reality",
+   "author": "Philip Ball",
+   "subject": "Biography & memoir",
+   "line": "A portrait of the physicist Niels Bohr, explaining his discoveries and the passion that drove them.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/particles-of-association"
+    }
+   ],
+   "book_id": "the-man-who-broke-reality-philip-ball"
+  },
+  {
+   "book": "The Realist",
+   "author": "David Sacks",
+   "subject": "Politics & world affairs",
+   "line": "A vivid life of Hans Morgenthau, the postwar thinker on great-power rivalry whose ideas still matter.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "FT",
+     "url": "https://www.ft.com/content/0778b335-150f-4f0f-ab8e-dadbf4ab69dd",
+     "verdict": "warm"
+    },
+    {
+     "pub": "Economist",
+     "url": "https://www.economist.com/culture/2026/12/03/a-father-of-international-relations-is-as-relevant-today-as-ever",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "the-realist-david-sacks"
+  },
+  {
+   "book": "The Disraeli Myth: The Making of a Conservative Tradition",
+   "author": "Emily Jones",
+   "subject": "Politics & world affairs",
+   "line": "How the Conservative Party turned Disraeli into a founding legend.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/a-tale-of-two-nations"
+    }
+   ],
+   "book_id": "the-disraeli-myth-the-making-of-a-conservative-tradition-emily-jones"
+  },
+  {
+   "book": "Our Hearts Burned for Home: Uyghur Militants in Syria's Civil War",
+   "author": "Emily Feng",
+   "subject": "Politics & world affairs",
+   "line": "The Uyghur fighters who went to war in Syria, and the home they longed for.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/unsettled-identities"
+    }
+   ],
+   "book_id": "our-hearts-burned-for-home-uyghur-militants-in-syria-s-civil-war-emily-feng"
+  },
+  {
+   "book": "China's African Empire: The Country that Captured a Continent",
+   "author": "Paul Kenyon",
+   "subject": "Politics & world affairs",
+   "line": "How China built its power and influence across Africa.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/the-great-leap-sideways"
+    }
+   ],
+   "book_id": "china-s-african-empire-the-country-that-captured-a-continent-paul-kenyon"
+  },
+  {
+   "book": "The Undersea War: The International Battle for Supremacy at the Bottom of the World",
+   "author": "Elisabeth Braw",
+   "subject": "Politics & world affairs",
+   "line": "The quiet contest between nations for control of the seabed and the cables and pipelines that run along it.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/cuts-in-the-pipeline"
+    }
+   ],
+   "book_id": "the-undersea-war-the-international-battle-for-supremacy-at-the-bottom-of-the-wor"
+  },
+  {
+   "book": "The Shanghai Agents: The Soviet Plot to Start a Revolution in Interwar China",
+   "author": "Heather Salter",
+   "subject": "Espionage",
+   "line": "The Soviet plot to spark revolution in China between the wars, and the agents sent to carry it out.",
+   "lead": true,
+   "why": "Soviet agents in interwar Shanghai plotting a revolution: a ready-made spy world.",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/smoked-out-of-china"
+    }
+   ],
+   "book_id": "the-shanghai-agents-the-soviet-plot-to-start-a-revolution-in-interwar-china-heat"
+  },
+  {
+   "book": "The Watchers: How the Secret Police Shape the Future",
+   "author": "Roger Boyes",
+   "subject": "Espionage",
+   "line": "How secret police forces work and the hold they keep on the countries they watch.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/into-the-shadows"
+    }
+   ],
+   "book_id": "the-watchers-how-the-secret-police-shape-the-future-roger-boyes"
+  },
+  {
+   "book": "Embargo: How the 1973 Oil Crisis Changed the World",
+   "author": "Philip Delves Broughton",
+   "subject": "Business & power",
+   "line": "How the oil crisis of 1973 reshaped the world economy and its politics.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/black-gold"
+    }
+   ],
+   "book_id": "embargo-how-the-1973-oil-crisis-changed-the-world-philip-delves-broughton"
+  },
+  {
+   "book": "Oil Wars: The Struggle for Control that Has Shaped the Modern World",
+   "author": "Guy Laron",
+   "subject": "Business & power",
+   "line": "The long fight to control oil and how it made the modern world.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/black-gold"
+    }
+   ],
+   "book_id": "oil-wars-the-struggle-for-control-that-has-shaped-the-modern-world-guy-laron"
   },
   {
    "book": "Killing the Pope: John Paul II and the Last Battle of the Cold War",
    "author": "Serhii Plokhy",
    "subject": "History",
-   "line": "Was the 1981 shooting of John Paul II a Soviet plot? A new history tries to pin down what really happened.",
-   "lead": false,
-   "why": "",
+   "line": "Was the 1981 shooting of John Paul II a Soviet plot or the act of a lone gunman?",
+   "lead": true,
+   "why": "A shooting in St Peter's Square and a Cold War mystery over who was really behind it.",
    "reviews": [
     {
-     "pub": "FT",
-     "url": "https://www.ft.com/content/ed7aa6db-3271-4726-ae33-f4606289e540"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/lone-wolf"
     }
    ],
    "book_id": "killing-the-pope-john-paul-ii-and-the-last-battle-of-the-cold-war-serhii-plokhy"
   },
   {
-   "book": "Kennedy's Only Hero: How JFK's Obsession with Winston Churchill Defined His Presidency",
-   "author": "Joel Nelson",
+   "book": "Shadow Before the Flame: The Hindenburg Disaster and the Prelude to War",
+   "author": "Catherine Grace Katz",
    "subject": "History",
-   "line": "How Kennedy's lifelong admiration for Churchill shaped his presidency, including their 1958 meeting aboard Onassis's yacht.",
-   "lead": false,
-   "why": "",
-   "reviews": [
-    {
-     "pub": "Spectator",
-     "url": "https://spectator.com/article/did-jfks-obsession-with-churchill-really-alter-the-course-of-history/"
-    }
-   ],
-   "book_id": "kennedy-s-only-hero-how-jfk-s-obsession-with-winston-churchill-defined-his-presi"
-  },
-  {
-   "book": "From Sovereigns to Servants: How the War Against Ukraine Reshaped Russia's Elite",
-   "author": "Alexandra Prokopenko",
-   "subject": "Politics & world affairs",
-   "line": "How the war in Ukraine has turned Russia's elites into Putin's courtiers.",
-   "lead": false,
-   "why": "",
-   "reviews": [
-    {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/24/from-sovereigns-to-servants-by-alexandra-prokopenko-review-putin-and-his-yes-men"
-    }
-   ],
-   "book_id": "from-sovereigns-to-servants-how-the-war-against-ukraine-reshaped-russia-s-elite-"
-  },
-  {
-   "book": "Art Mania: Geoffrey Bardon and the Painting Men of Papunya",
-   "author": "Kitty Hauser",
-   "subject": "Arts & culture",
-   "line": "A life of Geoffrey Bardon, the man behind the Western Desert art movement, and the billion-dollar Aboriginal art market that grew around it.",
+   "line": "The Hindenburg airship disaster, set against the slide towards the Second World War.",
    "lead": true,
-   "why": "One man at the birth of an art movement, a fortune made from it, and the question of who gets to tell the story.",
+   "why": "A famous air disaster, told as the prelude to a world war.",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/27/art-mania-geoffrey-bardon-biography-kitty-hauser-review",
-     "verdict": "warm"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/under-the-rainbow"
     }
    ],
-   "book_id": "art-mania-geoffrey-bardon-and-the-painting-men-of-papunya-kitty-hauser"
+   "book_id": "shadow-before-the-flame-the-hindenburg-disaster-and-the-prelude-to-war-catherine"
   },
   {
-   "book": "Bill Wyman's Rock & Roll Lists",
-   "author": "Bill Wyman",
-   "subject": "Arts & culture",
-   "line": "The rock critic ranks every song by seven acts, from the Beatles and Led Zeppelin to the Clash and Nirvana.",
+   "book": "Magdalena Coline: A Life beyond Slavery in Mediterranean Europe",
+   "author": "Daniel Lord Smail",
+   "subject": "History",
+   "line": "An enslaved woman who won her freedom, then took her former master to court and beat him.",
+   "lead": true,
+   "why": "An enslaved woman who wins her freedom and then beats her former master in court.",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/tom-johnson/a-houppelande-and-a-cloak"
+    }
+   ],
+   "book_id": "magdalena-coline-a-life-beyond-slavery-in-mediterranean-europe-daniel-lord-smail"
+  },
+  {
+   "book": "1453: The Conquest and Tragedy of Constantinople",
+   "author": "Anthony Kaldellis",
+   "subject": "History",
+   "line": "The fall of Constantinople in 1453, and the holy, wealthy city the Ottomans took.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/23/bill-wymans-rock-roll-lists-review-greatest-hits-and-biggest-misses",
-     "verdict": "warm"
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/diarmaid-macculloch/greater-than-its-name"
     }
    ],
-   "book_id": "bill-wyman-s-rock-roll-lists-bill-wyman"
+   "book_id": "1453-the-conquest-and-tragedy-of-constantinople-anthony-kaldellis"
   },
   {
-   "book": "The Metaphor Zoo: Why the English Language Loves Animals",
-   "author": "Jeremy Butterfield",
-   "subject": "Books & writing",
-   "line": "A lexicographer traces the origins of animal turns of phrase in English, from fat cats to fur babies.",
+   "book": "Birth of a Global City: London in a Revolutionary World, 1789-1815",
+   "author": "Jerry White",
+   "subject": "History",
+   "line": "London from the French Revolution to Waterloo, as it grew into a world city.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/27/the-metaphor-zoo-by-jeremy-butterfield-review-how-animals-influence-our-language",
-     "verdict": "warm"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/capital-endeavours"
     }
    ],
-   "book_id": "the-metaphor-zoo-why-the-english-language-loves-animals-jeremy-butterfield"
+   "book_id": "birth-of-a-global-city-london-in-a-revolutionary-world-1789-1815-jerry-white"
   },
   {
-   "book": "The Village in Britain",
-   "author": "Simon Jenkins",
+   "book": "Charlemagne's Dream: The Rise and Fall of the Carolingian Empire",
+   "author": "James T Palmer",
+   "subject": "History",
+   "line": "The rise and fall of the empire Charlemagne built.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/ripping-tales"
+    }
+   ],
+   "book_id": "charlemagne-s-dream-the-rise-and-fall-of-the-carolingian-empire-james-t-palmer"
+  },
+  {
+   "book": "Korean Messiah: Kim Il Sung and the Christian Roots of North Korea's Personality Cult",
+   "author": "Jonathan Cheng",
+   "subject": "History",
+   "line": "How Christianity shaped Kim Il Sung and the cult built around him in North Korea.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/acts-of-loyalty"
+    }
+   ],
+   "book_id": "korean-messiah-kim-il-sung-and-the-christian-roots-of-north-korea-s-personality-"
+  },
+  {
+   "book": "Illuminati: The History of a Conspiracy Theory",
+   "author": "Michael Taylor",
+   "subject": "History",
+   "line": "The story of the ultimate secret society and the conspiracy theory it spawned.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/tall-order"
+    }
+   ],
+   "book_id": "illuminati-the-history-of-a-conspiracy-theory-michael-taylor"
+  },
+  {
+   "book": "The University: A History in Stone, Silk, and Blood",
+   "author": "William Whyte",
+   "subject": "History",
+   "line": "A history of the university, from its buildings and gowns to its violent quarrels.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/gowns-towns"
+    }
+   ],
+   "book_id": "the-university-a-history-in-stone-silk-and-blood-william-whyte"
+  },
+  {
+   "book": "Fairies: A History",
+   "author": "Francis Young",
+   "subject": "History",
+   "line": "A history of fairies and of people's belief in them.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/glitter-spice"
+    }
+   ],
+   "book_id": "fairies-a-history-francis-young"
+  },
+  {
+   "book": "Perilous Enchantment: The True History of Faeries",
+   "author": "Sarah Clegg",
+   "subject": "History",
+   "line": "The history of faeries in folklore, and why people feared them.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/glitter-spice"
+    }
+   ],
+   "book_id": "perilous-enchantment-the-true-history-of-faeries-sarah-clegg"
+  },
+  {
+   "book": "The Paranoid Style in American Politics",
+   "author": "Richard Hofstadter",
+   "subject": "Society & ideas",
+   "line": "A new edition of the classic essays on conspiracy thinking in American politics.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/david-runciman/they-re-everywhere"
+    }
+   ],
+   "book_id": "the-paranoid-style-in-american-politics-richard-hofstadter"
+  },
+  {
+   "book": "The Invisible Hand of Maria Edgeworth: How a Nineteenth-Century Novelist Taught the World Economics",
+   "author": "Jeanna Smialek",
+   "subject": "Society & ideas",
+   "line": "How the novelist Maria Edgeworth taught her readers, and the world, economics.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/model-relations"
+    }
+   ],
+   "book_id": "the-invisible-hand-of-maria-edgeworth-how-a-nineteenth-century-novelist-taught-t"
+  },
+  {
+   "book": "Age of Security: The Rise of a Global Obsession",
+   "author": "Ruben Andersson",
+   "subject": "Society & ideas",
+   "line": "How the pursuit of security became an obsession around the world.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/into-the-shadows"
+    }
+   ],
+   "book_id": "age-of-security-the-rise-of-a-global-obsession-ruben-andersson"
+  },
+  {
+   "book": "Wireheads: An Unnatural History of Technology in the Brain",
+   "author": "Mike Jay",
+   "subject": "Society & ideas",
+   "line": "The strange history of attempts to put machines inside the human brain.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/machine-yearning"
+    }
+   ],
+   "book_id": "wireheads-an-unnatural-history-of-technology-in-the-brain-mike-jay"
+  },
+  {
+   "book": "The Last Best Place on the Internet: A Human History of Wikipedia",
+   "author": "Richard Cooke",
+   "subject": "Society & ideas",
+   "line": "The people who built Wikipedia and keep it going.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/no-rest-for-the-wiki"
+    }
+   ],
+   "book_id": "the-last-best-place-on-the-internet-a-human-history-of-wikipedia-richard-cooke"
+  },
+  {
+   "book": "The Collision: What AI Does to Us",
+   "author": "Eric C So",
+   "subject": "Society & ideas",
+   "line": "A warning about what thinking machines are doing to the way people live and think.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/just-dont-do-it"
+    }
+   ],
+   "book_id": "the-collision-what-ai-does-to-us-eric-c-so"
+  },
+  {
+   "book": "The Telephone: A New History",
+   "author": "James Gleick",
+   "subject": "Society & ideas",
+   "line": "A fresh history of the telephone and how it changed the way people talk.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/hello"
+    }
+   ],
+   "book_id": "the-telephone-a-new-history-james-gleick"
+  },
+  {
+   "book": "A Life Outside: Hope Bourne on Exmoor",
+   "author": "Sara Hudston",
    "subject": "Nature & place",
-   "line": "What Britain's rural and urban villages, from church spires to cricket greens, say about community, identity and belonging.",
+   "line": "The life of the writer Hope Bourne and her years living on Exmoor.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "FT",
-     "url": "https://www.ft.com/content/0c48a461-ca71-4ba2-b3c8-7b10cb607e46"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/webs-of-tarnished-gold"
     }
    ],
-   "book_id": "the-village-in-britain-simon-jenkins"
+   "book_id": "a-life-outside-hope-bourne-on-exmoor-sara-hudston"
   },
   {
-   "book": "The Sensualist",
-   "author": "Gary Shteyngart",
+   "book": "Happiness - Two Scottish Islands: The Isle of Lewis and South Uist",
+   "author": "Marius Kociejowski",
+   "subject": "Nature & place",
+   "line": "A journey through two Scottish islands, Lewis and South Uist.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/uist-of-eden"
+    }
+   ],
+   "book_id": "happiness-two-scottish-islands-the-isle-of-lewis-and-south-uist-marius-kociejows"
+  },
+  {
+   "book": "Eva and the Island: Life at the Loneliest Farmhouse in the World",
+   "author": "Tim Ecott",
+   "subject": "Nature & place",
+   "line": "Life at a remote island farmhouse said to be the loneliest in the world.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/uist-of-eden"
+    }
+   ],
+   "book_id": "eva-and-the-island-life-at-the-loneliest-farmhouse-in-the-world-tim-ecott"
+  },
+  {
+   "book": "Frank Capra: A Life",
+   "author": "Sam Wasson",
+   "subject": "Arts & culture",
+   "line": "How the director of It's a Wonderful Life built his name on films of small-town heroes.",
+   "lead": true,
+   "why": "The Hollywood director who sold America its own dream, and the man behind the myth.",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/small-town-heroes"
+    }
+   ],
+   "book_id": "frank-capra-a-life-sam-wasson"
+  },
+  {
+   "book": "Edward Hopper: A Life",
+   "author": "Louis Shadwick",
+   "subject": "Arts & culture",
+   "line": "A life of the painter of urban loneliness, and of the wife he could not have done without.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/behind-the-clapboard"
+    }
+   ],
+   "book_id": "edward-hopper-a-life-louis-shadwick"
+  },
+  {
+   "book": "Michaelina Wautier",
+   "author": "Katlijne Van der Stighelen",
+   "subject": "Arts & culture",
+   "line": "A study of the painter Michaelina Wautier and her tightly cropped, intensely present portraits.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/clare-bucknell/astonishingly-good-at-hair"
+    }
+   ],
+   "book_id": "michaelina-wautier-katlijne-van-der-stighelen"
+  },
+  {
+   "book": "Cassatt Reconsidered",
+   "author": "Mary G Morton",
+   "subject": "Arts & culture",
+   "line": "A fresh look at Mary Cassatt, the American painter who made her career in Paris.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/an-american-in-paris-3"
+    }
+   ],
+   "book_id": "cassatt-reconsidered-mary-g-morton"
+  },
+  {
+   "book": "Looking for Mr Schwitters",
+   "author": "Jennifer Potter",
+   "subject": "Arts & culture",
+   "line": "On the trail of the artist Kurt Schwitters, from Weimar Germany to his last years in Westmorland.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/weimar-in-westmorland"
+    }
+   ],
+   "book_id": "looking-for-mr-schwitters-jennifer-potter"
+  },
+  {
+   "book": "Claude Monet: A Life in Letters",
+   "author": "Teresa Krasny, Frances Fowle, Flavie Durand-Ruel Mouraux, Karen Serres and Sylvie Patry",
+   "subject": "Arts & culture",
+   "line": "Monet's life told through his own letters.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/changing-light"
+    }
+   ],
+   "book_id": "claude-monet-a-life-in-letters-teresa-krasny-frances-fowle-flavie-durand-ruel-mo"
+  },
+  {
+   "book": "Monet Abroad: Paintings and Letters, 1863-1917",
+   "author": "Florence Gentner",
+   "subject": "Arts & culture",
+   "line": "The paintings and letters Monet made on his travels abroad over half a century.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/changing-light"
+    }
+   ],
+   "book_id": "monet-abroad-paintings-and-letters-1863-1917-florence-gentner"
+  },
+  {
+   "book": "Shakespeare at Thirty",
+   "author": "Rory Loughnane",
+   "subject": "Arts & culture",
+   "line": "A hard look at Shakespeare's early plays and whether they are any good.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/hand-for-hire-aims-higher"
+    }
+   ],
+   "book_id": "shakespeare-at-thirty-rory-loughnane"
+  },
+  {
+   "book": "Cinderella: A Cultural History",
+   "author": "Michelle Anya Anjirbag",
+   "subject": "Arts & culture",
+   "line": "How the Cinderella story has been told and retold over the centuries.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/you-shall-go-to-the-ball"
+    }
+   ],
+   "book_id": "cinderella-a-cultural-history-michelle-anya-anjirbag"
+  },
+  {
+   "book": "What the Dresses Know: A Women's History of Modernism Told through Clothes",
+   "author": "Sophie Oliver",
+   "subject": "Arts & culture",
+   "line": "The women of modernism, told through the clothes they wore.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/a-dress-of-ones-own"
+    }
+   ],
+   "book_id": "what-the-dresses-know-a-women-s-history-of-modernism-told-through-clothes-sophie"
+  },
+  {
+   "book": "Early Deane",
+   "author": "Seamus Deane",
+   "subject": "Books & writing",
+   "line": "Literary essays by the Northern Irish critic, ranked with the finest prose of Heaney and Muldoon's generation.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Guardian",
+     "url": "https://www.theguardian.com/books/2026/dec/04/early-deane-by-seamus-deane-review-insights-from-a-visionary-northern-irish-essayist",
+     "verdict": "warm"
+    }
+   ],
+   "book_id": "early-deane-seamus-deane"
+  },
+  {
+   "book": "Take Note: A Nimble History of Shorthand",
+   "author": "Andrew Hill",
+   "subject": "Books & writing",
+   "line": "A brisk history of shorthand, the skill reporters once relied on to get every word down.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/andrew-o-hagan/loops-and-dashes"
+    }
+   ],
+   "book_id": "take-note-a-nimble-history-of-shorthand-andrew-hill"
+  },
+  {
+   "book": "Comic Enlightenment: Rabelais and English Literature",
+   "author": "Nicholas McDowell",
+   "subject": "Books & writing",
+   "line": "How Rabelais shaped English writing, when knowing his bawdy jokes was a mark of the well read.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/katie-ebner-landy/without-the-fig-leaf"
+    }
+   ],
+   "book_id": "comic-enlightenment-rabelais-and-english-literature-nicholas-mcdowell"
+  },
+  {
+   "book": "The Lit Pack: Amis, Barnes, McEwan, their Circle and Me",
+   "author": "Ben Masters",
+   "subject": "Books & writing",
+   "line": "Amis, Barnes, McEwan and their circle, woven together with the author's own story.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/were-they-worth-it"
+    }
+   ],
+   "book_id": "the-lit-pack-amis-barnes-mcewan-their-circle-and-me-ben-masters"
+  },
+  {
+   "book": "Claridge's: Queen of Hotels, Hotel of Kings",
+   "author": "Martin Williams",
    "subject": "Life & leisure",
-   "line": "The novelist's first non-fiction collection, a search for refined pleasure as a defence against life's horrors.",
+   "line": "The story of Claridge's, the London hotel of royals and the rich.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/behind-closed-doors-2"
+    }
+   ],
+   "book_id": "claridge-s-queen-of-hotels-hotel-of-kings-martin-williams"
+  },
+  {
+   "book": "Red Sheet",
+   "author": "James Ellroy",
+   "subject": "Crime & thriller fiction",
+   "line": "Corrupt ex-cop Fred Otash narrates an anti-red probe in 1962 Los Angeles that turns grisly when a severed scalp arrives.",
+   "lead": true,
+   "why": "A corrupt fixer narrating Kennedy-era Los Angeles noir, the third book in his series.",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/thomas-jones/get-some-yuks"
+    }
+   ],
+   "book_id": "red-sheet-james-ellroy"
+  },
+  {
+   "book": "Doom Painting",
+   "author": "A K Blakemore",
+   "subject": "Historical fiction",
+   "line": "A huge novel of the sixteen days of the Peasants' Revolt of 1381, from rising to fall.",
+   "lead": true,
+   "why": "England's Peasants' Revolt told over sixteen days, a ready-made period drama.",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/let-england-shake"
+    }
+   ],
+   "book_id": "doom-painting-a-k-blakemore"
+  },
+  {
+   "book": "Dams",
+   "author": "Irene Sola, translated by Mara Faye Lethem",
+   "subject": "Literary fiction",
+   "line": "A young writer comes of age among the farming families of a harsh, beautiful corner of Catalonia.",
    "lead": false,
    "why": "",
    "reviews": [
     {
      "pub": "FT",
-     "url": "https://www.ft.com/content/3dd4a2f0-6035-47b1-9728-9b5161f3ebef",
+     "url": "https://www.ft.com/content/49bc4025-9dea-49e9-ae43-eec1c2713f49",
      "verdict": "warm"
     }
    ],
-   "book_id": "the-sensualist-gary-shteyngart"
+   "book_id": "dams-irene-sola-translated-by-mara-faye-lethem"
   },
   {
-   "book": "Adder Stone",
-   "author": "Clare Clark",
-   "subject": "Historical fiction",
-   "line": "The real-life flooding of a Welsh village sets off a story of family, women's liberation and the push for Welsh independence.",
-   "lead": true,
-   "why": "A real village drowned under water becomes the flashpoint for a family drama and a nation's politics.",
-   "reviews": [
-    {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/23/adder-stone-by-clare-clark-review-the-story-of-a-drowned-welsh-village",
-     "verdict": "warm"
-    }
-   ],
-   "book_id": "adder-stone-clare-clark"
-  },
-  {
-   "book": "The Song of Stork and Dromedary",
-   "author": "Anjet Daanje",
+   "book": "The Man Who Read Books",
+   "author": "Rachid Benzine",
    "subject": "Literary fiction",
-   "line": "A Brontë-inspired epic following the afterlife of a Yorkshire village girl turned gothic literary icon across three centuries.",
-   "lead": true,
-   "why": "A sweeping story across three centuries of the legend that grows around one Yorkshire writer.",
-   "reviews": [
-    {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/24/the-song-of-stork-and-dromedary-by-anjet-daanje-review-dont-miss-this-glorious-epic-inspired-by-emily-bronte",
-     "verdict": "rave"
-    }
-   ],
-   "book_id": "the-song-of-stork-and-dromedary-anjet-daanje"
-  },
-  {
-   "book": "Honey",
-   "author": "Elizabeth Jenkins",
-   "subject": "Literary fiction",
-   "line": "A rediscovered 1960s novel about Honey Harper, a beautiful and mercenary woman playing for sex, money and power.",
+   "line": "A photographer and a bookseller in Gaza find consolation in stories amid the rubble.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/26/honey-by-elizabeth-jenkins-review-a-rediscovered-60s-classic-of-sex-money-and-power",
+     "pub": "FT",
+     "url": "https://www.ft.com/content/0430cfb7-bdab-4075-98c9-e0e0490c15aa",
      "verdict": "warm"
     }
    ],
-   "book_id": "honey-elizabeth-jenkins"
+   "book_id": "the-man-who-read-books-rachid-benzine"
+  },
+  {
+   "book": "Complete Stories",
+   "author": "Ingeborg Bachmann, translated by Philip Boehm and Tess Lewis",
+   "subject": "Literary fiction",
+   "line": "All the short fiction of the Austrian writer whose generation set out to remake language and relations between the sexes.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/joanna-biggs/make-everything-kaput"
+    }
+   ],
+   "book_id": "complete-stories-ingeborg-bachmann-translated-by-philip-boehm-and-tess-lewis"
+  },
+  {
+   "book": "A Long Winter",
+   "author": "Colm Tóibín",
+   "subject": "Literary fiction",
+   "line": "Tóibín's novella, reviewed alongside Andrew Haigh's new film of it.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/patience-is-a-virtue"
+    }
+   ],
+   "book_id": "a-long-winter-colm-t-ib-n"
+  },
+  {
+   "book": "Arendal",
+   "author": "Karl Ove Knausgaard",
+   "subject": "Literary fiction",
+   "line": "A car breaks down on a frozen road and a mid-life marriage crisis comes to a head, in the fifth Morning Star novel.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/science-friction"
+    }
+   ],
+   "book_id": "arendal-karl-ove-knausgaard"
+  },
+  {
+   "book": "Smoke",
+   "author": "Ivan Turgenev, translated by Donald Rayfield",
+   "subject": "Literary fiction",
+   "line": "A new translation of Turgenev's novel of a love triangle.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/threes-a-crowd-2"
+    }
+   ],
+   "book_id": "smoke-ivan-turgenev-translated-by-donald-rayfield"
+  },
+  {
+   "book": "Parting",
+   "author": "Sebastian Haffner, translated by Michael Hofmann",
+   "subject": "Literary fiction",
+   "line": "A short novel set in Paris by the German writer best known for his account of the Nazis' rise.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/walks-along-the-seine"
+    }
+   ],
+   "book_id": "parting-sebastian-haffner-translated-by-michael-hofmann"
+  },
+  {
+   "book": "Memorial de Ayres",
+   "author": "Joaquim Maria Machado de Assis, translated by Margaret Jull Costa and Robin Patterson",
+   "subject": "Literary fiction",
+   "line": "A new translation of the last novel by the Brazilian master Machado de Assis.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/inaction-man"
+    }
+   ],
+   "book_id": "memorial-de-ayres-joaquim-maria-machado-de-assis-translated-by-margaret-jull-cos"
   },
   {
    "book": "Lords of Serendipity",
    "author": "Randy Boyagoda",
    "subject": "Literary fiction",
-   "line": "A global coming-of-age tale that sends up university life in the culture wars.",
+   "line": "A campus satire in which university life turns out to be a con.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "FT",
-     "url": "https://www.ft.com/content/093f53e4-2199-4dd3-9db0-79ea951bc628",
-     "verdict": "warm"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/when-campus-life-is-a-con"
     }
    ],
    "book_id": "lords-of-serendipity-randy-boyagoda"
   },
   {
-   "book": "On the Calculation of Volume V",
-   "author": "Solvej Balle",
+   "book": "Doppelgänger",
+   "author": "Sam Riviere",
    "subject": "Literary fiction",
-   "line": "The fifth book of a septology about people living 18 November over and over asks whether falling out of time could be freedom.",
+   "line": "A campus novel with far higher stakes than the cosy genre usually allows.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "FT",
-     "url": "https://www.ft.com/content/d6f12aca-6166-480f-8f5e-a586448a5d03"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/anyone-for-doubles"
     }
    ],
-   "book_id": "on-the-calculation-of-volume-v-solvej-balle"
+   "book_id": "doppelg-nger-sam-riviere"
   },
   {
-   "book": "Vaim Hotel",
-   "author": "Jon Fosse",
+   "book": "I Liked Rex",
+   "author": "Diane Williams",
    "subject": "Literary fiction",
-   "line": "The Nobel laureate's sequel to Vaim, in which a hotel guest is slowly stripped of everything that tells him who he is.",
+   "line": "A twelfth collection of elliptical short stories from Diane Williams.",
    "lead": false,
    "why": "",
    "reviews": [
     {
-     "pub": "Guardian",
-     "url": "https://www.theguardian.com/books/2026/nov/25/vaim-hotel-by-jon-fosse-review-not-your-typical-ghost-story",
-     "verdict": "mixed"
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/into-the-unknown"
     }
    ],
-   "book_id": "vaim-hotel-jon-fosse"
+   "book_id": "i-liked-rex-diane-williams"
+  },
+  {
+   "book": "The Rouse",
+   "author": "China Miéville",
+   "subject": "Other fiction",
+   "line": "A huge novel that mixes ghost story, comic sci-fi adventure, colonial romance and a tale of motherhood.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "LRB",
+     "url": "https://www.lrb.co.uk/the-paper/v48/n22/nick-richardson/spook-and-slither"
+    }
+   ],
+   "book_id": "the-rouse-china-mi-ville"
+  },
+  {
+   "book": "Amazons",
+   "author": "Don DeLillo",
+   "subject": "Other fiction",
+   "line": "DeLillo's sex comedy about the first woman to play in the National Hockey League, first written under a pen name.",
+   "lead": false,
+   "why": "",
+   "reviews": [
+    {
+     "pub": "Literary Review",
+     "url": "https://literaryreview.co.uk/get-your-skates-on"
+    }
+   ],
+   "book_id": "amazons-don-delillo"
   }
  ]
 }

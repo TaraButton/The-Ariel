@@ -538,7 +538,7 @@ def home_panels(ed):
         b = leads[0]
         bid = b["book_id"]
         au = f' <span>{E(b.get("author"))}</span>' if b.get("author") else ""
-        ex = (f'<div class="brr-example">\n        <p class="brr-example-label">From this week: a {E(b["subject"].lower())} pick</p>\n'
+        ex = (f'<div class="brr-example">\n        <p class="brr-example-label">From this week: {"an" if b["subject"][0] in "AEIOU" else "a"} {E(b["subject"].lower())} pick</p>\n'
               f'        <h3><span aria-hidden="true" style="color:#9A7631">&#9733;</span> {E(b["book"])}{au}</h3>\n'
               f'        <p>{E(b["line"])}</p>\n'
               f'        <p class="brr-why"><b>Screen potential</b>{E(b["why"])}</p>\n'
