@@ -70,9 +70,9 @@
   ],
   "domain": "georginacapel.com",
   "film_tv_contact": {
-   "name": "Georgina Capel (Literary, Film, Television & Radio); Simon Shaps, Film/TV/Radio consultant (simon@georginacapel.com)",
-   "email": "georgina@georginacapel.com",
-   "source_url": "https://georginacapel.com/about"
+   "name": "Rachel Conway (Film, TV, Radio, Foreign Rights)",
+   "email": "rachel@georginacapel.com",
+   "source_url": "https://georginacapel.com/authors/james-gleick"
   },
   "general_email": {
    "email": "grace@georginacapel.com",
@@ -86,7 +86,9 @@
   "book_ids": [
    "the-cauldron-simon-sebag-montefiore",
    "napoleon-and-his-marshals-andrew-roberts",
-   "castles-dan-jones"
+   "castles-dan-jones",
+   "china-s-african-empire-the-country-that-captured-a-continent-paul-kenyon",
+   "the-telephone-a-new-history-james-gleick"
   ],
   "guide_ask_sent": "2026-11-12",
   "nonfiction_note": "Agents cover history, science, psychology, politics, true crime and investigative journalism (about page).",
@@ -119,7 +121,8 @@
    "mapping-britain-will-millard",
    "michael-gambon-the-authorised-biography",
    "redwood-ben-macintyre",
-   "rhapsody-a-manifesto-alice-oswald"
+   "rhapsody-a-manifesto-alice-oswald",
+   "doom-painting-a-k-blakemore"
   ],
   "guide_ask_sent": "",
   "nonfiction_note": "Books department cites 'acclaimed biography and specialist non-fiction' and Baillie Gifford Prize winners."
@@ -177,7 +180,8 @@
    "rhapsody-a-manifesto-alice-oswald",
    "the-family-man-blood-and-betrayal-in-the-house-of-murdaugh-james-lasdun",
    "wine-a-global-history-kathleen-burk",
-   "public-access-afterworld-jane-schoenbrun"
+   "public-access-afterworld-jane-schoenbrun",
+   "doppelg-nger-sam-riviere"
   ],
   "guide_ask_sent": "",
   "nonfiction_note": "Site does not describe non-fiction strengths; administers the Orwell Prizes link. | 9 Nov 2026 (Florence Rees): no dedicated film/TV rights list, only a twice-yearly book-fair list of current titles. Jessica Lee (jessica.lee@amheath.com) fields enquiries for The Family Man."
@@ -268,7 +272,10 @@
    "yakuza-a-400-year-history-of-the-japanese-underworld-andrew-rankin",
    "the-bohemian-queen-jean-findlay",
    "everything-happens-so-much-andrew-h-murray",
-   "a-chorus-of-ears-on-the-voice-of-the-poem-denise-riley"
+   "a-chorus-of-ears-on-the-voice-of-the-poem-denise-riley",
+   "age-of-security-the-rise-of-a-global-obsession-ruben-andersson",
+   "eva-and-the-island-life-at-the-loneliest-farmhouse-in-the-world-tim-ecott",
+   "a-long-winter-colm-t-ib-n"
   ],
   "guide_ask_sent": "",
   "nonfiction_note": "Film & TV page says it partners with screen agencies (The Agency, M42, United Agents, CAA etc.); site does not summarise non-fiction strengths."
@@ -333,7 +340,9 @@
    "the-bookshop-andrew-pettegree",
    "the-last-invasion-of-england-arthur-der-weduwen",
    "the-season-helen-garner",
-   "clint-the-man-and-the-movies-shawn-levy"
+   "clint-the-man-and-the-movies-shawn-levy",
+   "shadow-before-the-flame-the-hindenburg-disaster-and-the-prelude-to-war-catherine",
+   "i-liked-rex-diane-williams"
   ],
   "guide_ask_sent": ""
  },
@@ -429,7 +438,8 @@
    "the-hill-harriet-clark",
    "true-north-paul-theroux",
    "war-is-interested-in-you-gideon-rachman",
-   "arendal-karl-ove-knausgaard"
+   "arendal-karl-ove-knausgaard",
+   "red-sheet-james-ellroy"
   ],
   "guide_ask_sent": "",
   "nonfiction_note": "All emails Cloudflare-obfuscated; no film/TV contact on site.",
@@ -596,7 +606,8 @@
    "songs-from-the-firefront-tim-winton",
    "the-voices-of-the-dead-nicola-upson",
    "a-british-flora-geoffrey-grigson",
-   "watch-the-quiet-snow-mick-herron"
+   "watch-the-quiet-snow-mick-herron",
+   "the-lit-pack-amis-barnes-mcewan-their-circle-and-me-ben-masters"
   ],
   "guide_ask_sent": ""
  },
@@ -622,7 +633,9 @@
   },
   "nonfiction_note": "Guide contents list Narrative Non-Fiction, Memoir & Biography, History & Politics sections; no film/TV contact on site.",
   "checked": "2026-11-04",
-  "book_ids": [],
+  "book_ids": [
+   "perilous-enchantment-the-true-history-of-faeries-sarah-clegg"
+  ],
   "guide_ask_sent": ""
  },
  {
@@ -697,7 +710,9 @@
   },
   "nonfiction_note": "Merged in 2003 with Michael Alcock Management, which had a predominantly non-fiction list. Site gives only a [firstname]@ pattern, no general address.",
   "checked": "2026-11-04",
-  "book_ids": [],
+  "book_ids": [
+   "claridge-s-queen-of-hotels-hotel-of-kings-martin-williams"
+  ],
   "guide_ask_sent": "2026-11-03",
   "guide_ask_note": "Tara's own thread with Helene Butler (23 Oct ask, Helene replied 3 Nov asking for our client list, Tara answered 3 Nov; Gmail thread 1a1698810fd654e7) carries the ask. Tara's conversation, so no automated guide ask; no more asks until Feb 2027."
  },
@@ -1520,7 +1535,8 @@
    "natural-order-matthew-aldrich",
    "promise-me-america-joe-biden",
    "abandoning-a-cat-haruki-murakami",
-   "ply-hernan-diaz"
+   "ply-hernan-diaz",
+   "embargo-how-the-1973-oil-crisis-changed-the-world-philip-delves-broughton"
   ],
   "guide_ask_sent": ""
  },
@@ -1630,7 +1646,8 @@
   "book_ids": [
    "black-coffee-and-red-lipstick-notes-on-living-alexandra-shulman"
   ],
-  "guide_ask_sent": ""
+  "guide_ask_sent": "2026-12-09",
+  "guide_ask_note": "9 Dec 2026: one follow-up queued in the Black Coffee and Red Lipstick thread (Gmail 1a1c4f15aa173316, first sent ~10 Nov, no reply). No more asks for 90 days."
  },
  {
   "agency": "The Garamond Agency",
@@ -1846,7 +1863,9 @@
   "book_ids": [
    "cold-war-city-david-e-barclay",
    "pax-economica-left-wing-visions-of-a-free-trade-world-marc-william-palen",
-   "becoming-arab-the-formation-of-arab-identity-in-the-medieval-middle-east-yossef-"
+   "becoming-arab-the-formation-of-arab-identity-in-the-medieval-middle-east-yossef-",
+   "the-disraeli-myth-the-making-of-a-conservative-tradition-emily-jones",
+   "comic-enlightenment-rabelais-and-english-literature-nicholas-mcdowell"
   ],
   "guide_ask_sent": "2026-11-10"
  },
@@ -2204,7 +2223,8 @@
    "date": ""
   },
   "book_ids": [
-   "belonging-sonia-gandhi"
+   "belonging-sonia-gandhi",
+   "korean-messiah-kim-il-sung-and-the-christian-roots-of-north-korea-s-personality-"
   ],
   "guide_ask_sent": ""
  },
@@ -2297,7 +2317,10 @@
   },
   "book_ids": [
    "green-kingdom-ben-dark",
-   "the-village-in-britain-simon-jenkins"
+   "the-village-in-britain-simon-jenkins",
+   "epic-the-many-lives-of-pel-andrew-downie",
+   "the-paranoid-style-in-american-politics-richard-hofstadter",
+   "complete-stories-ingeborg-bachmann-translated-by-philip-boehm-and-tess-lewis"
   ],
   "guide_ask_sent": ""
  },
@@ -2612,5 +2635,752 @@
    "vaim-hotel-jon-fosse"
   ],
   "guide_ask_sent": ""
+ },
+ {
+  "agency": "Atlantic Books",
+  "aliases": [
+   "Atlantic"
+  ],
+  "domain": "atlantic-books.co.uk",
+  "film_tv_contact": {
+   "name": "Atlantic Books Rights (incl. film/TV)",
+   "email": "rights@atlantic-books.co.uk",
+   "source_url": "https://atlantic-books.co.uk/contact"
+  },
+  "general_email": {
+   "email": "enquiries@atlantic-books.co.uk",
+   "source_url": "https://atlantic-books.co.uk/contact"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 9 Dec 2026"
+  },
+  "book_ids": [
+   "the-absent-woman-the-genius-of-janet-malcolm-eve-sneider"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Little, Brown Book Group (Hachette UK)",
+  "aliases": [
+   "LBBG",
+   "Virago",
+   "Little, Brown Book Group (UK publisher)"
+  ],
+  "domain": "littlebrown.co.uk",
+  "film_tv_contact": {
+   "name": "Natalie Christopher, Head of Media Development, Hachette UK",
+   "email": "Natalie.christopher@hachette.co.uk",
+   "source_url": "https://www.hachette.co.uk/landing-page/hachette/permissions-rights/"
+  },
+  "general_email": {
+   "email": "rights@littlebrown.co.uk",
+   "source_url": "https://www.littlebrown.co.uk/imprint/lbbg/page/rights"
+  },
+  "rights_guide": {
+   "url": "https://www.hachette.co.uk/wp-content/uploads/2019/05/Little_Brown_Rights_Autumn_2024.pdf",
+   "kind": "general incl. film/TV",
+   "date": "Autumn 2024 (per rights_sources)"
+  },
+  "book_ids": [
+   "defiance-a-memoir-of-awakening-rebellion-and-survival-in-syria-loubna-mrie"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Hachette UK",
+  "aliases": [
+   "Hachette UK Media Development"
+  ],
+  "domain": "hachette.co.uk",
+  "film_tv_contact": {
+   "name": "Natalie Christopher, Head of Media Development",
+   "email": "Natalie.christopher@hachette.co.uk",
+   "source_url": "https://www.hachette.co.uk/landing-page/hachette/permissions-rights/"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 9 Dec 2026"
+  },
+  "book_ids": [
+   "the-undersea-war-the-international-battle-for-supremacy-at-the-bottom-of-the-wor"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Reaktion Books",
+  "aliases": [
+   "Reaktion"
+  ],
+  "domain": "reaktionbooks.co.uk",
+  "film_tv_contact": {
+   "name": "Maria Kilcoyne, Rights Director (foreign and territorial rights; film not mentioned)",
+   "email": "maria@reaktionbooks.co.uk",
+   "source_url": "https://reaktionbooks.co.uk/permissions"
+  },
+  "general_email": {
+   "email": "info@reaktionbooks.co.uk",
+   "source_url": "https://reaktionbooks.co.uk/permissions"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 9 Dec 2026"
+  },
+  "book_ids": [
+   "the-perils-of-politeness-a-life-of-lord-chesterfield-richard-wendorf"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Hurst Publishers",
+  "aliases": [
+   "Hurst",
+   "C. Hurst & Co."
+  ],
+  "domain": "hurstpublishers.com",
+  "film_tv_contact": {
+   "name": "Michael Dwyer, Publisher (rights enquiries in the first instance)",
+   "email": "michael@hurstpub.co.uk",
+   "source_url": "https://hurstpublishers.com/wp-content/uploads/2026/03/LBF26-Rights-Catalogue-Final.pdf"
+  },
+  "general_email": {
+   "email": "direct@hurstpub.co.uk",
+   "source_url": "https://www.hurstpublishers.com/directory/"
+  },
+  "rights_guide": {
+   "url": "https://hurstpublishers.com/wp-content/uploads/2026/03/LBF26-Rights-Catalogue-Final.pdf",
+   "kind": "translation only",
+   "date": "LBF 2026 (foreign language, English and audio rights; no film/TV)"
+  },
+  "book_ids": [
+   "the-realist-david-sacks",
+   "the-watchers-how-the-secret-police-shape-the-future-roger-boyes"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Columbia Global Reports",
+  "aliases": [
+   "CGR"
+  ],
+  "domain": "globalreports.columbia.edu",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "angela.baggetta@columbia.edu",
+   "source_url": "https://globalreports.columbia.edu/contact"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 9 Dec 2026"
+  },
+  "book_ids": [
+   "our-hearts-burned-for-home-uyghur-militants-in-syria-s-civil-war-emily-feng"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Cambridge University Press",
+  "aliases": [
+   "CUP"
+  ],
+  "domain": "cambridge.org",
+  "film_tv_contact": {
+   "name": "CUP Rights (Film/TV listed as a request option)",
+   "email": "rights@cambridge.org",
+   "source_url": "https://www.cambridge.org/gb/rights-and-permissions/rights"
+  },
+  "general_email": {
+   "email": "rights@cambridge.org",
+   "source_url": "https://www.cambridge.org/gb/rights-and-permissions/rights"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "checked 9 Dec 2026"
+  },
+  "book_ids": [
+   "early-deane-seamus-deane",
+   "the-shanghai-agents-the-soviet-plot-to-start-a-revolution-in-interwar-china-heat"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "The Hanbury Agency",
+  "aliases": [
+   "Hanbury Agency",
+   "The Hanbury Agency Ltd"
+  ],
+  "domain": "hanburyagency.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": "https://www.hanburyagency.com/rights-and-submissions/"
+  },
+  "general_email": {
+   "email": "enquiries@hanburyagency.com",
+   "source_url": "https://www.hanburyagency.com/contact/"
+  },
+  "rights_guide": {
+   "url": "https://www.hanburyagency.com/rights-and-submissions/",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "birth-of-a-global-city-london-in-a-revolutionary-world-1789-1815-jerry-white"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Yale University Press",
+  "aliases": [
+   "Yale University Press London",
+   "YUP"
+  ],
+  "domain": "yalebooks.yale.edu",
+  "film_tv_contact": {
+   "name": "Rights and permissions department (Donna Anstey)",
+   "email": "donna.anstey@yale.edu",
+   "source_url": "https://yalebooks.yale.edu/rights-permissions/"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found (London rights page https://www.yalebooks.co.uk/page/rights/ unreadable)",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "oil-wars-the-struggle-for-control-that-has-shaped-the-modern-world-guy-laron"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Oxford University Press",
+  "aliases": [
+   "OUP"
+  ],
+  "domain": "oup.com",
+  "film_tv_contact": {
+   "name": "Possibly The Gersh Agency (PW, Jan 2013; not reconfirmed)",
+   "email": "",
+   "source_url": "https://www.publishersweekly.com/pw/by-topic/industry-news/book-deals/article/55505-gersh-to-rep-oup-for-film-tv.html"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "1453-the-conquest-and-tragedy-of-constantinople-anthony-kaldellis"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Harvard University Press",
+  "aliases": [
+   "HUP",
+   "Belknap Press"
+  ],
+  "domain": "hup.harvard.edu",
+  "film_tv_contact": {
+   "name": "Subsidiary Rights (page unreadable)",
+   "email": "",
+   "source_url": "https://www.hup.harvard.edu/contact"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "the-university-a-history-in-stone-silk-and-blood-william-whyte"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Polity",
+  "aliases": [
+   "Polity Press",
+   "Polity Books"
+  ],
+  "domain": "politybooks.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found (site unreadable)",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "fairies-a-history-francis-young"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "David Black Agency",
+  "aliases": [
+   "David Black Literary Agency",
+   "DBA"
+  ],
+  "domain": "davidblackagency.com",
+  "film_tv_contact": {
+   "name": "Anna Zinchuk",
+   "email": "azinchuk@dblackagency.com",
+   "source_url": "https://www.davidblackagency.com/film-tv"
+  },
+  "general_email": {
+   "email": "azinchuk@dblackagency.com",
+   "source_url": "https://www.davidblackagency.com/contact-faq"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "the-invisible-hand-of-maria-edgeworth-how-a-nineteenth-century-novelist-taught-t"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Rupert Crew",
+  "aliases": [
+   "Rupert Crew Ltd",
+   "Rupert Crew Limited"
+  ],
+  "domain": "rupertcrew.co.uk",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "info@rupertcrew.co.uk",
+   "source_url": "https://www.rupertcrew.co.uk/contact/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "wireheads-an-unnatural-history-of-technology-in-the-brain-mike-jay"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "W. W. Norton & Company",
+  "aliases": [
+   "Norton",
+   "W.W. Norton",
+   "W. W. Norton"
+  ],
+  "domain": "wwnorton.com",
+  "film_tv_contact": {
+   "name": "Norton Subsidiary Rights",
+   "email": "rights@wwnorton.com",
+   "source_url": "https://wwnorton.co.uk/contact"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "memorial-de-ayres-joaquim-maria-machado-de-assis-translated-by-margaret-jull-cos",
+   "the-collision-what-ai-does-to-us-eric-c-so",
+   "the-last-best-place-on-the-internet-a-human-history-of-wikipedia-richard-cooke"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "The Exmoor Society",
+  "aliases": [
+   "Exmoor Society"
+  ],
+  "domain": "exmoorsociety.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "info@exmoorsociety.com",
+   "source_url": "https://www.exmoorsociety.com/contact-us"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "a-life-outside-hope-bourne-on-exmoor-sara-hudston"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Haus Publishing",
+  "aliases": [
+   "Haus"
+  ],
+  "domain": "hauspublishing.com",
+  "film_tv_contact": {
+   "name": "Haus Rights",
+   "email": "rights@hauspublishing.com",
+   "source_url": "https://www.hauspublishing.com/about/contact/"
+  },
+  "general_email": {
+   "email": "haus@hauspublishing.com",
+   "source_url": "https://www.hauspublishing.com/about/contact/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found (sales catalogue only)",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "happiness-two-scottish-islands-the-isle-of-lewis-and-south-uist-marius-kociejows"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Lund Humphries",
+  "aliases": [],
+  "domain": "lundhumphries.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "info@lundhumphries.com",
+   "source_url": "https://www.lundhumphries.com/pages/contact-us"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "michaelina-wautier-katlijne-van-der-stighelen"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Getty Publications",
+  "aliases": [
+   "J. Paul Getty Trust Publications"
+  ],
+  "domain": "getty.edu",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "lrollins@getty.edu",
+   "source_url": "https://www.getty.edu/publications/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026"
+  },
+  "book_ids": [
+   "cassatt-reconsidered-mary-g-morton"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Little Toller Books",
+  "aliases": [
+   "Little Toller"
+  ],
+  "domain": "littletoller.co.uk",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "",
+   "source_url": "https://www.littletoller.co.uk/about-us/contact/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026"
+  },
+  "book_ids": [
+   "looking-for-mr-schwitters-jennifer-potter"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Thames & Hudson",
+  "aliases": [
+   "Thames and Hudson"
+  ],
+  "domain": "thamesandhudson.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "rights@thameshudson.co.uk",
+   "source_url": "https://www.thamesandhudson.com/pages/key-contacts"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026 (translation catalogue mailing list only)"
+  },
+  "book_ids": [
+   "claude-monet-a-life-in-letters-teresa-krasny-frances-fowle-flavie-durand-ruel-mo",
+   "monet-abroad-paintings-and-letters-1863-1917-florence-gentner"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Editions du Chene (Hachette Livre)",
+  "aliases": [
+   "Le Chene",
+   "Editions du Chene"
+  ],
+  "domain": "editionsduchene.fr",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "pixiemarabout@gmail.com",
+   "source_url": "https://www.editionsduchene.fr/foreign-rights/"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026"
+  },
+  "book_ids": [
+   "monet-abroad-paintings-and-letters-1863-1917-florence-gentner"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Bodleian Library Publishing",
+  "aliases": [
+   "Bodleian Publishing",
+   "Edwards Fuglewicz Literary Agency (Bodleian rights)"
+  ],
+  "domain": "bodleian.ox.ac.uk",
+  "film_tv_contact": {
+   "name": "Ros Edwards, Edwards Fuglewicz Literary Agency (rights enquiries)",
+   "email": "ros@efla.co.uk",
+   "source_url": "https://www.bodleian.ox.ac.uk/sites/default/files/bodreader/documents/media/bodleian-library-publishing-catalogue-autumn26.pdf"
+  },
+  "general_email": {
+   "email": "publishing@bodleian.ox.ac.uk",
+   "source_url": "https://www.bodleian.ox.ac.uk/about/work-with-us/bodleian-library-publishing"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026 (trade catalogues only; efla.co.uk unreachable)"
+  },
+  "book_ids": [
+   "cinderella-a-cultural-history-michelle-anya-anjirbag"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Manchester University Press",
+  "aliases": [
+   "MUP"
+  ],
+  "domain": "manchesteruniversitypress.co.uk",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "mup@manchester.ac.uk",
+   "source_url": "https://www.yalerep.co.uk/wp-content/uploads/2019/02/MUP-Trade-Catalogue-AW25.pdf"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026 (site returned 403)"
+  },
+  "book_ids": [
+   "what-the-dresses-know-a-women-s-history-of-modernism-told-through-clothes-sophie"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Profile Books",
+  "aliases": [
+   "Profile"
+  ],
+  "domain": "profilebooks.com",
+  "film_tv_contact": {
+   "name": "Rights Director (handles film, TV and dramatic queries; email obfuscated)",
+   "email": "",
+   "source_url": "https://profilebooks.com/rights-permissions/"
+  },
+  "general_email": {
+   "email": "info@profilebooks.com",
+   "source_url": "https://profilebooks.com/contact-us"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "9 Dec 2026"
+  },
+  "book_ids": [
+   "take-note-a-nimble-history-of-shorthand-andrew-hill"
+  ],
+  "guide_ask_sent": ""
+ },
+ {
+  "agency": "Mic Cheetham Associates",
+  "aliases": [
+   "Mic Cheetham Literary Agency",
+   "Mic Cheetham Agency"
+  ],
+  "domain": "miccheetham.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "oliver@miccheetham.co.uk",
+   "source_url": "https://www.miccheetham.com/contact"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "the-rouse-china-mi-ville"
+  ],
+  "guide_ask_sent": "",
+  "notes": "Contact page lists 'Rights oliver@miccheetham.co.uk'; Mic Cheetham mic@miccheetham.co.uk. Site also at miccheetham.co.uk."
+ },
+ {
+  "agency": "Agency Nina Sillem",
+  "aliases": [
+   "Nina Sillem"
+  ],
+  "domain": "",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "parting-sebastian-haffner-translated-by-michael-hofmann"
+  ],
+  "guide_ask_sent": "",
+  "notes": "German agency; sold Haffner's Parting to W&N (Bookseller). No website found 9 Dec 2026."
+ },
+ {
+  "agency": "Canongate",
+  "aliases": [
+   "Canongate Books"
+  ],
+  "domain": "canongate.co.uk",
+  "film_tv_contact": {
+   "name": "Jessica Neale, Rights & Contracts Director (US and film)",
+   "email": "Jessica.Neale@canongate.co.uk",
+   "source_url": "https://canongate.co.uk/about/rights-permissions"
+  },
+  "general_email": {
+   "email": "",
+   "source_url": ""
+  },
+  "rights_guide": {
+   "url": "https://canongate.aflip.in/FBF2026",
+   "kind": "translation only",
+   "date": "Frankfurt 2026 (flipbook; film coverage not confirmed)"
+  },
+  "book_ids": [
+   "the-man-who-read-books-rachid-benzine"
+  ],
+  "guide_ask_sent": "",
+  "notes": "Rights-team addresses are mailto links (HTML-entity encoded), not printed as text. Phyllis Armstrong handles general enquiries."
+ },
+ {
+  "agency": "New York Review Books",
+  "aliases": [
+   "NYRB",
+   "NYRB Classics"
+  ],
+  "domain": "nyrb.com",
+  "film_tv_contact": {
+   "name": "",
+   "email": "",
+   "source_url": ""
+  },
+  "general_email": {
+   "email": "permission@nybooks.com",
+   "source_url": "https://www.nyrb.com/pages/resources"
+  },
+  "rights_guide": {
+   "url": "",
+   "kind": "none found",
+   "date": "2026-12-09"
+  },
+  "book_ids": [
+   "smoke-ivan-turgenev-translated-by-donald-rayfield"
+  ],
+  "guide_ask_sent": "",
+  "notes": "Permissions Department address only; no subsidiary or film rights desk published."
  }
 ]
