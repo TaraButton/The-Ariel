@@ -103,9 +103,9 @@
   ],
   "domain": "unitedagents.co.uk",
   "film_tv_contact": {
-   "name": "St John Donald (assistants Anthony Joblin, Jessie Rose); Charles Walker named for Jasper Rees",
-   "email": "AJoblin@unitedagents.co.uk",
-   "source_url": "https://www.unitedagents.co.uk/agent/st-john-donald/"
+   "name": "Gemma Craig (Book-to-Screen) and Nikhil Harikrishnan (assistant to Jennifer Thomas and Gemma Craig); Zoe Ross for her own clients",
+   "email": "NHarikrishnan@unitedagents.co.uk",
+   "source_url": "gmail thread 1a25f9a240524e71 (wrote from this address 10 Dec 2026); department address booktoscreen@unitedagents.co.uk printed in UA Dramatic Rights guide Spring 2026"
   },
   "general_email": {
    "email": "info@unitedagents.co.uk",
@@ -113,8 +113,8 @@
   },
   "rights_guide": {
    "url": "",
-   "kind": "none found",
-   "date": ""
+   "kind": "film/TV (emailed, Dramatic Rights Guide)",
+   "date": "Autumn 2026, received 2026-12-10"
   },
   "book_ids": [
    "alone-with-a-book-on-reading-writing-and-looking-tessa-hadley",
@@ -125,7 +125,8 @@
    "doom-painting-a-k-blakemore"
   ],
   "guide_ask_sent": "",
-  "nonfiction_note": "Books department cites 'acclaimed biography and specialist non-fiction' and Baillie Gifford Prize winners."
+  "nonfiction_note": "Books department cites 'acclaimed biography and specialist non-fiction' and Baillie Gifford Prize winners.",
+  "office_closure": "UA offices closed 18 Dec 2026 to 3 Jan 2027 inclusive; inboxes not monitored."
  },
  {
   "agency": "Julian Belfrage Associates",
@@ -2970,7 +2971,8 @@
   "rights_guide": {
    "url": "",
    "kind": "none found",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "note": "10 Dec 2026: Nell Beck (nbeck@dblackagency.com): no TV/film rights guide, but happy to review a sheet of their titles we know about (gmail thread 1a25f1005a5582a2). Sheet needs Tara approval before it goes (Northbank opt-out sheet playbook)."
   },
   "book_ids": [
    "the-invisible-hand-of-maria-edgeworth-how-a-nineteenth-century-novelist-taught-t"
@@ -3225,13 +3227,13 @@
   },
   "rights_guide": {
    "url": "",
-   "kind": "none found",
-   "date": "9 Dec 2026 (trade catalogues only; efla.co.uk unreachable)"
+   "kind": "film/TV (Ros Edwards, EFLA, emailed twice a year)",
+   "date": "promised 10 Dec 2026: Ros will add rights@theariel.tv to the TV and Film rights guide list she sends before London Book Fair (March) and Frankfurt (October)"
   },
   "book_ids": [
    "cinderella-a-cultural-history-michelle-anya-anjirbag"
   ],
-  "guide_ask_sent": ""
+  "guide_ask_sent": "2026-12-09"
  },
  {
   "agency": "Manchester University Press",
